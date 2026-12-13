@@ -1,0 +1,1 @@
+import{t as e}from"./react-BUmpaMRF.js";var t=e(e=>({message:null,setMessage:t=>e({message:t}),clear:()=>e({message:null})}));export{t};
