@@ -1,1 +1,0 @@
-var e=[{id:`ismeretlenek`,name:`Ismeretlenek`,affinity:0},{id:`regi-baratok`,name:`Régi barátok`,affinity:40},{id:`exek`,name:`Exek`,affinity:-10},{id:`ellensegek`,name:`Ellenségek`,affinity:-50},{id:`szerelmesek`,name:`Szerelmesek`,affinity:60,romanceSeed:65}];function t(e,t){return[e,t].sort().join(`::`)}export{t as n,e as t};
