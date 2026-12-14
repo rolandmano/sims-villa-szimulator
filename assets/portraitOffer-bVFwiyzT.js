@@ -1,0 +1,1 @@
+import{i as e,u as t}from"./middleware-DfLCckaC.js";import{s as n,u as r}from"./simCatalog-BuJ5H1Xk.js";var i=t(e(),1);function a(){let e=n(e=>e.offers),t=n(e=>e.owned);return(0,i.useMemo)(()=>{let n=new Set(t);for(let[t,i]of e)r(t,i.price)&&n.add(t);return n},[e,t])}function o(e){return{rarity:e?.rarity??`Free`,price:e?.price}}export{a as n,o as t};
