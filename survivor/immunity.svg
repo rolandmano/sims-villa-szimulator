@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 124">
+<style>
+@media(prefers-reduced-motion:no-preference){
+#fan{transform-origin:60px 60px;animation:sway 3.6s ease-in-out infinite alternate}
+#rune{animation:pulse 2.2600000000000002s ease-in-out infinite alternate}
+#glint{transform-origin:89px 44px;animation:shine 3s infinite}
+@keyframes sway{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}
+@keyframes pulse{from{filter:drop-shadow(0 0 1px #d7afff)}to{filter:drop-shadow(0 0 5px #d7afff) brightness(1.35)}}
+@keyframes shine{0%,55%,100%{transform:scale(0)}78%{transform:scale(1) rotate(90deg)}}}
+</style>
+<defs>
+<linearGradient id="stone" x2=".2" y2="1"><stop stop-color="#d7afff"/><stop offset=".48" stop-color="#7635ce"/><stop offset="1" stop-color="#160f2b"/></linearGradient>
+<linearGradient id="gold" x2=".3" y2="1"><stop stop-color="#fff5a9"/><stop offset=".5" stop-color="#ffae37"/><stop offset=".8" stop-color="#a34015"/><stop offset="1" stop-color="#ffda79"/></linearGradient>
+<g id="plume"><path d="M60 64Q41 29 60 4Q79 29 60 64" fill="url(#stone)" stroke="#231428" stroke-width="2"/><path d="M60 12V56M51 25l9 8 9-8M51 34l9 8 9-8" stroke="#fff4b1" stroke-width="1.7" fill="none"/></g>
+<g id="side">
+<path d="M32 63Q0 41 19 90L25 77 30 95" fill="url(#gold)" stroke="#301625" stroke-width="3"/>
+<circle cx="23" cy="67" r="7" fill="#d7afff" stroke="#432036" stroke-width="3"/>
+<path d="M28 49 56 56 54 68 35 64Z" fill="#190f26" stroke="url(#gold)" stroke-width="3"/>
+<path d="M35 55 51 59Q43 69 35 55" fill="#d7afff"/>
+<path d="M34 70l7 7-5 5 6 6" fill="none" stroke="#d7afff" stroke-width="3"/>
+</g></defs>
+<g id="fan"><use href="#plume" transform="rotate(-78 60 60)"/><use href="#plume" transform="rotate(-52 60 60)"/><use href="#plume" transform="rotate(-26 60 60)"/><use href="#plume" transform="rotate(0 60 60)"/><use href="#plume" transform="rotate(26 60 60)"/><use href="#plume" transform="rotate(52 60 60)"/><use href="#plume" transform="rotate(78 60 60)"/></g>
+<path d="M60 24 100 59 85 98 60 116 35 98 20 59Z" stroke="#201324" stroke-width="9"/>
+<path d="M60 24 100 59 85 98 60 116 35 98 20 59Z" fill="url(#stone)" stroke="url(#gold)" stroke-width="5"/>
+<path d="M60 32V109L35 92 29 50Z" fill="#fff" opacity=".14"/>
+<use href="#side"/><use href="#side" transform="translate(120) scale(-1 1)"/>
+<path d="M30 43 60 53 90 43M48 98l12 8 12-8" stroke="url(#gold)" stroke-width="5" fill="none"/>
+<path d="M60 21 73 38 60 55 47 38Z" stroke="#fff1a8" stroke-width="2" fill="#7635ce"/>
+<path d="M60 23 70 38 60 43 50 38Z" fill="#d7afff"/><path d="M60 23 60 43 50 38Z" fill="white" opacity=".7"/>
+<circle cx="60" cy="83" r="19" fill="#180e26"/>
+<path id="rune" d="M41 83Q60 62 79 83Q60 104 41 83ZM60 78a5 5 0 1 0 .1 0" fill="none" stroke="#d7afff" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+<path id="glint" fill="#fffbe4" d="M89 30 92 41 103 44 92 47 89 58 86 47 75 44 86 41Z"/>
+</svg>
