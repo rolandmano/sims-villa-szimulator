@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="badge" x2="1" y2="1"><stop stop-color="#8b2538"/><stop offset="1" stop-color="#3b1725"/></linearGradient>
+    <linearGradient id="enamel" x2=".2" y2="1"><stop stop-color="#ff876f" stop-opacity=".48"/><stop offset="1" stop-color="#ff876f" stop-opacity=".08"/></linearGradient>
+    <linearGradient id="ink" x2=".2" y2="1"><stop stop-color="#ffe2db"/><stop offset="1" stop-color="#ff876f"/></linearGradient>
+  </defs>
+  <style>
+    .motif,.detail,.glint{transform-origin:32px 32px}
+    .motif{animation:move 3.5s -0.17s ease-in-out infinite}
+    .detail{animation:shimmer 3.5s -0.17s ease-in-out infinite}
+    .glint{animation:glow 4.1s -0.17s ease-in-out infinite}
+    @keyframes move{0%,100%{transform:translateX(-2px) translateY(2px) rotate(-3deg)}50%{transform:translateX(2px) translateY(-2px) rotate(3deg)}}
+    @keyframes shimmer{0%,100%{opacity:.68}50%{opacity:1}}
+    @keyframes glow{0%,100%{opacity:.22;transform:scale(.94)}58%{opacity:.85;transform:scale(1.04)}}
+    @media(prefers-reduced-motion:reduce){.motif,.detail,.glint{animation:none}}
+  </style>
+  <path d="M22 3h20l15 9 5 14v12l-5 14-15 9H22L7 52 2 38V26l5-14Z" fill="#3b1725"/>
+  <path d="M22 5h20l14 8 4 13v12l-4 13-14 8H22L8 51 4 38V26l4-13Z" fill="url(#badge)" stroke="#ff876f" stroke-opacity=".57"/>
+  <path d="M9 29v-3l3-10 11-7h9m23 26v3l-3 10-11 7h-9" fill="none" stroke="#ffe2db" stroke-opacity=".25" stroke-linecap="round"/>
+  <path class="glint" d="M11 12v7m-3.5-3.5h7m39 33v7m-3.5-3.5h7" fill="none" stroke="#ff876f" stroke-width="1.4" stroke-linecap="round"/>
+  <g class="motif" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(2.56 2.56) scale(.92)">
+      <path d="M9 46q7-6 14 0t14 0 14 0l4 2 M10 53q7-6 14 0t14 0 14 0 M12 31h14l-2 8H14Z M38 23h14l-2 8H40Z" fill="url(#enamel)" stroke="#3b1725" stroke-width="5.6"/>
+      <path d="M9 46q7-6 14 0t14 0 14 0l4 2 M10 53q7-6 14 0t14 0 14 0 M12 31h14l-2 8H14Z M38 23h14l-2 8H40Z" fill="url(#enamel)" stroke="url(#ink)" stroke-width="2.65"/>
+      <path class="detail" d="M22 19q8-11 20-4m-5-6 5 6-6 4 M7 22h7" fill="none" stroke="#ff876f" stroke-width="2.25"/>
+    </g>
+  </g>
+</svg>
