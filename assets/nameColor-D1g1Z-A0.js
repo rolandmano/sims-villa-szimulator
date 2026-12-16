@@ -1,0 +1,1 @@
+var e=[`#ff6b6b`,`#4ecdc4`,`#ffa94d`,`#748ffc`,`#38d9a9`,`#a78bfa`,`#ff922b`,`#22b8cf`,`#f06595`,`#c9a227`,`#4dabf7`,`#cc5de8`,`#51cf66`,`#ff5fa2`];function t(e){let t=0;for(let n=0;n<e.length;n++)t=t*31+e.charCodeAt(n)|0;return Math.abs(t)}function n(n){return e[t(n)%e.length]}export{n as t};

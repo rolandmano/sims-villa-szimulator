@@ -1,0 +1,1 @@
+import{o as e}from"./traitsStore-uwE16G8S.js";function t(t){return t.length===0?1:t.reduce((t,n)=>t+e(n),0)}function n(e,n){return Object.fromEntries(e.map(e=>[e,t(n[e]?.traits??[])]))}export{t as n,n as t};
