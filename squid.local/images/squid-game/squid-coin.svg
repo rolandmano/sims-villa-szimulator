@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>Squid Érme</title>
+  <defs>
+    <linearGradient id="edge" x1=".2" y1=".15" x2=".82" y2=".91">
+      <stop stop-color="#ff92cc"/>
+      <stop offset=".34" stop-color="#8d1859"/>
+      <stop offset=".71" stop-color="#440d3d"/>
+      <stop offset="1" stop-color="#f5289a"/>
+    </linearGradient>
+    <linearGradient id="rim" x1=".15" y1=".07" x2=".81" y2=".93">
+      <stop stop-color="#ffe1f1"/>
+      <stop offset=".2" stop-color="#ff98d3"/>
+      <stop offset=".46" stop-color="#f34da9"/>
+      <stop offset=".7" stop-color="#a6206b"/>
+      <stop offset="1" stop-color="#ff72c2"/>
+    </linearGradient>
+    <radialGradient id="enamel" cx=".36" cy=".24" r=".77">
+      <stop stop-color="#611643"/>
+      <stop offset=".58" stop-color="#2e1130"/>
+      <stop offset="1" stop-color="#170d21"/>
+    </radialGradient>
+    <linearGradient id="marks" x2="0" y2="1">
+      <stop stop-color="#ffe7f5"/>
+      <stop offset=".34" stop-color="#ffaad9"/>
+      <stop offset="1" stop-color="#fa4eab"/>
+    </linearGradient>
+    <pattern id="texture" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+      <path d="M0 0h8M0 4h8" stroke="#ffb8e4" stroke-width=".45" opacity=".26"/>
+    </pattern>
+    <g id="shapes" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="68" cy="121" r="15.7"/>
+      <path d="m121 103 18 32h-36z"/>
+      <rect x="160" y="106" width="30" height="30" rx="2"/>
+    </g>
+  </defs>
+  <g>
+    <circle cx="132" cy="134" r="108" fill="url(#edge)" stroke="#290c25" stroke-width="3.5"/>
+    <circle cx="132" cy="134" r="104" fill="none" stroke="#ff9dd2" stroke-opacity=".46" stroke-width="6" stroke-dasharray="1.7 5"/>
+    <path d="M133 241c53 0 96-36 104-86" fill="none" stroke="#ff70bd" stroke-width="2" stroke-linecap="round" opacity=".66"/>
+    <circle cx="122" cy="120" r="107" fill="url(#rim)" stroke="#491036" stroke-width="3"/>
+    <circle cx="122" cy="120" r="102.5" fill="none" stroke="#ffe0f4" stroke-opacity=".66" stroke-width="1.8"/>
+    <circle cx="122" cy="120" r="97" fill="none" stroke="#651341" stroke-opacity=".46" stroke-width="5" stroke-dasharray="1.3 4.65"/>
+    <circle cx="122" cy="120" r="89" fill="url(#enamel)" stroke="#561238" stroke-width="3"/>
+    <circle cx="122" cy="120" r="87" fill="url(#texture)" opacity=".48"/>
+    <circle cx="122" cy="120" r="84.5" fill="none" stroke="#fd8bc9" stroke-opacity=".52" stroke-width="1.5"/>
+    <path d="M54 88a75 75 0 0 1 54-41m83 107a75 75 0 0 1-48 38" fill="none" stroke="#fd8bc9" stroke-width="1.4" stroke-linecap="round" opacity=".5"/>
+    <path d="m122 62 4.8 7-4.8 7-4.8-7zM122 163l4.8 7-4.8 7-4.8-7z" fill="#ff95cf"/>
+    <path d="M102 69h8m24 0h8m-40 101h8m24 0h8" stroke="#ad4c82" stroke-width="1.6" stroke-linecap="round"/>
+    <use href="#shapes" transform="translate(0 2.4)" stroke="#130916" stroke-width="10.8"/>
+    <use href="#shapes" stroke="url(#marks)" stroke-width="6.8"/>
+    <path d="M47 54a100 100 0 0 1 41-28m54 195a102 102 0 0 0 31-12" fill="none" stroke="#ffe2f2" stroke-width="2.8" stroke-linecap="round" opacity=".88"/>
+  </g>
+</svg>

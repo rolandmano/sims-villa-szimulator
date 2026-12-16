@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="guard-metal" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#74638e"/><stop offset=".42" stop-color="#3a3055"/><stop offset="1" stop-color="#171627"/>
+    </linearGradient>
+    <linearGradient id="guard-armor" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#ff8cc9"/><stop offset=".38" stop-color="#d74d90"/><stop offset="1" stop-color="#702758"/>
+    </linearGradient>
+    <linearGradient id="guard-screen" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#20203c"/><stop offset="1" stop-color="#102c38"/>
+    </linearGradient>
+    <radialGradient id="guard-shadow">
+      <stop stop-color="#151023" stop-opacity=".82"/><stop offset="1" stop-color="#151023" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <symbol id="platform" viewBox="0 0 160 220">
+    <ellipse cx="81" cy="192" rx="77" ry="25" fill="url(#guard-shadow)"/>
+    <path d="M20 181v10c0 10 25 18 60 18s60-8 60-18v-10Z" fill="#1e1931" stroke="#120e20" stroke-width="3"/>
+    <ellipse cx="80" cy="181" rx="60" ry="17" fill="#312741" stroke="#7e5b82" stroke-width="3"/>
+    <ellipse cx="80" cy="181" rx="47" ry="11" fill="none" stroke="#e686b6" stroke-width="2" stroke-dasharray="13 6"/>
+    <path d="M45 196h15m42 0h15" stroke="#75f2dd" stroke-width="4" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="body-front" viewBox="0 0 160 220">
+    <path d="M52 143h27v38l-13 7H45v-11l7-10Z" fill="#282641" stroke="#141323" stroke-width="3"/>
+    <path d="M83 143h27l7 36v9H92l-9-8Z" fill="#292440" stroke="#141323" stroke-width="3"/>
+    <path d="M48 177h17m29 1h17" stroke="#ae75a6" stroke-width="3" stroke-linecap="round"/>
+    <path d="M45 106c-16 3-28 17-31 32l4 7 20 1 14-21m67-20c15 5 24 17 27 33l-6 8h-19l-11-18" fill="url(#guard-armor)" stroke="#26162e" stroke-width="4"/>
+    <path d="M20 137h12m95 2h12" stroke="#fab1d8" stroke-width="3" stroke-linecap="round"/>
+    <path d="m47 106 16-10 31-2 22 14-7 50H57l-13-19Z" fill="url(#guard-metal)" stroke="#161425" stroke-width="4"/>
+    <path d="m52 112 12-9 29-2 13 10-3 24H58Z" fill="#70426c" stroke="#b76b9f" stroke-width="2"/>
+    <path d="M62 116h28l7 6-7 6H62l-5-6Z" fill="#253444" stroke="#96e7d5" stroke-width="2"/>
+    <path d="M67 122h18" stroke="#86ffeb" stroke-width="4" stroke-linecap="round"/>
+    <path d="M61 145h42M70 151h24" stroke="#a2769d" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="body-back" viewBox="0 0 160 220">
+    <path d="M51 144h26v37l-9 6H49l-5-10Zm33 0h26l7 36v7H91l-7-9Z" fill="#28243d" stroke="#171222" stroke-width="3"/>
+    <path d="M47 174h20m27 0h18" stroke="#9a6b98" stroke-width="3" stroke-linecap="round"/>
+    <path d="M47 106c-15 2-28 16-32 33l5 7 20-1 12-18m64-23c13 5 26 16 29 35l-5 7h-20l-12-22" fill="url(#guard-armor)" stroke="#26162e" stroke-width="4"/>
+    <path d="m48 110 18-13 29-2 21 13-8 50H56l-11-21Z" fill="url(#guard-metal)" stroke="#161425" stroke-width="4"/>
+    <rect x="59" y="108" width="43" height="40" rx="5" fill="#222138" stroke="#a6689b" stroke-width="2"/>
+    <path d="M66 116h29m-29 7h29m-29 7h29m-29 7h16" stroke="#b18eae" stroke-width="3" stroke-linecap="round"/>
+    <path d="M90 138h5" stroke="#84f9e2" stroke-width="3" stroke-linecap="round"/>
+    <path d="M26 139h9m92 0h10" stroke="#cf6fa4" stroke-width="3" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="body-side" viewBox="0 0 160 220">
+    <path d="M65 146h27l8 33-6 8H65l-5-9Z" fill="#282640" stroke="#171426" stroke-width="4"/>
+    <path d="m56 108 10-11 23 1 12 12 4 41-13 9H65l-11-14Z" fill="url(#guard-metal)" stroke="#181426" stroke-width="4"/>
+    <path d="M82 109h14l11 19-5 24H87l-6-8Z" fill="url(#guard-armor)" stroke="#28172e" stroke-width="3"/>
+    <path d="M64 117v22m27-10h8m-26 45h15" stroke="#a7a0b8" stroke-width="3" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="head-front" viewBox="0 0 160 220">
+    <rect x="62" y="87" width="32" height="16" rx="4" fill="#25213a" stroke="#171425" stroke-width="3"/>
+    <path d="M31 47 48 29h48l25 15 9 31-18 17H43L29 75Z" fill="url(#guard-armor)" stroke="#1d1428" stroke-width="4"/>
+    <path d="m32 47 16-18h48l25 15-13 8H45Z" fill="#9a6091" stroke="#e99bc8" stroke-width="2"/>
+    <path d="m34 54 10-11h52l15 12v23L99 88H43l-12-13Z" fill="url(#guard-screen)" stroke="#f5a6cc" stroke-width="3"/>
+    <path d="M42 61h51l8 8-8 9H43l-7-8Z" fill="#943957" stroke="#ff9cbc" stroke-width="2"/>
+    <path d="m44 69 9 1 6-5 7 10 7-5h18" fill="none" stroke="#fff1f5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="119" cy="66" r="5" fill="#e6a7ce" stroke="#773955" stroke-width="2"/>
+    <path d="M58 28v-9l13-5 11 7v8" fill="#39314d" stroke="#21182d" stroke-width="3"/>
+    <path d="M67 19h8" stroke="#e886be" stroke-width="3" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="head-back" viewBox="0 0 160 220">
+    <rect x="62" y="87" width="32" height="16" rx="4" fill="#25213a" stroke="#171425" stroke-width="3"/>
+    <path d="M29 47 49 29h52l24 16 7 29-18 18H47L29 76Z" fill="url(#guard-armor)" stroke="#1d1428" stroke-width="4"/>
+    <path d="m30 47 19-18h52l24 16-16 8H47Z" fill="#895c87" stroke="#e5a0ca" stroke-width="2"/>
+    <path d="m53 53 13-9h45l14 13v19L113 86H68L53 75Z" fill="#2d2844" stroke="#e59fc6" stroke-width="3"/>
+    <path d="M74 57h36m-36 7h36m-36 7h36m-36 7h23" stroke="#857d9a" stroke-width="2.8" stroke-linecap="round"/>
+    <path d="M75 78h20" stroke="#75f8df" stroke-width="3.5" stroke-linecap="round"/>
+    <circle cx="42" cy="67" r="5" fill="#bc729e" stroke="#743a69" stroke-width="2"/>
+    <path d="M65 28v-9l13-5 11 7v8" fill="#39314d" stroke="#21182d" stroke-width="3"/>
+    <path d="M74 19h8" stroke="#87f7e5" stroke-width="3" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="head-side" viewBox="0 0 160 220">
+    <rect x="69" y="88" width="20" height="15" rx="4" fill="#25213a" stroke="#171425" stroke-width="3"/>
+    <path d="m55 50 10-19h28l13 17 4 25-12 17H66L50 75Z" fill="url(#guard-armor)" stroke="#1d1428" stroke-width="4"/>
+    <path d="M56 50h36l8 11-6 18H58l-7-11Z" fill="url(#guard-metal)" stroke="#d799c4" stroke-width="2.7"/>
+    <circle cx="75" cy="65" r="9" fill="#3f3b5b" stroke="#9f87ae" stroke-width="2.6"/>
+    <path d="M73 28v-9l9-5 7 8v8" fill="#39314d" stroke="#21182d" stroke-width="3"/>
+  </symbol>
+</svg>

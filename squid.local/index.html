@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Squid Game · Sims Villa</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@500;600;700;800;900&family=Outfit:wght@300;400;500;600;700&family=Bebas+Neue&family=Caveat:wght@400;700&display=swap" rel="stylesheet">
+  <script type="module" crossorigin src="/assets/index-CLtXwOm3.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/simAvatarArtwork-CWiOSCW1.js">
+  <link rel="modulepreload" crossorigin href="/assets/client-DX25pZvQ.js">
+  <link rel="stylesheet" crossorigin href="/assets/simAvatarArtwork-CqB_OneP.css">
+  <link rel="stylesheet" crossorigin href="/assets/index-Dmd2qRK_.css">
+</head>
+<body>
+  <div id="screen-squid" class="screen" data-sq-uniforms-off>
+    <header class="sq-topbar">
+      <div class="sq-shell sq-topbar-inner">
+        <div class="sq-brand"><svg width="26" height="41" viewBox="0 0 36 58" aria-hidden="true">
+    <path d="M18 0L36 29L18 58L0 29Z" fill="#33ffc2"/>
+    <path d="M18 0L10 29H0Z" fill="#cbffed"/><path d="M18 0L25 29H36Z" fill="#10c9c4"/>
+    <path d="M0 29H36L18 58Z" fill="#068eae"/><path d="M10 29H25L18 58Z" fill="#0cddad"/>
+    <path d="M0 29H10L18 58Z" fill="#5cfade"/>
+  </svg> SIMS VILLA <small>V2</small></div>
+        <strong class="sq-editor-title">Squid Game beállításai</strong>
+        <div class="sq-topbar-actions">
+          <button class="sq-button" type="button" data-sq-action="trial-picker" aria-haspopup="dialog">Próbakör</button>
+          <button class="sq-button" type="button" data-sq-action="resume-trial" hidden>Próbakör folytatása</button>
+          <details class="sq-extras"><summary>Eszközök</summary>
+            <div class="sq-tools">
+                <button class="sq-button" type="button" data-sq-action="save"><svg class="sq-icon" aria-hidden="true"><use href="/assets/icons-BaTBcwl0.svg#save"/></svg> Mentés sablonként</button>
+                <button class="sq-button" type="button" data-sq-action="load"><svg class="sq-icon" aria-hidden="true"><use href="/assets/icons-BaTBcwl0.svg#load"/></svg> Sablon betöltése</button>
+                <button class="sq-button" type="button" data-sq-action="archive"><svg class="sq-icon" aria-hidden="true"><use href="/assets/icons-BaTBcwl0.svg#archive"/></svg> Squid Game archívum</button>
+                <button class="sq-button" type="button" data-sq-action="results"><svg class="sq-icon" aria-hidden="true"><use href="/assets/icons-BaTBcwl0.svg#results"/></svg> Legutóbbi eredmények</button>
+                <button class="sq-button" type="button" data-sq-action="codex"><svg class="sq-icon" aria-hidden="true"><use href="/assets/icons-BaTBcwl0.svg#codex"/></svg> Kódex</button>
+
+              <button class="sq-button" type="button" data-sq-action="workshop-preview" aria-haspopup="dialog">Műhely-előnézet</button>
+            </div>
+          </details>
+          <button class="sq-button sq-round-tool" type="button" data-sq-action="live-settings" aria-label="Hang" title="Hang" aria-haspopup="dialog"><svg viewBox="0 0 24 24"><path d="M4 9h4l5-5v16l-5-5H4ZM16 8q4 4 0 8m3-11q7 7 0 14"/></svg></button>
+          <div id="sq-language"></div>
+          <button class="sq-button sq-round-tool" type="button" data-sq-action="home" aria-label="Főmenü" title="Főmenü"><svg viewBox="0 0 24 24"><path d="m3 11 9-8 9 8v10h-6v-8H9v8H3Z"/></svg></button>
+        </div>
+      </div>
+    </header>
+
+    <main class="sq-shell sq-main">
+      <header class="sq-hero">
+        <div class="sq-hero-copy">
+          <p class="sq-kicker">Játékbeállítások</p>
+          <h1 tabindex="-1">Squid <span>Game</span></h1>
+
+        </div>
+      </header>
+
+      <form class="sq-form" novalidate>
+        <nav class="sq-editor-nav" aria-label="Játékbeállítások">
+          <button type="button" aria-controls="sq-cast" aria-pressed="true"><small>01</small> Játékosok</button>
+          <button type="button" aria-controls="sq-options" aria-pressed="false"><small>02</small> Szabályok</button>
+          <button type="button" aria-controls="sq-tracks" aria-pressed="false"><small>03</small> Próbák</button>
+          <button type="button" aria-controls="sq-plan" aria-pressed="false"><small>04</small> Fordulók</button>
+        </nav>
+        <aside class="sq-overview" aria-label="A mérkőzés előnézete">
+          <div class="sq-poster">
+            <span class="sq-badge">Előnézet</span>
+
+            <div class="sq-poster-text">
+              <h2>Squid <em>Game</em></h2>
+              <p><span id="sq-role-name"></span> · <b id="sq-hero-size"></b> játékos · <b id="sq-hero-rounds"></b> forduló</p>
+            </div>
+          </div>
+          <figure class="sq-map-preview" aria-labelledby="sq-map-caption">
+              <div class="sq-course-visual"></div>
+              <figcaption id="sq-map-caption"><strong></strong><span></span></figcaption>
+            </figure>
+          <section class="sq-overview-list">
+            <header><h3>Fordulók <small id="sq-plan-count"></small></h3>
+              <button type="button" data-panel-link="sq-plan">Szerkesztés →</button></header>
+            <div class="sq-overview-options"><span id="sq-draw-mode"></span> <button class="sq-button sq-shuffle" type="button" data-sq-action="shuffle"><svg class="sq-icon" aria-hidden="true"><use href="/assets/icons-BaTBcwl0.svg#shuffle"/></svg> Új sorsolás</button></div>
+            <ol id="sq-mini-plan"></ol>
+          </section>
+        </aside>
+        <section id="sq-cast" class="sq-panel sq-players" aria-labelledby="sq-players-title">
+          <header class="sq-panel-header">
+            <svg class="sq-icon" aria-hidden="true"><use href="/assets/icons-BaTBcwl0.svg#players"/></svg>
+            <h2 id="sq-players-title">Játékosok</h2>
+          </header>
+          <div class="sq-panel-body">
+            <fieldset class="sq-field sqp-role">
+              <legend class="sq-field-label">Hogyan szeretnél játszani?</legend>
+              <div class="sq-segment">
+                <label class="sq-radio"><input type="radio" name="role" value="master"><span><img src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20256%20256'%3e%3cdefs%3e%3clinearGradient%20id='hood'%20x2='0'%20y2='1'%3e%3cstop%20stop-color='%23ff94b5'/%3e%3cstop%20offset='.5'%20stop-color='%23ee2267'/%3e%3cstop%20offset='1'%20stop-color='%23810037'/%3e%3c/linearGradient%3e%3cradialGradient%20id='mask'%3e%3cstop%20stop-color='%2337314c'/%3e%3cstop%20offset='1'%20stop-color='%23080c1a'/%3e%3c/radialGradient%3e%3c/defs%3e%3crect%20width='256'%20height='256'%20fill='url(%23mask)'/%3e%3cpath%20d='M12%20256Q9%20185%2063%20172Q37%20149%2056%2085Q71%2022%20128%2022T200%2085Q219%20149%20193%20172Q247%20185%20244%20256'%20fill='url(%23hood)'%20stroke='%23ffacc8'%20stroke-width='4'/%3e%3cellipse%20cx='128'%20cy='120'%20rx='66'%20ry='73'%20fill='url(%23mask)'%20stroke='%23820534'%20stroke-width='8'/%3e%3cpath%20d='M128%2081l38%2067H90Z'%20fill='none'%20stroke='%23fefbff'%20stroke-width='9'/%3e%3cpath%20d='M69%20176L126%20204L187%20176M128%20204V256'%20fill='none'%20stroke='%2352062d'%20stroke-width='8'/%3e%3c/svg%3e" alt=""><b>Játékmester</b><small>Te felügyeled a versenyt és az őröket.</small></span></label>
+                <label class="sq-radio"><input type="radio" name="role" value="player"><span><img src="/hero/plumbob-icon.webp" alt=""><b>Játékos</b><small>Egy saját Simedet irányítod a próbákon.</small></span></label>
+              </div>
+              <div id="sq-character-picker" hidden>
+                <label for="sq-character">Saját Simed</label>
+                <input type="search" id="sq-character-search" placeholder="Keresés név vagy kategória alapján" aria-label="Sim keresése" autocomplete="off">
+                <div><img alt=""><select name="characterId" id="sq-character"></select></div>
+                <p class="sq-muted">Minden próbán a saját Simeddel játszol. A Piros lámpa, zöld lámpa pályáján nyilakkal, WASD-vel vagy a képernyő gombjaival mozoghatsz. A többi próbán a pályán látod a feladatodat. Ha kiesel, véget ér a versenyed.</p>
+              </div>
+            </fieldset>
+            <fieldset class="sq-field">
+              <legend class="sq-field-label">Hány Sim induljon?</legend>
+              <div class="sq-choice-grid sq-size">
+                <label class="sq-radio">
+                  <input type="radio" name="size" value="50">
+                  <span class="sq-choice-art">
+                    <img width="720" height="420" alt="">
+                    <span class="sq-choice-check"><svg class="sq-icon" aria-hidden="true"><use href="/assets/icons-BaTBcwl0.svg#check"/></svg></span>
+                    <span class="sq-choice-copy"><b>50</b> fő<small class="sq-missing"></small></span>
+                  </span>
+                </label>
+                <label class="sq-radio">
+                  <input type="radio" name="size" value="100">
+                  <span class="sq-choice-art">
+                    <img width="720" height="420" alt="">
+                    <span class="sq-choice-check"><svg class="sq-icon" aria-hidden="true"><use href="/assets/icons-BaTBcwl0.svg#check"/></svg></span>
+                    <span class="sq-choice-copy"><b>100</b> fő<small class="sq-missing"></small></span>
+                  </span>
+                </label>
+                <label class="sq-radio">
+                  <input type="radio" name="size" value="130">
+                  <span class="sq-choice-art">
+                    <img width="720" height="420" alt="">
+                    <span class="sq-choice-check"><svg class="sq-icon" aria-hidden="true"><use href="/assets/icons-BaTBcwl0.svg#check"/></svg></span>
+                    <span class="sq-choice-copy"><b>130</b> fő<small class="sq-missing"></small></span>
+                  </span>
+                </label>
+                <label class="sq-radio">
+                  <input type="radio" name="size" value="150">
+                  <span class="sq-choice-art">
+                    <img width="720" height="420" alt="">
+                    <span class="sq-choice-check"><svg class="sq-icon" aria-hidden="true"><use href="/assets/icons-BaTBcwl0.svg#check"/></svg></span>
+                    <span class="sq-choice-copy"><b>150</b> fő<small class="sq-missing"></small></span>
+                  </span>
+                </label>
+              </div>
+            </fieldset>
+            <fieldset class="sq-field sq-pool-field" aria-describedby="sq-pool-hint">
+              <legend class="sq-field-label">Kik közül sorsoljunk?</legend>
+              <div class="sq-choice-grid sq-pool-options" id="sq-pools"></div>
+            </fieldset>
+            <template id="sq-pool-card">
+              <label class="sq-radio">
+                <input type="radio" name="pool">
+                <span class="sq-choice-art">
+                  <span class="sq-choice-check"><svg class="sq-icon" aria-hidden="true"><use href="/assets/icons-BaTBcwl0.svg#check"/></svg></span>
+                  <span class="sq-choice-copy"><b></b><small></small></span>
+                </span>
+              </label>
+            </template>
+            <div class="sq-pool-summary" role="status">
+              <strong id="sq-pool-count"></strong>
+              <p id="sq-pool-hint"></p>
+            </div>
+          </div>
+          <button type="button" class="sq-coin-manager-link" data-sq-rewards-open="squid" aria-controls="screen-squid-rewards">
+            <span class="sq-token-art" aria-hidden="true"><img src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20width='256'%20height='256'%20viewBox='0%200%20256%20256'%3e%3ctitle%3eSquid%20Érme%3c/title%3e%3cdefs%3e%3clinearGradient%20id='edge'%20x1='.2'%20y1='.15'%20x2='.82'%20y2='.91'%3e%3cstop%20stop-color='%23ff92cc'/%3e%3cstop%20offset='.34'%20stop-color='%238d1859'/%3e%3cstop%20offset='.71'%20stop-color='%23440d3d'/%3e%3cstop%20offset='1'%20stop-color='%23f5289a'/%3e%3c/linearGradient%3e%3clinearGradient%20id='rim'%20x1='.15'%20y1='.07'%20x2='.81'%20y2='.93'%3e%3cstop%20stop-color='%23ffe1f1'/%3e%3cstop%20offset='.2'%20stop-color='%23ff98d3'/%3e%3cstop%20offset='.46'%20stop-color='%23f34da9'/%3e%3cstop%20offset='.7'%20stop-color='%23a6206b'/%3e%3cstop%20offset='1'%20stop-color='%23ff72c2'/%3e%3c/linearGradient%3e%3cradialGradient%20id='enamel'%20cx='.36'%20cy='.24'%20r='.77'%3e%3cstop%20stop-color='%23611643'/%3e%3cstop%20offset='.58'%20stop-color='%232e1130'/%3e%3cstop%20offset='1'%20stop-color='%23170d21'/%3e%3c/radialGradient%3e%3clinearGradient%20id='marks'%20x2='0'%20y2='1'%3e%3cstop%20stop-color='%23ffe7f5'/%3e%3cstop%20offset='.34'%20stop-color='%23ffaad9'/%3e%3cstop%20offset='1'%20stop-color='%23fa4eab'/%3e%3c/linearGradient%3e%3cpattern%20id='texture'%20width='8'%20height='8'%20patternUnits='userSpaceOnUse'%20patternTransform='rotate(40)'%3e%3cpath%20d='M0%200h8M0%204h8'%20stroke='%23ffb8e4'%20stroke-width='.45'%20opacity='.26'/%3e%3c/pattern%3e%3cg%20id='shapes'%20fill='none'%20stroke-linecap='round'%20stroke-linejoin='round'%3e%3ccircle%20cx='68'%20cy='121'%20r='15.7'/%3e%3cpath%20d='m121%20103%2018%2032h-36z'/%3e%3crect%20x='160'%20y='106'%20width='30'%20height='30'%20rx='2'/%3e%3c/g%3e%3c/defs%3e%3cg%3e%3ccircle%20cx='132'%20cy='134'%20r='108'%20fill='url(%23edge)'%20stroke='%23290c25'%20stroke-width='3.5'/%3e%3ccircle%20cx='132'%20cy='134'%20r='104'%20fill='none'%20stroke='%23ff9dd2'%20stroke-opacity='.46'%20stroke-width='6'%20stroke-dasharray='1.7%205'/%3e%3cpath%20d='M133%20241c53%200%2096-36%20104-86'%20fill='none'%20stroke='%23ff70bd'%20stroke-width='2'%20stroke-linecap='round'%20opacity='.66'/%3e%3ccircle%20cx='122'%20cy='120'%20r='107'%20fill='url(%23rim)'%20stroke='%23491036'%20stroke-width='3'/%3e%3ccircle%20cx='122'%20cy='120'%20r='102.5'%20fill='none'%20stroke='%23ffe0f4'%20stroke-opacity='.66'%20stroke-width='1.8'/%3e%3ccircle%20cx='122'%20cy='120'%20r='97'%20fill='none'%20stroke='%23651341'%20stroke-opacity='.46'%20stroke-width='5'%20stroke-dasharray='1.3%204.65'/%3e%3ccircle%20cx='122'%20cy='120'%20r='89'%20fill='url(%23enamel)'%20stroke='%23561238'%20stroke-width='3'/%3e%3ccircle%20cx='122'%20cy='120'%20r='87'%20fill='url(%23texture)'%20opacity='.48'/%3e%3ccircle%20cx='122'%20cy='120'%20r='84.5'%20fill='none'%20stroke='%23fd8bc9'%20stroke-opacity='.52'%20stroke-width='1.5'/%3e%3cpath%20d='M54%2088a75%2075%200%200%201%2054-41m83%20107a75%2075%200%200%201-48%2038'%20fill='none'%20stroke='%23fd8bc9'%20stroke-width='1.4'%20stroke-linecap='round'%20opacity='.5'/%3e%3cpath%20d='m122%2062%204.8%207-4.8%207-4.8-7zM122%20163l4.8%207-4.8%207-4.8-7z'%20fill='%23ff95cf'/%3e%3cpath%20d='M102%2069h8m24%200h8m-40%20101h8m24%200h8'%20stroke='%23ad4c82'%20stroke-width='1.6'%20stroke-linecap='round'/%3e%3cuse%20href='%23shapes'%20transform='translate(0%202.4)'%20stroke='%23130916'%20stroke-width='10.8'/%3e%3cuse%20href='%23shapes'%20stroke='url(%23marks)'%20stroke-width='6.8'/%3e%3cpath%20d='M47%2054a100%20100%200%200%201%2041-28m54%20195a102%20102%200%200%200%2031-12'%20fill='none'%20stroke='%23ffe2f2'%20stroke-width='2.8'%20stroke-linecap='round'%20opacity='.88'/%3e%3c/g%3e%3c/svg%3e" width="92" height="92" alt=""></span>
+            <span class="sq-token-copy"><b>Squid Game érmék</b><small>Nézd meg a Simek ranglistáját, érméit és jelvényeit.</small></span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+          </button>
+        </section>
+
+        <section id="sq-options" hidden class="sq-panel sq-rules" aria-labelledby="sq-rules-title">
+          <header class="sq-panel-header">
+            <svg class="sq-icon" aria-hidden="true"><use href="/assets/icons-BaTBcwl0.svg#rules"/></svg>
+            <h2 id="sq-rules-title">Szabályok</h2>
+          </header>
+          <div class="sq-panel-body sq-rules-body">
+          <div class="sq-rule-group sq-game-selection">
+            <fieldset class="sq-field sq-rule-field">
+              <legend class="sq-field-label">Melyik próbával induljon a verseny?</legend>
+              <div class="sq-segment">
+                <label class="sq-radio"><input type="radio" name="opener" value="red-green" checked><span>Piros lámpa, zöld lámpa</span></label>
+                <label class="sq-radio"><input type="radio" name="opener" value="grouping"><span>Csoportosulás</span></label>
+                <label class="sq-radio"><input type="radio" name="opener" value="dodgeball"><span>Kidobós</span></label>
+                <label class="sq-radio"><input type="radio" name="opener" value="flag-capture"><span>Zászlórablás</span></label>
+              </div>
+            </fieldset>
+
+          </div>
+          <section class="sq-rule-group" aria-labelledby="sq-match-rules-title">
+            <h3 id="sq-match-rules-title">A menet szabályai</h3>
+            <fieldset class="sq-field sq-rule-field">
+              <legend class="sq-field-label">Kiesések</legend>
+              <div class="sq-segment sq-elimination-modes">
+                <label class="sq-radio"><input type="radio" name="eliminationMode" value="random"><span><svg class="sq-icon" aria-hidden="true"><use href="/assets/icons-BaTBcwl0.svg#shuffle"/></svg> Véletlenszerű kiesés</span></label>
+                <label class="sq-radio"><input type="radio" name="eliminationMode" value="specified"><span><svg class="sq-icon" aria-hidden="true"><use href="/assets/icons-BaTBcwl0.svg#rules"/></svg> Megadott kiesés</span></label>
+              </div>
+            </fieldset>
+            <fieldset class="sq-field sq-rule-field" aria-describedby="sq-count-hint">
+              <legend class="sq-field-label"><svg class="sq-icon" aria-hidden="true"><use href="/assets/icons-BaTBcwl0.svg#rounds"/></svg> Fordulószám</legend>
+              <div class="sq-count-modes">
+                <button class="sq-button" type="button" data-sq-action="automatic" aria-pressed="false" aria-describedby="sq-count-hint">Automatikus</button>
+              </div>
+              <div class="sq-stepper">
+                <button class="sq-button" type="button" data-sq-action="decrease" aria-label="Fordulószám csökkentése"><svg class="sq-icon" aria-hidden="true"><use href="/assets/icons-BaTBcwl0.svg#minus"/></svg></button>
+                <output id="sq-round-count" aria-label="Fordulószám">6</output>
+                <button class="sq-button" type="button" data-sq-action="increase" aria-label="Fordulószám növelése"><svg class="sq-icon" aria-hidden="true"><use href="/assets/icons-BaTBcwl0.svg#plus"/></svg></button>
+              </div>
+              <p class="sq-muted sq-field-hint" id="sq-count-hint"></p>
+            </fieldset>
+
+            <label class="sq-field sq-rule-field">
+              <span class="sq-field-label">Finálé</span>
+              <select class="sq-button sq-finale-select" name="finale">
+                <option value="squid-court">Tintahal játék</option>
+                <option value="sky-squid">Égi tintahal</option>
+                <option value="balance">Mérleg · pontosan 5 játékos</option>
+              </select>
+            </label>
+            <label class="sq-alliance">
+              <svg class="sq-icon" aria-hidden="true"><use href="/assets/icons-BaTBcwl0.svg#alliance"/></svg>
+              <span><strong>Szövetségek engedélyezése</strong><small>A 2–5 fős szövetségek befolyásolják a játékosok döntéseit. A tagság fordulók között változhat.</small></span>
+              <input type="checkbox" name="alliances" role="switch">
+            </label>
+          </section>
+          <section class="sq-rule-group sq-game-rules" aria-labelledby="sq-game-rules-title">
+            <h3 id="sq-game-rules-title">Játékonkénti beállítások</h3>
+            <details>
+              <summary><svg class="sq-icon" aria-hidden="true"><use href="/assets/icons-BaTBcwl0.svg#lights-out"/></svg><strong>Éjszakai különjáték</strong><span data-rule-current="lightsOut"></span></summary>
+              <fieldset class="sq-field sq-rule-field" aria-describedby="sq-lights-hint">
+              <legend class="sq-field-label">Kiesési erősség</legend>
+              <div class="sq-segment sq-intensity">
+                <label class="sq-radio"><input type="radio" name="lightsOut" value="low"><span><svg class="sq-icon" aria-hidden="true"><use href="/assets/icons-BaTBcwl0.svg#low"/></svg> Enyhe</span></label>
+                <label class="sq-radio"><input type="radio" name="lightsOut" value="medium"><span><svg class="sq-icon" aria-hidden="true"><use href="/assets/icons-BaTBcwl0.svg#medium"/></svg> Közepes</span></label>
+                <label class="sq-radio"><input type="radio" name="lightsOut" value="high"><span><svg class="sq-icon" aria-hidden="true"><use href="/assets/icons-BaTBcwl0.svg#high"/></svg> Erős</span></label>
+              </div>
+              <p class="sq-muted sq-field-hint" id="sq-lights-hint"></p>
+              </fieldset>
+            </details>
+            <details>
+              <summary><svg class="sq-icon" aria-hidden="true"><use href="/assets/icons-BaTBcwl0.svg#grouping"/></svg><strong>Kidobós</strong><span data-rule-current="dodgeballTeamOut"></span></summary>
+              <label class="sq-alliance">
+              <span><strong>A vesztes csapat kiesik</strong><small>Kikapcsolva mindkét térfél pozitív HP-jú játékosai továbbjutnak.</small></span>
+              <input type="checkbox" name="dodgeballTeamOut" role="switch" checked>
+              </label>
+            </details>
+            <details>
+              <summary><svg class="sq-icon" aria-hidden="true"><use href="/assets/icons-BaTBcwl0.svg#rounds"/></svg><strong>Elszabadult metró</strong><span data-rule-current="metroCars"></span></summary>
+              <label class="sq-field sq-rule-field">
+              <span class="sq-field-label">Metrókocsik száma</span>
+              <select class="sq-button sq-finale-select" name="metroCars" aria-describedby="sq-metro-hint">
+                <option value="1">1</option><option value="2">2</option><option value="3">3</option>
+                <option value="4" selected>4</option>
+                <option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option>
+              </select>
+              <small class="sq-muted sq-field-hint" id="sq-metro-hint">Elszabadult metró</small>
+              </label>
+            </details>
+            <details>
+              <summary><svg class="sq-icon" aria-hidden="true"><use href="/assets/icons-BaTBcwl0.svg#lights-out"/></svg><strong>Magánzárka</strong><span data-rule-current="solitaryRounds"></span></summary>
+              <label class="sq-field sq-rule-field">
+              <span class="sq-field-label">Belső körök száma</span>
+              <select class="sq-button sq-finale-select" name="solitaryRounds">
+                <option value="4" selected>4 kör</option><option value="6">6 kör</option><option value="8">8 kör</option>
+              </select>
+              </label>
+            </details>
+          </section>
+
+          </div>
+        </section>
+          <section id="sq-plan" hidden class="sq-preview sq-panel" aria-labelledby="sq-preview-title">
+              <header class="sq-preview-header">
+                <h3 id="sq-preview-title"><svg class="sq-icon" aria-hidden="true"><use href="/assets/icons-BaTBcwl0.svg#rounds"/></svg> Fordulók előnézete</h3>
+                <p class="sq-muted" id="sq-round-summary" role="status"></p>
+              </header>
+              <p class="sq-muted sq-round-empty" id="sq-round-empty" hidden>Válassz egy vagy több játékot a fordulósor összeállításához.</p>
+              <ol class="sq-round-list" id="sq-round-list"></ol>
+            </section>
+        <section id="sq-tracks" hidden class="sq-panel sq-games" aria-labelledby="sq-games-title">
+          <header class="sq-panel-header">
+            <svg class="sq-icon" aria-hidden="true"><use href="/assets/icons-BaTBcwl0.svg#games"/></svg>
+            <h2 id="sq-games-title">A fordulók játékai</h2>
+            <span class="sq-panel-meta" id="sq-game-count"></span>
+          </header>
+          <div class="sq-panel-body">
+
+
+            <fieldset class="sq-field sq-rule-field">
+              <legend class="sq-field-label">Játékok kiválasztása</legend>
+              <div class="sq-segment">
+                <label class="sq-radio"><input type="radio" name="mode" value="random" aria-describedby="sq-mode-hint"><span><svg class="sq-icon" aria-hidden="true"><use href="/assets/icons-BaTBcwl0.svg#shuffle"/></svg> Véletlenszerű</span></label>
+                <label class="sq-radio"><input type="radio" name="mode" value="manual" aria-describedby="sq-mode-hint"><span><svg class="sq-icon" aria-hidden="true"><use href="/assets/icons-BaTBcwl0.svg#hand"/></svg> Kézi választás</span></label>
+              </div>
+              <p class="sq-muted sq-field-hint" id="sq-mode-hint"></p>
+            </fieldset>
+            <div class="sq-game-grid" id="sq-game-grid"></div>
+
+          </div>
+        </section>
+        <div class="sq-actions">
+              <p id="sq-help"></p>
+              <button class="sq-button" type="button" data-editor-next>Tovább →</button>
+              <p class="sq-elimination-issue" id="sq-plan-issue" role="status"></p>
+              <button class="sq-button sq-primary" type="submit" aria-describedby="sq-plan-issue">
+                <svg class="sq-icon" aria-hidden="true"><use href="/assets/icons-BaTBcwl0.svg#play"/></svg> Játék indítása
+              </button>
+
+              <button class="sq-button" type="button" data-sq-action="resume" hidden>Mérkőzés folytatása</button>
+
+              <p class="sq-muted sq-feedback" id="sq-feedback" role="status"></p>
+            </div>
+      </form>
+    </main>
+
+    <div id="sq-live" hidden>
+      <div id="sq-match-opening" hidden></div>
+      <div id="sq-round-stairway" hidden></div>
+      <div id="sq-match-race" hidden></div>
+      <div id="sq-match-minigame" hidden></div>
+      <div id="sq-trial-race" hidden></div>
+      <div id="sq-trial-minigame" hidden></div>
+      <div id="sq-match-view" hidden></div>
+    </div>
+
+    <dialog class="sq-dialog" aria-labelledby="sq-dialog-title">
+      <div class="sq-dialog-header">
+        <h2 id="sq-dialog-title"></h2>
+        <form method="dialog"><button class="sq-button" autofocus>Bezárás</button></form>
+      </div>
+      <div class="sq-dialog-body" id="sq-dialog-body"></div>
+    </dialog>
+  </div>
+
+  <div id="screen-squid-rewards" class="screen">
+    <header class="sq-rewards-bar">
+      <div class="sq-rewards-wrap sq-rewards-bar-inner">
+        <button class="sq-rewards-back" type="button" data-sq-rewards-back><span aria-hidden="true">←</span> Vissza</button>
+        <nav class="sq-rewards-tabs" role="tablist" aria-label="Squid Érme">
+          <button type="button" role="tab" id="sq-rewards-tab-badges" aria-controls="sq-rewards-badges" aria-selected="true">Jelvények</button>
+          <button type="button" role="tab" id="sq-rewards-tab-ranking" aria-controls="sq-rewards-ranking" aria-selected="false" tabindex="-1">Toplista</button>
+        </nav>
+        <span class="sq-rewards-brand">Squid Game</span>
+      </div>
+      <div class="sq-rewards-roster" data-sq-rewards-roster>
+        <div class="sq-rewards-wrap sq-rewards-roster-inner">
+          <input type="search" data-sq-rewards-search aria-label="Játékos keresése" aria-controls="sq-rewards-avatars" placeholder="Játékos keresése" autocomplete="off">
+          <button type="button" class="sq-rewards-roster-arrow" data-sq-avatar-page="-1" aria-controls="sq-rewards-avatars" aria-label="Előző avatarok">←</button>
+          <div class="sq-rewards-avatar-strip">
+            <div class="sq-rewards-avatars" id="sq-rewards-avatars" role="group" aria-label="Játékosok avatarjai"></div>
+            <p class="sq-rewards-roster-empty" data-sq-roster-empty role="status" hidden>Nincs találat.</p>
+          </div>
+          <button type="button" class="sq-rewards-roster-arrow" data-sq-avatar-page="1" aria-controls="sq-rewards-avatars" aria-label="Következő avatarok">→</button>
+        </div>
+      </div>
+    </header>
+    <main class="sq-rewards-main" aria-labelledby="sq-rewards-title">
+      <div class="sq-rewards-hero">
+        <div class="sq-rewards-wrap sq-rewards-hero-inner">
+          <div class="sq-rewards-intro">
+            <h1 id="sq-rewards-title" tabindex="-1">Squid <em>Érme</em></h1>
+            <div data-sq-rewards-balance></div>
+            <p class="sq-rewards-ranking-intro" data-sq-rewards-ranking-intro hidden>A játékosok rangsora a lezárt futamokon összegyűjtött Squid Érmék alapján.</p>
+          </div>
+          <img class="sq-rewards-hero-coin" src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20width='256'%20height='256'%20viewBox='0%200%20256%20256'%3e%3ctitle%3eSquid%20Érme%3c/title%3e%3cdefs%3e%3clinearGradient%20id='edge'%20x1='.2'%20y1='.15'%20x2='.82'%20y2='.91'%3e%3cstop%20stop-color='%23ff92cc'/%3e%3cstop%20offset='.34'%20stop-color='%238d1859'/%3e%3cstop%20offset='.71'%20stop-color='%23440d3d'/%3e%3cstop%20offset='1'%20stop-color='%23f5289a'/%3e%3c/linearGradient%3e%3clinearGradient%20id='rim'%20x1='.15'%20y1='.07'%20x2='.81'%20y2='.93'%3e%3cstop%20stop-color='%23ffe1f1'/%3e%3cstop%20offset='.2'%20stop-color='%23ff98d3'/%3e%3cstop%20offset='.46'%20stop-color='%23f34da9'/%3e%3cstop%20offset='.7'%20stop-color='%23a6206b'/%3e%3cstop%20offset='1'%20stop-color='%23ff72c2'/%3e%3c/linearGradient%3e%3cradialGradient%20id='enamel'%20cx='.36'%20cy='.24'%20r='.77'%3e%3cstop%20stop-color='%23611643'/%3e%3cstop%20offset='.58'%20stop-color='%232e1130'/%3e%3cstop%20offset='1'%20stop-color='%23170d21'/%3e%3c/radialGradient%3e%3clinearGradient%20id='marks'%20x2='0'%20y2='1'%3e%3cstop%20stop-color='%23ffe7f5'/%3e%3cstop%20offset='.34'%20stop-color='%23ffaad9'/%3e%3cstop%20offset='1'%20stop-color='%23fa4eab'/%3e%3c/linearGradient%3e%3cpattern%20id='texture'%20width='8'%20height='8'%20patternUnits='userSpaceOnUse'%20patternTransform='rotate(40)'%3e%3cpath%20d='M0%200h8M0%204h8'%20stroke='%23ffb8e4'%20stroke-width='.45'%20opacity='.26'/%3e%3c/pattern%3e%3cg%20id='shapes'%20fill='none'%20stroke-linecap='round'%20stroke-linejoin='round'%3e%3ccircle%20cx='68'%20cy='121'%20r='15.7'/%3e%3cpath%20d='m121%20103%2018%2032h-36z'/%3e%3crect%20x='160'%20y='106'%20width='30'%20height='30'%20rx='2'/%3e%3c/g%3e%3c/defs%3e%3cg%3e%3ccircle%20cx='132'%20cy='134'%20r='108'%20fill='url(%23edge)'%20stroke='%23290c25'%20stroke-width='3.5'/%3e%3ccircle%20cx='132'%20cy='134'%20r='104'%20fill='none'%20stroke='%23ff9dd2'%20stroke-opacity='.46'%20stroke-width='6'%20stroke-dasharray='1.7%205'/%3e%3cpath%20d='M133%20241c53%200%2096-36%20104-86'%20fill='none'%20stroke='%23ff70bd'%20stroke-width='2'%20stroke-linecap='round'%20opacity='.66'/%3e%3ccircle%20cx='122'%20cy='120'%20r='107'%20fill='url(%23rim)'%20stroke='%23491036'%20stroke-width='3'/%3e%3ccircle%20cx='122'%20cy='120'%20r='102.5'%20fill='none'%20stroke='%23ffe0f4'%20stroke-opacity='.66'%20stroke-width='1.8'/%3e%3ccircle%20cx='122'%20cy='120'%20r='97'%20fill='none'%20stroke='%23651341'%20stroke-opacity='.46'%20stroke-width='5'%20stroke-dasharray='1.3%204.65'/%3e%3ccircle%20cx='122'%20cy='120'%20r='89'%20fill='url(%23enamel)'%20stroke='%23561238'%20stroke-width='3'/%3e%3ccircle%20cx='122'%20cy='120'%20r='87'%20fill='url(%23texture)'%20opacity='.48'/%3e%3ccircle%20cx='122'%20cy='120'%20r='84.5'%20fill='none'%20stroke='%23fd8bc9'%20stroke-opacity='.52'%20stroke-width='1.5'/%3e%3cpath%20d='M54%2088a75%2075%200%200%201%2054-41m83%20107a75%2075%200%200%201-48%2038'%20fill='none'%20stroke='%23fd8bc9'%20stroke-width='1.4'%20stroke-linecap='round'%20opacity='.5'/%3e%3cpath%20d='m122%2062%204.8%207-4.8%207-4.8-7zM122%20163l4.8%207-4.8%207-4.8-7z'%20fill='%23ff95cf'/%3e%3cpath%20d='M102%2069h8m24%200h8m-40%20101h8m24%200h8'%20stroke='%23ad4c82'%20stroke-width='1.6'%20stroke-linecap='round'/%3e%3cuse%20href='%23shapes'%20transform='translate(0%202.4)'%20stroke='%23130916'%20stroke-width='10.8'/%3e%3cuse%20href='%23shapes'%20stroke='url(%23marks)'%20stroke-width='6.8'/%3e%3cpath%20d='M47%2054a100%20100%200%200%201%2041-28m54%20195a102%20102%200%200%200%2031-12'%20fill='none'%20stroke='%23ffe2f2'%20stroke-width='2.8'%20stroke-linecap='round'%20opacity='.88'/%3e%3c/g%3e%3c/svg%3e" width="256" height="256" alt="" decoding="async">
+        </div>
+      </div>
+      <div class="sq-rewards-wrap sq-rewards-content">
+        <section id="sq-rewards-badges" role="tabpanel" aria-labelledby="sq-rewards-tab-badges">
+          <h2 id="sq-rewards-grid-title">Teljesítményjelvények</h2>
+          <ul class="sq-rewards-grid" aria-labelledby="sq-rewards-grid-title"></ul>
+        </section>
+        <section id="sq-rewards-ranking" role="tabpanel" aria-labelledby="sq-rewards-tab-ranking" hidden></section>
+      </div>
+    </main>
+  </div>
+  <p id="sq-loading" role="status">Simek betöltése…</p>
+  <p id="sq-save-warning" hidden role="alert">A helyi mentés sikertelen. Felszabadíthatsz tárhelyet, amíg a játék nyitva van.</p>
+</body>
+</html>
