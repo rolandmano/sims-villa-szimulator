@@ -1,0 +1,66 @@
+.sv.air-watch .air-side {
+  --viewer-text-size: clamp(16px, 1vw, 18px);
+  --viewer-label-size: clamp(14px, .85vw, 16px);
+  --viewer-avatar-size: 34px;
+}
+
+.sv.air-watch .air-side .sv-pills button {
+  min-height: 42px;
+  font-size: var(--viewer-label-size);
+}
+
+.sv.air-watch .air-side .sv-stream header h2 {
+  font-size: 23px;
+}
+
+.sv.air-watch .air-side .sv-stream header button,
+.sv.air-watch .air-side .air-feed-tools button,
+.sv.air-watch .air-side :is(.sv-reacts, .mp-interact) :is(button, span) {
+  font-size: var(--viewer-label-size);
+}
+
+.sv.air-watch .air-side :is(.sv-author strong, .air-byline, .mp-byline) {
+  overflow-wrap: anywhere;
+}
+
+html:not([data-chat-size]) .air-watch.sv .air-side :is(.sv-author, .air-byline, .mp-byline) {
+  font-size: var(--viewer-label-size);
+}
+
+html:not([data-chat-size]) .air-watch.sv .air-side :is(.sv-posts p, .sv-thread input, .mp-row p, .mp-compose input, .mp-interact input, .air-fan) {
+  font-size: var(--viewer-text-size);
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.sv.air-watch .air-side :is(.sv-thread input, .mp-compose input) {
+  min-width: 0;
+  flex: 1;
+}
+
+.sv.air-watch .air-side :is(.sv-author, .mp-wall-comment) > :is(img, i, .sv-avatar-frame),
+.sv.air-watch .air-side :is(.sv-author, .mp-wall-comment) > .sv-avatar-frame > :is(.sv-face, .mp-avatar) {
+  width: var(--viewer-avatar-size) !important;
+  height: var(--viewer-avatar-size) !important;
+  flex-shrink: 0;
+}
+
+.sv.air-watch .air-side .sv-ranks button[data-resident] {
+  min-height: 64px;
+  overflow-wrap: anywhere;
+}
+
+html:not([data-rank-size]) .air-watch.sv .air-side .sv-ranks button[data-resident] {
+  font-size: calc(var(--viewer-text-size) + 1px);
+  line-height: 1.3;
+}
+
+.sv.air-watch .air-side .sv-ranks button[data-resident] > .sv-face {
+  width: 42px !important;
+  height: 42px !important;
+  flex-shrink: 0;
+}
+
+.sv.air-watch .air-side .sv-ranks button[data-resident] > svg {
+  flex-shrink: 0;
+}
