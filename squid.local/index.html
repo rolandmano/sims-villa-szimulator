@@ -5,11 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Squid Game · Sims Villa</title>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@500;600;700;800;900&family=Outfit:wght@300;400;500;600;700&family=Bebas+Neue&family=Caveat:wght@400;700&display=swap" rel="stylesheet">
-  <script type="module" crossorigin src="/assets/index-CLtXwOm3.js"></script>
+  <script type="module" crossorigin src="/assets/index-Bt69lj_Q.js"></script>
   <link rel="modulepreload" crossorigin href="/assets/simAvatarArtwork-CWiOSCW1.js">
   <link rel="modulepreload" crossorigin href="/assets/client-DX25pZvQ.js">
   <link rel="stylesheet" crossorigin href="/assets/simAvatarArtwork-CqB_OneP.css">
-  <link rel="stylesheet" crossorigin href="/assets/index-Dmd2qRK_.css">
+  <link rel="stylesheet" crossorigin href="/assets/index-C8_Njh2k.css">
 </head>
 <body>
   <div id="screen-squid" class="screen" data-sq-uniforms-off>
@@ -174,6 +174,13 @@
                 <label class="sq-radio"><input type="radio" name="opener" value="grouping"><span>Csoportosulás</span></label>
                 <label class="sq-radio"><input type="radio" name="opener" value="dodgeball"><span>Kidobós</span></label>
                 <label class="sq-radio"><input type="radio" name="opener" value="flag-capture"><span>Zászlórablás</span></label>
+              </div>
+              <div class="sq-opening-losses">
+                <label class="sq-eliminated"><span>Nyitóforduló kiesői</span>
+                  <input type="number" min="0" step="1" name="openingLosses" inputmode="numeric">
+                </label>
+                <strong id="sq-opening-left" aria-live="polite"></strong>
+                <small>Alapból a mezőny fele esik ki. Az első próbán a rangsor dönt, a többi forduló kiesési szabályától függetlenül.</small>
               </div>
             </fieldset>
 
