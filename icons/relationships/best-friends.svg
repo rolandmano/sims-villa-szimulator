@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" stroke-linecap="round" stroke-linejoin="round">
+  <linearGradient id="gem" x2=".2" y2="1">
+    <stop stop-color="#fff8bf"/><stop offset=".48" stop-color="#ffce50"/><stop offset="1" stop-color="#ff8a30"/>
+  </linearGradient>
+  <style>
+    @media (prefers-reduced-motion:no-preference) {
+      .motion { transform-origin:16px 16px; animation:twinkle 3.6s ease-in-out infinite }
+      @keyframes twinkle { 0%,36%,100%{transform:rotate(0)} 12%{transform:rotate(-8deg)} 24%{transform:rotate(6deg)} }
+      .shine { animation:glint 3s ease-in-out infinite }
+      @keyframes glint { 0%,60%,100% { transform:scale(.72); opacity:.7 } 78% { transform:scale(1.12); opacity:1 } }
+    }
+    #still:target * { animation:none }
+  </style>
+  <g id="still" fill="url(#gem)">
+    <g class="motion">
+      <path d="M16 2 20.6 10.6 30 12 23 19 24.7 29 16 24.2 7.3 29 9 19 2 12 11.4 10.6Z" stroke="#fff1a0" stroke-width="1.5"/>
+      <path d="M16 2V16L2 12 11.4 10.6Z" fill="#fff8b6"/>
+      <path d="M16 16 23 19 24.7 29Z" fill="#ff8828"/>
+      <path d="M16 28C12 25 2 18 2 11C2 3 12 1 16 8C20 1 30 3 30 11C30 18 20 25 16 28Z" transform="translate(9.6 10.2) scale(.4)" fill="#b44925"/>
+    </g>
+    <g transform="translate(26 6) scale(0.86)"><path class="shine" fill="#fffada" d="M0-5Q.7-.7 5 0Q.7.7 0 5Q-.7.7-5 0Q-.7-.7 0-5Z"/></g>
+  </g>
+</svg>

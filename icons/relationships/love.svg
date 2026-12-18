@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" stroke-linecap="round" stroke-linejoin="round">
+  <linearGradient id="gem" x2=".2" y2="1">
+    <stop stop-color="#ffe0f4"/><stop offset=".48" stop-color="#ff74b1"/><stop offset="1" stop-color="#ee2867"/>
+  </linearGradient>
+  <style>
+    @media (prefers-reduced-motion:no-preference) {
+      .motion { transform-origin:16px 16px; animation:heartbeat 2.8s ease-in-out infinite }
+      @keyframes heartbeat { 0%,12%,27%,100%{transform:scale(1)} 7%{transform:scale(1.09)} 19%{transform:scale(1.05)} }
+      .shine { animation:glint 3s ease-in-out infinite }
+      @keyframes glint { 0%,60%,100% { transform:scale(.72); opacity:.7 } 78% { transform:scale(1.12); opacity:1 } }
+    }
+    #still:target * { animation:none }
+  </style>
+  <g id="still" fill="url(#gem)">
+    <g class="motion">
+      <path d="M16 28C12 25 2 18 2 11C2 3 12 1 16 8C20 1 30 3 30 11C30 18 20 25 16 28Z" stroke="#ffbada" stroke-width="1.3"/>
+      <path d="M6 12Q6 8 10 8" stroke="white" fill="none" stroke-width="2.4"/>
+      <path d="M16 26 26 14Q23 21 16 26" fill="#bc215f"/>
+    </g>
+    <g transform="translate(25 6) scale(1)"><path class="shine" fill="#fffada" d="M0-5Q.7-.7 5 0Q.7.7 0 5Q-.7.7-5 0Q-.7-.7 0-5Z"/></g>
+  </g>
+</svg>

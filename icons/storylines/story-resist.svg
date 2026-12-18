@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" stroke-linecap="round" stroke-linejoin="round">
+  <linearGradient id="gem" x2=".2" y2="1">
+    <stop stop-color="#efffff"/><stop offset=".48" stop-color="#98daff"/><stop offset="1" stop-color="#6186ef"/>
+  </linearGradient>
+  <style>
+    @media (prefers-reduced-motion:no-preference) {
+      .motion { transform-origin:14px 14px; animation:shake 4.12s ease-in-out infinite }
+      @keyframes shake { 0%,6%,18%,100%{transform:translateX(0)} 3%,12%{transform:translateX(-1.3px)} 9%,15%{transform:translateX(1.3px)} }
+    }
+    #still:target * { animation:none }
+  </style>
+  <g id="still" fill="url(#gem)">
+    <g class="motion"><g transform="translate(0.4 0.4) scale(0.83)"><path d="M2 7Q9 3 16 10Q23 3 30 7L28 21Q24 29 16 21Q8 29 4 21Z"/><path d="M6 12 14 16Q6 21 6 12M26 12 18 16Q26 21 26 12" fill="#20204c"/></g></g>
+    <g transform="translate(24 24)"><circle cx="0" cy="0" r="7.6" fill="#20204c"/><circle cx="0" cy="0" r="6.6" fill="#304788"/><g transform="translate(-5 -5) scale(0.32)"><path fill="#fff" d="M1 16Q16 -6 31 16Q16 38 1 16Z"/><circle cx="16" cy="16" r="8" fill="#20204c"/><circle cx="16" cy="16" r="4" fill="#67ffe1"/><circle cx="14" cy="14" r="2" fill="#fff9ea"/></g></g>
+  </g>
+</svg>

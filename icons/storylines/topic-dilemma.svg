@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" stroke-linecap="round" stroke-linejoin="round">
+  <linearGradient id="gem" x2=".2" y2="1">
+    <stop stop-color="#fff8bf"/><stop offset=".48" stop-color="#ffce50"/><stop offset="1" stop-color="#ff8a30"/>
+  </linearGradient>
+  <style>
+    @media (prefers-reduced-motion:no-preference) {
+      .motion { transform-origin:16px 16px; animation:tilt 4.35s ease-in-out infinite }
+      @keyframes tilt { 0%,36%,100%{transform:rotate(0)} 12%{transform:rotate(-8deg)} 24%{transform:rotate(6deg)} }
+    }
+    #still:target * { animation:none }
+  </style>
+  <g id="still" fill="url(#gem)">
+    <g class="motion"><path d="M16 5V28M10 29H22M5 9H27M7 9 2 20H12L7 9M25 9 20 20H30L25 9" stroke="url(#gem)" stroke-width="2.6" fill="none"/><path d="M1 19H13Q7 30 1 19M19 19H31Q25 30 19 19" fill="#ffda65"/><circle cx="16" cy="7" r="4" fill="#fff9ea"/></g>
+  </g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" stroke-linecap="round" stroke-linejoin="round">
+  <linearGradient id="gem" x2=".2" y2="1">
+    <stop stop-color="#ffe0f4"/><stop offset=".48" stop-color="#ff74b1"/><stop offset="1" stop-color="#ee2867"/>
+  </linearGradient>
+  <style>
+    @media (prefers-reduced-motion:no-preference) {
+      .motion { transform-origin:14px 14px; animation:shake 4.12s ease-in-out infinite }
+      @keyframes shake { 0%,6%,18%,100%{transform:translateX(0)} 3%,12%{transform:translateX(-1.3px)} 9%,15%{transform:translateX(1.3px)} }
+      .shine { animation:glint 3s ease-in-out infinite }
+      @keyframes glint { 0%,60%,100% { transform:scale(.72); opacity:.7 } 78% { transform:scale(1.12); opacity:1 } }
+    }
+    #still:target * { animation:none }
+  </style>
+  <g id="still" fill="url(#gem)">
+    <g class="motion"><g transform="translate(0.4 0.4) scale(0.83)"><path d="M12 8A9 9 0 1 1 11.9 8" stroke="url(#gem)" stroke-width="4" fill="none"/><path d="M21 6A9 9 0 1 1 20.9 6" stroke="#ff96c3" stroke-width="4" fill="none"/><g transform="translate(24 5) scale(0.85)"><path class="shine" fill="#fffada" d="M0-5Q.7-.7 5 0Q.7.7 0 5Q-.7.7-5 0Q-.7-.7 0-5Z"/></g></g></g>
+    <g transform="translate(24 24)"><circle cx="0" cy="0" r="7.6" fill="#20204c"/><circle cx="0" cy="0" r="6.6" fill="#683795"/><path d="M0 -5 -4 1H-1L-2 5 4 -1H1L3 -5Z" fill="#ffda65"/></g>
+  </g>
+</svg>

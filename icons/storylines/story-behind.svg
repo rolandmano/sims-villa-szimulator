@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" stroke-linecap="round" stroke-linejoin="round">
+  <linearGradient id="gem" x2=".2" y2="1">
+    <stop stop-color="#ffddbd"/><stop offset=".48" stop-color="#ff746c"/><stop offset="1" stop-color="#ed3256"/>
+  </linearGradient>
+  <style>
+    @media (prefers-reduced-motion:no-preference) {
+      .motion { transform-origin:14px 14px; animation:shake 4.12s ease-in-out infinite }
+      @keyframes shake { 0%,6%,18%,100%{transform:translateX(0)} 3%,12%{transform:translateX(-1.3px)} 9%,15%{transform:translateX(1.3px)} }
+    }
+    #still:target * { animation:none }
+  </style>
+  <g id="still" fill="url(#gem)">
+    <g class="motion"><g transform="translate(0.4 0.4) scale(0.83)"><rect x="2" y="6" width="28" height="21" rx="4"/><path d="M4 9 16 18 28 9" stroke="#20204c" stroke-width="2.4" fill="none"/><path d="M4 25 11 18M28 25 21 18" stroke="#ffffff99" stroke-width="2" fill="none"/></g></g>
+    <g transform="translate(24 24)"><circle cx="0" cy="0" r="7.6" fill="#20204c"/><circle cx="0" cy="0" r="6.6" fill="#6035a8"/><rect x="-3.6" y="-0.6" width="7.2" height="5" rx="1.3" fill="#fff9ea"/><path d="M-2 0V-2A2 2 0 1 1 2 -2V0" stroke="#fff9ea" stroke-width="2.1" fill="none"/></g>
+  </g>
+</svg>

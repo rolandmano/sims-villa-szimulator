@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" stroke-linecap="round" stroke-linejoin="round">
+  <linearGradient id="gem" x2=".2" y2="1">
+    <stop stop-color="#fff8bf"/><stop offset=".48" stop-color="#ffce50"/><stop offset="1" stop-color="#ff8a30"/>
+  </linearGradient>
+  <style>
+    @media (prefers-reduced-motion:no-preference) {
+      .motion { transform-origin:16px 16px; animation:sway 4.1s ease-in-out infinite }
+      @keyframes sway { 0%,36%,100%{transform:rotate(0)} 12%{transform:rotate(-8deg)} 24%{transform:rotate(6deg)} }
+      .shine { animation:glint 3s ease-in-out infinite }
+      @keyframes glint { 0%,60%,100% { transform:scale(.72); opacity:.7 } 78% { transform:scale(1.12); opacity:1 } }
+    }
+    #still:target * { animation:none }
+  </style>
+  <g id="still" fill="url(#gem)">
+    <g class="motion" fill="none" stroke-width="4">
+      <circle cx="11" cy="15" r="8" stroke="#ff96ad"/>
+      <circle cx="21" cy="19" r="8" stroke="url(#gem)"/>
+      <path d="M11 7A8 8 0 0 1 19 15" stroke="#ffb3c2"/>
+      <path d="M4 13Q5 10 8 9M22 26Q26 26 28 22" stroke="#fff5ce" stroke-width="1.5"/>
+    </g>
+    <g transform="translate(24 6) scale(1)"><path class="shine" fill="#fffada" d="M0-5Q.7-.7 5 0Q.7.7 0 5Q-.7.7-5 0Q-.7-.7 0-5Z"/></g>
+  </g>
+</svg>
