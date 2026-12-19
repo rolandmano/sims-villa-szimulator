@@ -1,0 +1,59 @@
+#fearStart{background:linear-gradient(125deg,#823045,#42233d);color:#ffdc91}
+#fearStart:hover{background:#a03e4e}
+#stage.phobia{container-type:size;width:100%;background:#090f24}
+.phobia .shade{background:linear-gradient(transparent 49%,#110f29ef 96%),radial-gradient(ellipse at center,transparent 58%,#070d2f96)}
+.fearCard{position:absolute;inset:auto 6% 6%;line-height:1.15;text-align:center;text-shadow:0 3px 8px #120f26}
+.fearCard small{display:inline-block;background:#13152ced;color:#ffdc89;padding:.38em .82em;border-radius:.42em;letter-spacing:.11em;font-size:clamp(12px,1.48cqw,35px);overflow-wrap:anywhere}
+#stage.phobia .fearCard h1{font-size:clamp(28px,4.2cqw,83px);margin:.1em 0;color:#fffae7}
+#stage.phobia .fearCard p{font-size:clamp(15px,2.1cqw,42px);margin:0 auto}
+#stage.ph-title .fearCard h1{font-size:clamp(36px,6.85cqw,143px);color:#ffde91}
+#stage.ph-recall .fearCard{text-align:left}
+#stage.ph-recall .fearCard h1{margin:.12em 0 .58em}
+#stage.ph-recall .speech{--tip:27%}
+#stage.ph-recall .shade{box-shadow:inset 0 0 0 8px #ffd78e85}
+.fearBoard{position:absolute;inset:3% 3% auto;display:flex;justify-content:space-between;align-items:flex-start}
+.fearBoard>div:not(.fearLights){display:grid;grid-template-columns:auto auto;align-items:center;color:var(--team);background:#10182eef;border-radius:12px;padding:.26em .68em;gap:.12em .48em;border-bottom:3px solid var(--team);font:clamp(14px,2.15cqw,42px)/1.1 Sim;max-width:35%;overflow-wrap:anywhere}
+.fearBoard .crest{grid-row:span 2;width:1.68em;height:1.68em}
+.fearBoard strong{color:#fff3d4}
+.fearLights{position:absolute;left:50%;translate:-50% 0;display:flex;gap:1cqw;padding:.84cqw 1.4cqw;background:linear-gradient(#493245,#13172c);border-radius:8cqw;box-shadow:0 .32cqw #110f27,inset 0 0 0 2px #b37648}
+.fearLights i{display:block;width:3.85cqw;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 30% 25%,#737a85,#29364e 40%,#111628);box-shadow:inset 0 0 0 .38cqw #161629}
+.fearLights .on{background:radial-gradient(circle at 40% 36%,#fffce7,#ffea84 43%,#f28133);box-shadow:0 0 1.8cqw #ffc549,inset 0 0 0 .32cqw #ffb659}
+.fearReport td{overflow-wrap:anywhere}
+@container(max-aspect-ratio:6/5){
+ #stage.phobia .fearCard{bottom:8%}
+ #stage.phobia .fearCard p{font-size:clamp(14px,4.1cqw,32px)}
+ #stage.phobia .fearCard small{letter-spacing:.05em}
+ #stage.ph-recall .speech{--tip:48%}
+ .fearBoard>div:not(.fearLights){font-size:clamp(13px,3.55cqw,26px);padding:.35em;gap:.1em .3em}
+ .fearBoard .crest{width:1.36em;height:1.36em}
+ .fearLights{padding:1.4cqw 2cqw;gap:1.6cqw}
+ .fearLights i{width:5.8cqw}
+}
+@container(max-height:400px) and (min-aspect-ratio:6/5){
+ #stage.phobia .fearCard p{font-size:13px}
+ #stage.phobia .fearCard small{font-size:10px}
+ #stage.phobia .fearCard h1{font-size:20px}
+}
+.fearLens{position:absolute;inset:0;pointer-events:none;z-index:1}
+.ph-trial .shade{background:radial-gradient(ellipse at center,transparent 58%,#070d2f66),linear-gradient(#0d142995,transparent 25%,transparent 86%,#14162c75)}
+.ph-trial .fearBoard{z-index:3;top:2.2%}
+.ph-trial .fearBoard>div:not(.fearLights){font-size:min(2.12cqw,3.98cqh)}
+.ph-trial .fearLights{padding:.51cqh 1.65cqh;gap:1cqh}
+.ph-trial .fearLights i{width:min(3.1cqw,5.4cqh)}
+.ph-trial .lifeTalk{--half:min(20cqw,39cqh)}
+.fearTask,.fearStamp{position:absolute;z-index:2;color:#fff4d8;background:#13172eed;font:800 min(1.38cqw,2.52cqh)/1.15 'Segoe UI',sans-serif;letter-spacing:.025em;border-radius:.45em;padding:.35em .76em;text-align:center;overflow-wrap:anywhere;box-shadow:0 .15em #0e1425}
+.fearTask{top:10%;left:50%;translate:-50%;max-width:49%;color:#ffe49e}
+.fearStamp{bottom:1.75%;left:2%;max-width:60%;border-left:.25em solid #ffc356}
+.ph-trial.awarded .fearStamp{color:#8cffd2;border-color:currentColor}
+.ph-trial.pausedAttempt .fearStamp{color:#ff9f91;border-color:currentColor}
+@container(max-aspect-ratio:6/5){
+ .ph-trial .lifeTalk{--half:43cqw}
+ .ph-trial .fearBoard{top:1%}
+ .ph-trial .fearBoard>div:not(.fearLights){font-size:min(3.55cqw,2.52cqh)}
+ #show #stage.ph-trial .lifeTalk p.speech{font-size:min(3.6cqw,2.42cqh)}
+ .ph-trial .fearLights{gap:1cqw;padding:1.35cqw}
+ .ph-trial .fearLights i{width:5.7cqw}
+ .fearTask,.fearStamp{font-size:min(3.28cqw,2.12cqh);max-width:94%;width:max-content}
+ .fearTask{top:10%}
+ .fearStamp{bottom:auto;top:15%;left:50%;translate:-50%}
+}

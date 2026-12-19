@@ -1,0 +1,13 @@
+.hideScene .balanceCast{z-index:1}
+.hideScene .windFx{z-index:2}
+.hideScene .suspensionShade{z-index:3}
+.hideScene :is(.pendant,.soloScore,.lifeTalk){z-index:4}
+.hideScene .balanceCast .speaks{filter:drop-shadow(0 0 12px #80f5cbba)}
+.hideScene .soloScore{border-color:#72e8c7;font-variant-numeric:tabular-nums}
+.hideScene.hide-catch .lifeTalk,.hideScene.hide-signal .lifeTalk{--half:min(20cqw,42cqh)}
+.hideReport.keyReport :is(td,th):nth-child(4){width:23%}
+@container(max-aspect-ratio:5/4){
+ .hideScene.hide-catch .lifeTalk,.hideScene.hide-signal .lifeTalk{--half:44cqw}
+ .hideScene .lifeTalk{top:10%}
+ #show #stage.hideScene .lifeTalk p.speech{font-size:min(3.83cqw,3.55cqh)}
+}

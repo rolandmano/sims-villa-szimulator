@@ -1,0 +1,17 @@
+.wildScene .balanceCast{z-index:1}
+.wildScene .windFx{z-index:2}
+.wildScene .suspensionShade{z-index:3}
+.wildScene :is(.lifeTalk,.soloScore,.pendant,.wildClock){z-index:4}
+.wildScene .lifeTalk{top:8%;--half:min(24cqw,52cqh)}
+.wildScene .wildClock{position:absolute;right:2%;top:2%;padding:.32em .74em;font:850 min(1.55cqw,3.3cqh) monospace;color:#ffe9b6;background:#142b2fee;border:2px solid #ffc96a;border-radius:.45em}
+.wildScene .wildClock.locked{background:#063c35;color:#88ffd7;border-color:currentColor}
+.wildScene .wildClock:empty{display:none}
+.wildReport{overflow:auto}
+.wildReport table{min-width:630px}
+@container(max-aspect-ratio:5/4){
+ .wildScene .lifeTalk{top:11%;--half:44cqw}
+ #show #stage.wildScene .lifeTalk p.speech{font-size:min(3.84cqw,3.54cqh)}
+ .wildScene .pendant{max-width:66%;font-size:3.52cqw}
+ .wildScene .wildClock{font-size:3.35cqw}
+ .wildScene .soloScore{font-size:min(3.66cqw,3.15cqh)}
+}

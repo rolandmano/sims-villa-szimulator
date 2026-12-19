@@ -1,0 +1,37 @@
+.horrorScene .balanceCast{z-index:1}
+.horrorScene .windFx{z-index:2}
+.horrorScene .suspensionShade{z-index:3;background:radial-gradient(ellipse at center,transparent 50%,#03041e8f),linear-gradient(#130b2359,transparent 32%,transparent 73%,#030218af)}
+.horrorScene :is(.pendant,.soloScore,.lifeTalk,.radioLink,.tapeMode){z-index:4}
+.horrorScene .soloScore{border-color:#68eed1;font-variant-numeric:tabular-nums}
+.horrorScene .lifeTalk{top:7%;--half:min(24cqw,52cqh)}
+.horrorScene .balanceCast .speaks{filter:drop-shadow(0 0 10px #ffe4a297)}
+.horrorScene .tapeMode{position:absolute;right:2%;top:3%;font:800 min(1.43cqw,3cqh) monospace;letter-spacing:.11em;color:#ffaea1;background:#1a1025de;border:1px solid #ffc9af78;padding:.24em .65em;border-radius:.32em}
+.horrorScene.ir :is(#set,.windFx,.balanceCast){filter:grayscale(1) sepia(1) hue-rotate(83deg) saturate(1.5) brightness(1.24)}
+.horrorScene.ir .suspensionShade{background:repeating-linear-gradient(#04181f30 0 1px,transparent 1px 5px),radial-gradient(ellipse,transparent 44%,#001514b0)}
+.horrorScene.ir .tapeMode{color:#8affa7}
+.horrorScene.danger .suspensionShade{box-shadow:inset 0 0 11cqh #e9372785}
+.horrorScene .radioLink{position:absolute;top:31%;right:3%;display:flex;align-items:center;gap:.55em;background:#102330f0;border:2px solid #97bfbb66;padding:.42em .77em .42em .48em;border-radius:.65em;font:700 min(1.13cqw,2.52cqh)/1.35 system-ui;color:#c1dfdf;max-width:24%;text-align:left}
+.horrorScene:is(.horror-escape,.horror-alarm) .tapeMode{top:1.35%;font-variant-numeric:tabular-nums}
+.horrorScene .radioCheck{position:absolute;z-index:4;right:3%;bottom:17%;padding:.46em .8em;border-radius:.42em;background:#092522f2;color:#86ffde;border:1px solid currentColor;font:800 min(1.48cqw,2.95cqh)/1.2 system-ui}
+.horrorScene .radioCheck.late{left:3%;right:auto}
+.horrorScene .radioCheck.panic{color:#ffb09f;background:#351325ee}
+.horrorScene .radioLink[hidden]{display:none}
+.horrorScene.horror-result .suspensionShade{background:radial-gradient(ellipse at center,transparent 58%,#03041e55)}
+.horrorScene .radioLink .portrait{width:3.1em;height:3.1em;flex:none}
+.horrorScene .radioLink.on{border-color:#69fccc;box-shadow:0 0 1em #69fccc63;color:#8effdb}
+.horrorScene .radioLink i{width:1.55em;height:1.9em;background:repeating-linear-gradient(to right,#64ffcb 0 15%,transparent 15% 28%);clip-path:polygon(0 42%,18% 24%,38% 38%,62% 0,100% 34%,100% 66%,62% 100%,38% 65%,18% 76%,0 58%);opacity:.28}
+.horrorScene .radioLink.on i{opacity:1}
+.horrorScene.inReel :is(.radioLink,.tapeMode){display:none}
+.horrorReport{overflow:auto}
+.horrorReport table{min-width:685px}
+.horrorReport .horrorOut{color:#ff9e86}
+@container(max-aspect-ratio:5/4){
+ .horrorScene .lifeTalk{top:10%;--half:44cqw}
+ #show #stage.horrorScene .lifeTalk p.speech{font-size:min(3.84cqw,3.54cqh)}
+ .horrorScene .pendant{max-width:71%;font-size:3.5cqw}
+ .horrorScene .tapeMode{font-size:3.2cqw;letter-spacing:0}
+ .horrorScene:is(.horror-escape,.horror-alarm) .tapeMode{top:3%}
+ .horrorScene .radioCheck{font-size:3.58cqw;bottom:12%}
+ .horrorScene .radioLink{font-size:3cqw;max-width:49%;top:28%}
+ .horrorScene .soloScore{font-size:min(3.74cqw,3.12cqh)}
+}

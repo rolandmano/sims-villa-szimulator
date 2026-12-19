@@ -1,0 +1,30 @@
+#stage.relayScene{container-type:size;width:100%;isolation:isolate;background:#153646}
+.relayLens,.relayFx,.relayShade{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.relayLens{isolation:isolate}
+.relayLens .speaks{filter:drop-shadow(0 0 11px #fff3ad)}
+.relayLens .is-actor:before{display:none}
+.relayMask{position:absolute;width:26%;left:37%;top:10.4%}
+.relayShade{background:radial-gradient(ellipse at 50% 53%,transparent 55%,#140d2a88),linear-gradient(#12132796,transparent 23%,transparent 81%,#220c29a6)}
+.relayTitle,.relayClock,.relayGuide,.relayStatus{position:absolute;display:flex;align-items:center;gap:.74em;font:min(1.48cqw,2.95cqh)/1.14 Sim;color:#fff4db;box-shadow:0 .16em #180f24;overflow:hidden;border-radius:.42em;background:#142534f2;padding:.52em .87em;overflow-wrap:anywhere}
+.relayTitle{top:2.5%;left:2%;max-width:76%;padding:0 .87em 0 0}
+.relayTitle b{font:800 .77em 'Segoe UI',sans-serif;letter-spacing:.045em;text-transform:uppercase;background:var(--flag);color:#182027;align-self:stretch;display:flex;align-items:center;padding:.68em .85em}
+.relayClock{right:2%;top:2.5%;color:#ffd681;font-variant-numeric:tabular-nums}
+.relayGuide{left:2%;bottom:4%;max-width:24%}
+.relayGuide i{height:.64em;width:.64em;border-radius:100%;background:var(--flag);box-shadow:0 0 9px var(--flag)}
+.relayStatus{left:65%;translate:-50%;bottom:4%;border:2px solid var(--flag);min-width:max-content}
+.relayStatus.danger{background:#942535;border-color:#ffc47d}
+.relayScene.inReel :is(.relayTitle,.relayClock,.relayStatus,.relayGuide,.lifeTalk){display:none}
+.relayScene .lifeTalk{--half:min(21cqw,45cqh);--speaker:var(--flag);top:10%}
+.relayReport table{width:100%;overflow-wrap:anywhere}
+.relayReport small{display:block;color:#a6d9ce;font-size:.81em}
+@container(max-aspect-ratio:6/5){
+ .relayScene .lifeTalk{--half:44cqw;top:15%}
+ .relayTitle,.relayClock,.relayGuide,.relayStatus{font-size:3.3cqw}
+ .relayTitle{flex-direction:column;align-items:stretch;max-width:65%;gap:0;padding:0}
+ .relayTitle span{padding:.37em .65em}
+ .relayGuide{max-width:28%;padding:.55em .62em;gap:.38em;font-size:3cqw;text-align:center}
+ .relayGuide i{display:none}
+ .relayStatus{max-width:65%;min-width:0;width:max-content;text-align:center}
+ #stage.relayScene .lifeTalk h1{font-size:4.15cqw}
+ #show #stage.relayScene .lifeTalk p.speech{font-size:4cqw}
+}
