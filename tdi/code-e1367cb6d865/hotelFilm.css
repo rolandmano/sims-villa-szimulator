@@ -1,0 +1,23 @@
+.hotelScene .balanceCast{z-index:1}
+.hotelScene .windFx{z-index:2}
+.hotelScene .suspensionShade{z-index:3}
+.hotelScene :is(.lifeTalk,.soloScore,.pendant){z-index:4}
+.hotelScene .lifeTalk{top:8%;--half:min(26cqw,56cqh)}
+.hotelScene [hidden],.hotelScene .is-actor:before,.hotel-count .lifeTalk{display:none!important}
+.hotelScene .voteBoard{position:absolute;z-index:4;right:6%;top:10%;width:61%;padding:2cqh 1.8cqw;display:grid;gap:1cqh;border:solid .65cqh #cf873e;box-shadow:0 0 0 .72cqh #251927,0 1.3cqh 3cqh #0007;border-radius:3cqh;background:linear-gradient(112deg,#183f3b,#081f2a);font:min(3cqw,4.7cqh)/1.15 Sim;color:#ffecc1}
+#stage.hotelScene .voteBoard h1{margin:0;font:inherit;padding:1.55cqh 0 2cqh;text-align:center;color:#ffca66}
+.hotelScene .voteBoard>div{display:grid;align-items:center;gap:1cqw;grid-template-columns:10cqh 32% 1fr 10%;padding:.83cqh 1.1cqw;border-radius:2cqh;background:#ffffff0b}
+.hotelScene .voteBoard .portrait{width:10cqh;height:10cqh;border:solid .38cqh #f7bd61}
+.hotelScene .voteBoard strong{text-align:right}
+.hotelScene .voteBoard i{border-radius:1cqh;height:2.1cqh;background:linear-gradient(to right,#64edc2 var(--score),#061816 var(--score))}
+.hotelScene .voteBoard .picked{color:#fff;background:#b95230}
+.hotelScene.inReel .voteBoard{top:3%;scale:.79;transform-origin:top right}
+@container(max-aspect-ratio:5/4){
+ .hotelScene .lifeTalk{top:11%;--half:44cqw}
+ #show #stage.hotelScene .lifeTalk p.speech{font-size:min(3.84cqw,3.54cqh)}
+ .hotelScene .pendant{max-width:91%;font-size:3.52cqw}
+ #stage.hotelScene .soloScore{font-size:min(3.6cqw,3cqh)}
+ .hotelScene .voteBoard{width:92%;right:4%;font-size:min(4.7cqw,4.2cqh);top:11%;gap:.65cqh}
+ .hotelScene .voteBoard>div{grid-template-columns:min(12cqw,7.5cqh) 43% 1fr 11%;padding:1cqh 2cqw}
+ .hotelScene .voteBoard .portrait{width:min(12cqw,7.5cqh);height:min(12cqw,7.5cqh)}
+}

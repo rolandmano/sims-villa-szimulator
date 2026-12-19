@@ -1,0 +1,65 @@
+.assemblyCast{isolation:isolate}
+.assemblyCast .is-actor[data-person="tdi-chef"] .is-feet{--fabric:#303441;--hip:10.4%}
+.assemblyCast .is-actor[data-person="tdi-chris"] .is-feet{--fabric:#544e30;--hip:9.6%}
+.assemblyCast .is-actor[data-spot=host] .is-torso,.welcome .is-torso{filter:drop-shadow(3px 4px 5px #1a13164a)}
+.assemblyCast .is-actor[data-spot=moving] .is-torso{filter:drop-shadow(0 0 7px var(--tone)) drop-shadow(0 0 18px var(--tone))}
+.assemblyCast .is-actor[data-spot=moving]:before{background:radial-gradient(ellipse,#431e2a99 25%,var(--tone) 59%,#fff5bf 63%,transparent 71%);width:84%;left:8%}
+.musterSpeech,.teamFlag,.called{position:absolute;z-index:4}
+.musterSpeech{--paper:#fff6d8;--ink:#221c2a;top:10%;width:min(54vw,88vh);left:50%;text-align:center;opacity:var(--talk);translate:-50% calc((1 - var(--talk))*-2vh)}
+.musterSpeech :is(b,h1),.called{display:inline-block;background:var(--tone);color:#201e26;font: min(2.84vh,1.98vw)/1.16 Sim;padding:.23em 1em;border:.13em solid #251926;border-radius:.32em;rotate:-3deg;box-shadow:0 .12em #241828}
+.musterSpeech :is(b,h1){position:relative;z-index:1;background:#ffbc53}
+#frame[data-flank=right] .musterSpeech :is(b,h1){background:#88edcf;rotate:2deg}
+#frame .musterSpeech .speech{position:relative;margin:-.35em 0 0;color:var(--ink);font:750 min(3.13vh,2.1vw)/1.24 'Segoe UI',sans-serif;overflow-wrap:anywhere;text-wrap:balance;padding:.8em .92em .58em;background:var(--paper);border:.137em solid var(--ink);border-radius:.9em;box-shadow:0 .12em var(--ink),0 .38em 1em #1613214d}
+#frame .musterSpeech .speech:before,#frame .musterSpeech .speech:after{top:99%;bottom:auto;left:36%;right:auto;clip-path:polygon(0 0,100% 0,58% 100%);height:1.55em;width:1.8em}
+#frame .musterSpeech .speech:after{top:96%;height:1.3em;width:1.4em}
+#frame[data-flank=right] .musterSpeech .speech:before,#frame[data-flank=right] .musterSpeech .speech:after{left:64%}
+#frame.welcome .musterSpeech{left:53%;width:40%;top:46%;translate:0 -50%}
+#frame.welcome[data-flank=right] .musterSpeech{left:7%}
+#frame.welcome .musterSpeech :is(b,h1){font-size:min(3.3vw,5.4vh)}
+#frame.welcome .musterSpeech .speech{font-size:min(2.08vw,3.75vh)}
+#frame.welcome .musterSpeech .speech:before,#frame.welcome .musterSpeech .speech:after{top:26%;left:auto;right:99%;translate:none;clip-path:polygon(0 0,100% 16%,100% 100%)}
+#frame.welcome .musterSpeech .speech:after{top:calc(26% + .17em);height:1.12em}
+#frame.welcome[data-flank=right] .musterSpeech .speech:before,#frame.welcome[data-flank=right] .musterSpeech .speech:after{left:99%;right:auto;scale:-1 1}
+.teamFlag{top:28%;left:16%;translate:-50% 0;display:flex;width:max-content;align-items:center;gap:.56em;font:min(2vw,3.3vh)/1.12 Sim;max-width:26%;padding:.32em .84em .32em .52em;color:#fff4d3;background:linear-gradient(115deg,#49271d,#261e27);border:.1em solid var(--cloth);border-radius:.4em;rotate:-3deg;box-shadow:0 .2em #211827,0 .4em .8em #19122477;overflow-wrap:anywhere}
+.teamFlag.flag1{left:84%;rotate:3deg}
+.teamFlag .crest{flex-shrink:0;width:1.62em}
+.teamFlag small{display:block;color:var(--cloth);font:bold .62em 'Segoe UI',sans-serif;margin-top:.16em}
+.teamFlag.calling{box-shadow:0 .16em #211827,0 0 1.15em var(--cloth)}
+.salute .teamFlag.calling{translate:-50% calc(-9vh * var(--focus))}
+.teamFlag.offside{opacity:calc(1 - var(--focus))}
+.called:not([hidden]){left:var(--tag-x);top:var(--tag-y);opacity:var(--tag);translate:-50% -50%;background:#10282b;color:#fff9de;border-color:var(--tone);font-size:min(2vw,3.6vh);max-width:32%;text-align:center;overflow-wrap:anywhere}
+.called[hidden]{display:none}
+@media (max-aspect-ratio:109/100){
+ #frame[data-flank] .musterSpeech{top:10%;left:5%;width:90%;translate:none}
+ #frame[data-flank] .musterSpeech :is(b,h1){font-size:min(2.8vh,5vw)}
+ #frame[data-flank] .musterSpeech .speech{font-size:min(2.18vh,4.1vw)}
+ #frame.welcome[data-flank] .musterSpeech .speech:before,#frame.welcome[data-flank] .musterSpeech .speech:after{top:99%;left:31%;right:auto;clip-path:polygon(0 0,100% 0,58% 100%)}
+ #frame.welcome[data-flank] .musterSpeech .speech:after{top:96%;margin-left:.2em}
+ #frame.welcome[data-flank=right] .musterSpeech .speech:before,#frame.welcome[data-flank=right] .musterSpeech .speech:after{left:64%}
+ .teamFlag{top:28%;max-width:44%;font-size:min(3.83vw,2.4vh);left:25%}
+ .teamFlag.flag1{left:75%}
+ .salute .teamFlag.calling{translate:-50% calc(-1.5vh * var(--focus))}
+ .teamFlag .crest{width:1.28em}
+ .called:not([hidden]){font-size:4.15vw}
+}
+#pierHosts{position:absolute;inset:0;container-type:size}
+#pierHosts .musterSpeech{top:48%;width:43%;left:54%;translate:0 -50%}
+#pierHosts[data-flank=right] .musterSpeech{left:3%}
+#stage #pierHosts .musterSpeech h1{font-size:min(3cqw,5.4cqh);margin:0;color:#221c2a;text-shadow:none}
+#stage #pierHosts .musterSpeech p.speech{width:100%;margin:-.36em 0 0;padding:.9em .81em .65em;line-height:1.28;font-size:clamp(14px,2.1cqw,4.4cqh);text-align:left;overflow-wrap:anywhere}
+#stage #pierHosts .speech:before,#stage #pierHosts .speech:after{top:20%;bottom:auto;left:auto;right:99%;translate:none;clip-path:polygon(0 0,100% 20%,100% 100%);height:1.44em;width:1.86em}
+#stage #pierHosts .speech:after{top:calc(20% + .18em);width:1.48em;height:1.09em}
+#stage #pierHosts[data-flank=right] .speech:before,#stage #pierHosts[data-flank=right] .speech:after{left:99%;right:auto;scale:-1 1}
+@container(max-aspect-ratio:109/100){
+ #stage #pierHosts[data-flank] .musterSpeech{width:93%;left:3.5%;top:9%;translate:none}
+ #stage #pierHosts .musterSpeech h1{font-size:4cqh}
+ #stage #pierHosts .musterSpeech p.speech{font-size:min(3.13cqh,4.35cqw)}
+ #stage #pierHosts[data-flank] .speech:before,#stage #pierHosts[data-flank] .speech:after{top:99%;left:30%;clip-path:polygon(0 0,100% 0,50% 100%)}
+ #stage #pierHosts[data-flank=right] .speech:before,#stage #pierHosts[data-flank=right] .speech:after{left:67%}
+ #stage #pierHosts[data-flank] .speech:after{top:97%;margin-left:.19em}
+}
+@media (min-aspect-ratio:109/100){
+ #frame.salute[data-flank=left] .musterSpeech .speech:before,#frame.salute[data-flank=left] .musterSpeech .speech:after{left:calc(36% + var(--focus)*57%)}
+ #frame.salute[data-flank=right] .musterSpeech .speech:before,#frame.salute[data-flank=right] .musterSpeech .speech:after{left:calc(64% - var(--focus)*57%)}
+}
+#stage #pierHosts .musterSpeech h1{line-height:1.15}
