@@ -1,0 +1,100 @@
+.inFilm{overflow:hidden}
+#movie{margin:0;border:0;border-radius:0;padding:0;max-height:none;max-width:none;width:100vw;height:100dvh;background:#021215;overflow:hidden;color:var(--paper);isolation:isolate}
+#scene,#frame,#frame:before,#frame:after{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#frame{isolation:isolate;--dir:1;--arrive:calc((1 - var(--enter))*var(--dir))}
+#frame.reverse{--dir:-1}
+#frame:before{content:'';background:radial-gradient(ellipse at center,transparent 26%,#11102350 76%,#030f19ba 115%),linear-gradient(0deg,#02141c99,transparent 36%);z-index:-3}
+#frame:after{content:'';background:linear-gradient(0deg,#020f17e6,transparent 18%,transparent 84%,#03111990);z-index:5}
+.filmTop,.console{position:absolute;z-index:6;left:3.3%;right:3.3%}
+.filmTop{top:3%;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.filmTop small{color:white;text-shadow:0 2px 6px #000;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.filmTop button{white-space:nowrap;background:#06151bac}
+.console{bottom:2.5%;display:flex;flex-direction:column;gap:3px}
+#seek{width:100%;margin:0}
+.movBtns{display:flex;align-items:center;gap:8px;font-size:15px;text-shadow:0 1px 5px #000}
+.movBtns button{padding:9px 13px;white-space:nowrap;background-color:#07141a66}
+#pause{min-width:102px}
+#clock{margin-right:auto;white-space:nowrap;font-variant-numeric:tabular-nums}
+#jump{max-width:210px;width:21%;padding:7px 10px;margin:0;font-size:14px}
+#level{width:8%}
+#skip{font-weight:bold}
+#frame>div:not(.slash),#frame>.actor{opacity:calc(var(--enter)*var(--fade))}
+.filmLogo,.location{position:absolute;top:48%;left:50%;width:92%;transform:translate(-50%,-50%);text-align:center;isolation:isolate;text-shadow:0 3px 20px #0008}
+.filmLogo{transform:translate(-50%,-50%) rotate(-5deg) scale(calc(.78 + .22 * var(--enter) + .05 * var(--turn)))}
+.filmLogo h1{font-size:min(12vw,18vh)}
+.filmLogo small{font-size:min(2.6vw,3vh);text-shadow:1px 2px 8px #2c1011}
+.filmLogo h3{margin:3vh auto 0;background:#0e262af2;width:fit-content;padding:.36em 1.2em;transform:rotate(5deg);border-radius:8px;max-width:96%;overflow-wrap:anywhere;font:clamp(20px,3vw,54px) Sim}
+.location{top:62%;translate:0 calc((1 - var(--enter))*4vh)}
+#frame h2{font:clamp(40px,7vw,138px)/.98 Sim;color:white;text-shadow:0 3px 1px #351921,0 5px 22px #12112c8c;overflow-wrap:anywhere}
+.kicker{display:inline-block;font:800 clamp(12px,1.3vw,25px)/1.3 "Segoe UI";letter-spacing:.18em;text-transform:uppercase;transform:skewX(-6deg);color:#152326;background:var(--tone);padding:.45em .95em}
+.actor{position:absolute;left:24%;top:-12%;height:181%;transform:translateX(calc(-50% - var(--arrive)*7vw)) scale(calc(1 + .045*var(--turn)));transform-origin:center 25%;filter:drop-shadow(6px 6px 10px #0f0b185c);pointer-events:none}
+.reverse .actor{left:76%}
+.bill{position:absolute;left:47%;right:5%;top:48%;transform:translate(calc(var(--arrive)*7vw),-50%);text-shadow:0 2px 12px #090f1b85}
+.reverse .bill{left:6%;right:46%}
+.bill:before{content:'';position:absolute;inset:-28% -40%;background:radial-gradient(ellipse,#041321e3,transparent 71%);z-index:-1}
+.bill strong{display:block;color:#ffdf9a;font-size:clamp(16px,1.7vw,31px);text-shadow:1px 2px 4px #1d1425;letter-spacing:.03em}
+.bill p{background:linear-gradient(120deg,#0b2327f7,#0b1c29ed);border-left:6px solid var(--tone);padding:.72em 1em;color:white;border-radius:3px 14px 14px 3px;font-size:clamp(19px,2vw,40px);font-weight:500;line-height:1.35;margin-top:1em}
+#frame .bill h2{font-size:min(8vw,15vh,calc(75vw / var(--chars,8)));margin:.14em 0;letter-spacing:-.03em}
+#frame.credit .actor{height:209%;top:-22%;filter:drop-shadow(6px 0 #fff1cd) drop-shadow(-8px 0 var(--tone)) drop-shadow(0 10px 12px #20152175)}
+.slash{position:absolute;inset:0;z-index:-1;background:repeating-linear-gradient(-40deg,#fbd9940b 0 2px,transparent 2px 11px),linear-gradient(45deg,#0c2123 30%,#152936ef 70%);clip-path:polygon(55% 0,100% 0,100% 100%,32% 100%);translate:calc(var(--arrive)*40vw) 0}
+.reverse .slash{transform:scaleX(-1)}
+.serial{position:absolute;right:4%;bottom:8%;font:54vh/.9 Sim;color:transparent;-webkit-text-stroke:2px #ffffff1a;z-index:-1}
+.reverse .serial{left:4%;right:auto}
+.credit .bill{rotate:-4deg}
+.credit .bill:before{display:none}
+.credit .bill h2{transform:skew(-6deg)}
+.credit .bill strong{text-transform:uppercase;letter-spacing:.12em;color:var(--tone)}
+@media(max-width:900px){
+ .movBtns{font-size:13px;gap:3px}
+ .movBtns button{padding:8px}#pause{min-width:80px}#level{display:none}
+}
+
+.filmLogo small{margin-bottom:min(2.5vw,4vh)}
+.actor{translate:var(--dx,0%) calc(var(--dy,0)*100%)}
+/* Close-ups have their own framing. Only the original full-body shots need crop offsets. */
+#frame.credit .actor.headshot{
+  top:12%;height:91%;width:auto;max-width:none;transform-origin:center 42%;
+  filter:drop-shadow(3px 0 #fff1cd) drop-shadow(-4px 0 var(--tone)) drop-shadow(0 10px 12px #20152175)
+}
+#movie .console,#movie .filmTop{transition:opacity .32s}
+#movie.quiet .console,#movie.quiet .filmTop{opacity:0}
+#movie.quiet{cursor:none}
+#frame .kicker{color:#122023;background:var(--tone)}
+#frame .bill p{overflow-wrap:anywhere}
+@media (max-height:700px) and (orientation:portrait){
+  .bill p{font-size:15px;margin-top:6px}
+  .bill,.reverse .bill{bottom:19%}
+  #frame .bill h2{font-size:9vw}
+}
+@media(orientation:portrait){
+ .actor,.reverse .actor,#frame.credit .actor{left:50%;height:112%;top:-7%}
+ #frame.credit .actor.headshot{
+   height:min(62%,118vw);top:max(9%,calc(40% - 59vw));
+   mask-image:linear-gradient(black 71%,transparent 99%)
+ }
+ .bill,.reverse .bill{top:auto;bottom:17%;left:6%;right:6%;transform:none;text-align:center}
+ #frame .bill h2{font-size:min(14vw,calc(141vw / var(--chars,8)));margin:.12em 0}
+ .bill p{font-size:clamp(16px,2.4vh,24px);margin-top:10px}
+ .credit .bill{bottom:22%}
+ .slash{clip-path:polygon(0 57%,100% 44%,100% 100%,0 100%)}
+ .serial{font-size:38vw;bottom:18%}
+ .location{top:54%}
+}
+@media(max-width:670px){
+ .console{bottom:1.4%}.movBtns{flex-wrap:wrap;justify-content:center;gap:3px}
+ .movBtns button{font-size:12px;padding:7px}
+ #jump{width:34%;padding:6px;font-size:12px}
+ #clock{margin-right:0;font-size:12px}#expand{display:none}
+ .filmTop small{letter-spacing:.08em;font-size:10px}.filmTop button{font-size:12px}
+}
+@media(max-height:540px) and (orientation:landscape){
+ .filmTop{top:1%}.console{bottom:1%}.movBtns button,.filmTop button{padding:4px 8px}
+ .kicker{font-size:10px}.bill p{font-size:clamp(13px,3.8vh,19px);margin-top:.4em}
+ .bill strong{font-size:13px}#frame .bill h2{font-size:11vh}
+}
+#frame .filmTrait{display:inline-flex;align-items:center;gap:.32em;vertical-align:middle;white-space:nowrap;line-height:1.2}
+#frame .filmTrait+.filmTrait{margin-inline-start:.44em}
+#frame .filmTrait .campIcon{width:1.47em;height:1.47em;object-fit:contain;filter:drop-shadow(0 .09em .09em #130b1d99)}
+@media(max-aspect-ratio:109/100){
+ #frame .bill .filmTrait{font-size:min(3.35vw,2.1vh);letter-spacing:.04em}
+}

@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="hu" data-villa-base="/" data-villa-hash>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" type="image/svg+xml" sizes="any" href="/favicon.svg">
+<title>Totál Dráma Sziget · Évadszerkesztő</title>
+<link rel="stylesheet" href="code-e7c5138262d0/screen.css">
+<link rel="stylesheet" href="code-e7c5138262d0/studio.css">
+<link rel="stylesheet" href="code-e7c5138262d0/movie.css">
+<link rel="stylesheet" href="code-e7c5138262d0/yearbook.css">
+<link rel="stylesheet" href="code-e7c5138262d0/camp.css">
+<link rel="stylesheet" href="code-e7c5138262d0/ceremony.css">
+<link rel="stylesheet" href="code-e7c5138262d0/watch.css">
+<link rel="stylesheet" href="code-e7c5138262d0/court.css">
+<link rel="stylesheet" href="code-e7c5138262d0/theatre.css">
+<link rel="stylesheet" href="code-e7c5138262d0/woodland.css">
+<link rel="stylesheet" href="code-e7c5138262d0/fearSet.css">
+<link rel="stylesheet" href="code-e7c5138262d0/canoeFilm.css">
+<link rel="stylesheet" href="code-e7c5138262d0/paintFilm.css">
+<link rel="stylesheet" href="code-e7c5138262d0/kitchenFilm.css">
+<link rel="stylesheet" href="code-e7c5138262d0/trustFilm.css">
+<link rel="stylesheet" href="code-e7c5138262d0/drillFilm.css">
+<link rel="stylesheet" href="code-e7c5138262d0/extremeFilm.css">
+<link rel="stylesheet" href="code-e7c5138262d0/banquetFilm.css">
+<link rel="stylesheet" href="code-e7c5138262d0/enduranceFilm.css">
+<link rel="stylesheet" href="code-e7c5138262d0/hideFilm.css">
+<link rel="stylesheet" href="code-e7c5138262d0/bikeFilm.css">
+<link rel="stylesheet" href="code-e7c5138262d0/horrorFilm.css">
+<link rel="stylesheet" href="code-e7c5138262d0/wildFilm.css">
+<link rel="stylesheet" href="code-e7c5138262d0/duetFilm.css">
+<link rel="stylesheet" href="code-e7c5138262d0/hotelFilm.css">
+<link rel="stylesheet" href="code-e7c5138262d0/bayFilm.css">
+<link rel="stylesheet" href="code-e7c5138262d0/wayFilm.css">
+<link rel="stylesheet" href="code-e7c5138262d0/dareFilm.css">
+<link rel="stylesheet" href="code-e7c5138262d0/finaleFilm.css">
+<link rel="stylesheet" href="code-e7c5138262d0/specialFilm.css">
+<link rel="stylesheet" href="code-e7c5138262d0/island.css">
+<link rel="stylesheet" href="code-e7c5138262d0/arrivals.css">
+<link rel="stylesheet" href="code-e7c5138262d0/muster.css">
+<link rel="stylesheet" href="code-e7c5138262d0/campLife.css">
+<link rel="stylesheet" href="code-e7c5138262d0/cliffFilm.css">
+<link rel="stylesheet" href="code-e7c5138262d0/seasonPages.css">
+<link rel="stylesheet" href="code-e7c5138262d0/campIcons.css">
+<link rel="stylesheet" href="code-e7c5138262d0/episodeFilm.css">
+<link rel="stylesheet" href="code-e7c5138262d0/verdict.css">
+<link rel="stylesheet" href="code-e7c5138262d0/poolFilm.css">
+<link rel="stylesheet" href="code-e7c5138262d0/resultsBook.css">
+<body>
+<div id="studio">
+  <header class="top">
+    <a id="lobbyBack" href="/" aria-label="Vissza a főmenübe" title="Vissza a főmenübe"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg><span>Vissza</span></a>
+    <div class="brand"><svg width="36" height="42" viewBox="0 0 42 46" aria-hidden="true"><path fill="#ffc16e" d="M1 34 14 12l5 8L28 4l13 30H29l-4-7-4 7z"/><path stroke="#74e1c2" stroke-width="3" d="M4 39h34M11 44h20"/></svg>Évadszerkesztő</div>
+    <div class="status">Böngészős mentés</div>
+    <button id="modePicker" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>Játékmódok</button>
+    <button id="listen" aria-pressed="false">♫ Zene</button>
+  </header>
+  <div class="panorama">
+    <canvas id="vista"></canvas>
+    <div class="stamp"><small>Wawanakwa tábor</small><h1>Totál Dráma<br><i>Sziget</i></h1></div>
+    <div id="poster"></div>
+  </div>
+  <div class="tools">
+    <div><small id="saveState">Helyi piszkozat</small><h2 id="editorName"></h2></div>
+    <button id="openShelf">Évadaim</button>
+    <button id="lastSeason" hidden>Adás folytatása</button>
+    <button class="go" id="start">▶ Évad indítása</button>
+  </div>
+  <div class="desks">
+    <section class="panel setup">
+      <h3>Az évad</h3>
+      <label>Évadcím<input id="seasonTitle" maxlength="44" autocomplete="off"></label>
+      <div id="crew"></div>
+      <label>Érkezési sorrend<select id="order"><option value="random">Véletlenszerű</option><option value="alternate">Csapatok felváltva</option><option value="rows">Csapatonként</option></select></label>
+      <div class="volume"><label for="volume">Hangerő</label><input id="volume" type="range" min="0" max="100"><output id="vol"></output></div>
+      <button id="reset">Alapbeállítások visszaállítása</button>
+    </section>
+    <section class="panel cast">
+      <div class="row"><h3>Szereplők <span>22 / 22</span></h3><button id="chooseCast">Válogatás →</button><button id="mix">Csapatkeverés</button><button id="random">Új szereplőgárda</button></div>
+      <button id="classicCast" type="button"></button>
+      <div id="teams"></div>
+      <div class="row"><span id="hint">A portréra kattintva módosíthatod a szereplőt és a belépőjét.</span><button id="switch">Helycsere</button></div>
+    </section>
+  </div>
+  <footer>22 versenyző · 2 csapat · 26 epizód + különkiadás</footer>
+</div>
+<dialog id="castingRoom" aria-label="Szereplőválogatás"></dialog>
+<dialog aria-label="Évadaim" id="library"></dialog>
+<section id="seasonReport" hidden></section>
+<output hidden id="saveNotice" role="status"></output>
+<dialog id="edit"></dialog>
+<dialog id="movie" aria-label="Évadnyitó film">
+  <canvas id="scene"></canvas>
+  <div id="frame"></div>
+  <div class="filmTop"><small id="filmStatus"></small><button id="saveMovie">Mentés</button><button id="leave">Bezárás ×</button></div>
+  <div class="console">
+    <input id="seek" type="range" min="0" step=".05" aria-label="Idővonal">
+    <div class="movBtns">
+      <button id="before" aria-label="Előző jelenet">❮</button>
+      <button id="pause">Ⅱ Szünet</button>
+      <button id="after" aria-label="Következő jelenet">❯</button>
+      <span id="clock"></span>
+      <select id="jump" aria-label="Fejezetek"></select>
+      <button id="mute">♫ Hang</button>
+      <input id="level" type="range" min="0" max="100" aria-label="Film hangereje">
+      <button id="expand" aria-label="Teljes képernyő">⛶</button>
+      <button class="go" id="skip">Átugrás</button>
+    </div>
+  </div>
+</dialog>
+<div id="show" hidden>
+<header class="station">
+  <div class="brand"><svg width="38" height="38" viewBox="0 0 42 42" aria-hidden="true"><path fill="#ffc16e" d="M1 34 14 12l5 8L28 4l13 30H29l-4-7-4 7z"/><path stroke="#74e1c2" stroke-width="3" d="M4 39h34"/></svg>Sziget</div>
+  <div id="onAir"></div>
+  <button id="reportButton" hidden aria-label="Statisztika">★ <span>Statisztika</span></button>
+  <button id="saveRun" aria-label="Évad mentése">▣ <span>Mentés</span></button>
+  <button id="back">Szerkesztő</button>
+  <button id="replay">Nyitófilm</button>
+  <button id="sound">Hang</button>
+</header>
+<main>
+<nav id="rail" aria-label="Évadmenü"></nav>
+<div id="feed">
+<section id="broadcast">
+  <div id="screen">
+    <div id="stage" aria-live="polite"></div>
+    <div class="badge" id="mark"></div>
+  </div>
+  <div id="story">
+    <div class="storyLine"><h2 id="storyTitle"></h2><button data-panel="chapters" aria-label="Jelenetek és napló"></button></div>
+    <button id="endReport" hidden class="go">Évadstatisztika →</button><div id="storyText"></div>
+    <div id="storyTags"></div>
+  </div>
+  <div id="transport">
+    <div id="segments" aria-label="Epizód idővonala"></div>
+    <div class="controls">
+      <button id="prev" title="Előző jelenet" aria-label="Előző jelenet"></button>
+      <button id="play" aria-label="Lejátszás"></button>
+      <button id="speed" title="Lejátszási sebesség">1×</button>
+      <span id="counter"></span>
+      <div class="scrub"><div id="meter"></div><input type="range" min="0" max="1000" id="position" aria-label="Jeleneten belüli pozíció"></div>
+      <button id="wideSave" aria-label="Évad mentése"></button>
+      <button id="logBtn" data-panel="chapters" aria-label="Jelenetek és napló"></button>
+      <button id="wide" title="Mozinézet" aria-label="Mozinézet"></button>
+      <button id="next"></button>
+    </div>
+  </div>
+</section>
+<div id="castBar"></div>
+</div>
+<section hidden id="guide" aria-labelledby="panelTitle">
+  <div id="panelHead">
+    <div><small id="panelEpisode"></small><h2 id="panelTitle" tabindex="-1"></h2></div>
+    <button id="dismiss" aria-label="Vissza az adáshoz"></button>
+  </div>
+  <div id="panelBody">
+    <div id="archive"><label class="episodeJump">Epizód indítása<select id="jumpEpisode"></select></label><div id="chapters"></div><div id="journal"></div><div id="extra"></div></div>
+    <div id="panelData"></div>
+  </div>
+</section>
+</main>
+<section id="arena" hidden aria-label="Próba">
+  <div id="arenaBar">
+    <div id="arenaName"></div>
+    <button id="arenaSave" aria-label="Évad mentése">Mentés</button><button id="arenaSound"></button>
+    <button id="exitArena">Vissza az adáshoz</button>
+  </div>
+</section>
+</div>
+<script src="code-e7c5138262d0/start.js"></script>
+</body>
+</html>
