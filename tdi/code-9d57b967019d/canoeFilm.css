@@ -1,0 +1,20 @@
+#stage.riverScene{container-type:size;width:100%;isolation:isolate;background:#113b4f}
+.riverVignette,.riverLens{position:absolute;inset:0;pointer-events:none}
+.riverVignette{background:radial-gradient(ellipse at center,transparent 58%,#130b3359),linear-gradient(#0a123861,transparent 24%,transparent 85%,#14162e7d)}
+.riverLens .calling{filter:drop-shadow(0 0 15px #fff3a5)}
+.riverScene .lifeTalk{--half:min(21cqw,42cqh)}
+.riverTitle,.riverScene time{position:absolute;top:3%;z-index:3;display:flex;align-items:center;font:min(1.59cqw,3.2cqh)/1.15 Sim;background:#102736ed;color:#fff4db;border-radius:.42em;box-shadow:0 .16em #17142a;overflow:hidden}
+.riverTitle{left:2%;max-width:79%;overflow-wrap:anywhere}
+.riverTitle b,.riverTitle span,.riverScene time{padding:.37em .74em}
+.riverTitle b{font:800 .77em 'Segoe UI',sans-serif;letter-spacing:.05em;text-transform:uppercase;background:#cb4829;align-self:stretch;display:flex;align-items:center}
+.riverScene time{right:2%;color:#ffdc94;font-family:Consolas,monospace;font-weight:800}
+.riverScene #change{z-index:4;top:auto;bottom:2.7%;right:2.6%;font-size:min(2.1cqw,3.5cqh)}
+.riverScene.inReel :is(.riverTitle,time){display:none}
+.paddleReport table{width:100%}
+.paddleReport tfoot{color:#ffdc94}
+@container(max-aspect-ratio:6/5){
+ .riverScene .lifeTalk{--half:44cqw}
+ .riverTitle,.riverScene time{font-size:min(3.4cqw,3cqh);top:2%}
+ .riverTitle{flex-direction:column;align-items:flex-start;max-width:72%}
+ .riverScene #change{font-size:min(3.6cqw,3.2cqh)}
+}

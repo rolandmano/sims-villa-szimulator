@@ -1,0 +1,40 @@
+#forestStart{color:#ffdc91;background:linear-gradient(125deg,#235645,#153c53)}
+#forestStart:hover{background:#386954}
+#stage.woods{container-type:size;width:100%;background:#081528}
+.woods .shade{background:linear-gradient(transparent 55%,#090f23f5),radial-gradient(ellipse at center,transparent 58%,#07152c99)}
+.woods-map .shade{background:linear-gradient(transparent 59%,#121129f7 92%)}
+.trailText{position:absolute;inset:auto 5% 5%;text-align:center;line-height:1.15;text-shadow:0 3px 8px #081122}
+.trailText small{color:#ffdb8d;text-transform:uppercase;letter-spacing:.13em;font-weight:800;font-size:clamp(12px,1.56cqw,35px)}
+#stage.woods:where(:not(.expedition)) h1{font-size:clamp(29px,4.7cqw,83px);margin:.1em 0;color:#fff4db}
+#stage.woods:where(:not(.expedition)) p{font-size:clamp(15px,2.1cqw,42px);margin:0 auto}
+#stage.woods-title h1{font-size:clamp(37px,7cqw,148px);color:#ffe49d}
+#stage.woods-talk .trailText{text-align:left;left:8%;right:8%}
+#stage.woods-talk h1{font-size:clamp(24px,3.8cqw,65px);margin-bottom:.55em}
+#stage.woods-talk .speech{--tip:21%}
+.trailHud{position:absolute;inset:4% 4% auto;display:flex;justify-content:space-between}
+.trailHud>div{display:grid;grid-template-columns:auto auto;align-items:center;color:var(--team);background:#101a2bf2;border-radius:12px;padding:.26em .68em;gap:.12em .48em;border-bottom:3px solid var(--team);font:clamp(15px,2.18cqw,45px)/1.1 Sim;max-width:37%;overflow-wrap:anywhere}
+.trailHud .crest{grid-row:span 2;width:1.68em;height:1.68em}
+.trailHud b{color:#ffedc5}
+#runClock{position:absolute;left:50%;translate:-50% 0;background:#ffe296;color:#102334;border-radius:11px;padding:.32em .62em;font:700 clamp(13px,2.25cqw,36px) Consolas,monospace}
+.trailReport{--team:#ffdf97}
+@container(max-aspect-ratio:6/5){
+ #stage.woods .trailText{bottom:8%}
+ #stage.woods .trailText p{font-size:clamp(14px,4.1cqw,32px)}
+ #stage.woods .trailText small{letter-spacing:.06em}
+ #stage.woods-talk .trailText{left:6%;right:6%}
+ .trailHud>div{font-size:clamp(13px,3.6cqw,29px);max-width:36%;gap:.12em .32em;padding:.35em}
+ .trailHud .crest{width:1.26em;height:1.26em}
+}
+@container(max-height:400px) and (min-aspect-ratio:6/5){
+ #stage.woods .trailText p{font-size:13px}
+ #stage.woods .trailText small{font-size:11px}
+ #stage.woods .trailText h1{font-size:21px}
+}
+.woods.expedition .shade{background:radial-gradient(ellipse at center,transparent 58%,#07152c60),linear-gradient(transparent 90%,#07142591)}
+.woods.expedition>small{position:absolute;bottom:2.4%;left:2%;color:#ffe8b3;background:#111b26ed;letter-spacing:.075em;font:800 min(1.25cqw,2.4cqh)/1.2 'Segoe UI',sans-serif;text-transform:uppercase;padding:.4em .84em;border-left:.23em solid #ffc060;transform:skew(-5deg);border-radius:.23em}
+.woods.expedition #change{top:auto;bottom:3%;z-index:5}
+.woods.expedition .lifeTalk{top:4%;--half:min(24cqw,47cqh)}
+@container(max-aspect-ratio:6/5){
+ .woods.expedition .lifeTalk{--half:44cqw;top:8%}
+ .woods.expedition>small{font-size:2.8cqw}
+}

@@ -1,0 +1,43 @@
+.lifeView,.lifeLens{position:absolute;inset:0;isolation:isolate;overflow:hidden}
+.lifeView{container-type:size}
+.lifeLens{transform-origin:50% 58%}
+.lifeLens .jettyCast{overflow:visible}
+.lifeView .is-actor:before{opacity:var(--shadow,1)}
+.lifeView .is-actor.chatting .is-rig{filter:drop-shadow(0 -5px 8px #fff3bbad) drop-shadow(0 -9px 16px color-mix(in srgb,var(--team),transparent 40%))}
+.lifeView .chatting:before{background:radial-gradient(ellipse,#15121db3 22%,var(--team) 55%,#fff5bf 62%,transparent 71%);width:84%;left:8%}
+.lifeLens .onLog:after{content:'';position:absolute;z-index:-1;left:13%;width:74%;height:43%;top:106%;border-radius:50% / 19%;border-top:30px solid #ec9559;background:repeating-linear-gradient(86deg,#713329 0 7%,#532629 8% 12%,#9f4b29 13% 17%);box-shadow:0 12px 12px #160e1cad}
+.lifeLens .onLog .is-thigh{transform:translateY(17%) rotate(18deg) scaleY(.88)}
+.lifeLens .onLog .is-thigh+.is-thigh{transform:translateY(17%) rotate(-18deg) scaleY(.88)}
+.lifeLens .onLog .is-shin{transform:rotate(-21deg)}
+.lifeLens .onLog .is-thigh+.is-thigh .is-shin{transform:rotate(21deg)}
+.lifeLens:after{content:'';position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse,transparent 58%,#170e264f),linear-gradient(#1309206b,transparent 26%,transparent 85%,#1909165c);z-index:18}
+.lifeTalk{position:absolute;--half:min(30cqw,58.5cqh);--center:clamp(calc(var(--half) + 2cqw),var(--source),calc(98cqw - var(--half)));left:var(--center);top:7.6%;translate:-50% 0;width:calc(var(--half)*2);text-align:center;z-index:4}
+#stage .lifeTalk h1{position:relative;display:inline-block;z-index:2;color:#fff4d9;background:#152b2b;border:.112em solid var(--speaker);font:min(2.12cqw,3.8cqh)/1.1 Sim;border-radius:.36em;padding:.16em .78em;box-shadow:0 .14em #211827;rotate:-3deg;margin:0;text-shadow:0 2px 3px #0e1422}
+#show #stage .lifeTalk p.speech{--tip:clamp(7%,calc(50% + var(--source) - var(--center)),93%);width:100%;margin:-.45em 0 0;text-align:center;padding:.88em 1em .58em;font-size:min(2.04cqw,3.22cqh);line-height:1.21;text-wrap:balance}
+.lifeTalk .speech:before,.lifeTalk .speech:after{top:99%;bottom:auto;clip-path:polygon(0 0,100% 0,52% 100%);height:1.65em;width:2em}
+.lifeTalk .speech:after{height:1.31em;width:1.52em;top:97%}
+.lodgeSign,.bedCount{position:absolute;display:flex;align-items:center;gap:.45em;font:min(1.86cqw,3.55cqh)/1 Sim;color:#ffe9b2;background:linear-gradient(140deg,#49222b,#311b20);border:.093em solid var(--camp,var(--tone));border-radius:.32em;padding:.24em .65em;box-shadow:0 .16em #221321,0 .3em .6em #2b18239c}
+.lodgeSign{left:21.25%;top:31.5%;translate:-50% -50%;rotate:-3deg;max-width:29%;overflow-wrap:anywhere;z-index:1}
+.lodge1{left:78.75%;rotate:3deg}
+.lifeView .crest{width:1.36em;flex:none}
+.bedCount{right:1.8%;top:2.5%;background:#102729}
+.bedEdge{position:absolute;z-index:4;translate:-50% -44%;pointer-events:none;font-size:min(1.32cqw,2.42cqh);line-height:1}
+.bedEdge span{position:absolute;display:block;left:3%;top:-21%;width:92%;height:84%;background:repeating-linear-gradient(86deg,#fff1bc40 0 6%,transparent 7% 18%),linear-gradient(170deg,var(--tone),color-mix(in srgb,var(--tone),#321d31 62%));border-radius:1em .9em .16em .24em;box-shadow:inset 0 .28em #ffefbf91,0 .1em #3d2029}
+.bedEdge b{display:inline-block;background:linear-gradient(#713d2c,#452125);border:1px solid #ffc57196;white-space:nowrap;position:relative;top:38%;max-width:96%;overflow:hidden;text-overflow:ellipsis;border-radius:.33em;color:#ffedc9;font-family:Sim;padding:.19em .64em;box-shadow:0 2px #211827}
+.bedEdge.empty span,.bedEdge:not(.taken) b{display:none}
+.bedEdge.vacant b{display:inline-block;filter:grayscale(.94);opacity:.64;text-decoration:line-through}
+.lifeView #change{z-index:5;top:auto;bottom:4%;right:auto;left:50%;translate:-50%;font-size:min(2cqw,3.1cqh);border:2px solid #281521;box-shadow:0 .13em #241523;rotate:-3deg}
+.messTable{position:absolute;left:2%;top:60%;width:96%;height:14%;z-index:3;display:flex;justify-content:space-evenly;align-items:center;background:repeating-linear-gradient(#35162060 0 2%,transparent 2.5% 29%),linear-gradient(#e0a262,#ad6033);box-shadow:0 1.4cqh #713129,0 2cqh #2a1b29;border-radius:.5em;transform:perspective(28cqh) rotateX(18deg)}
+.messTable i{width:6.7%;height:33%;border-radius:50%;background:radial-gradient(ellipse,#ffcf50,#b85928 57%,#ffeabe 58%);box-shadow:0 .8cqh #a1a78f,0 1.4cqh #582a22}
+.messTable i:before{content:'';display:block;width:60%;height:260%;opacity:var(--steam);background:radial-gradient(ellipse,#fff9c797,transparent 72%);transform:translate(25%,-88%)}
+.messTable:after{content:'';position:absolute;top:111%;width:92%;height:68%;background:linear-gradient(90deg,#4a221e 0 1%,#844329 1% 4%,transparent 4% 96%,#844329 96% 99%,#4a221e 99%);border-top:.65cqh solid #462125}
+.messTable i:after{content:'';display:block;width:27%;height:120%;background:linear-gradient(90deg,#804336,#cf8861,#8f4d36);border-radius:16%;border-top:.6cqh solid #ffdeb4;transform:translate(390%,-270%);box-shadow:0 .6cqh #41171d9c}
+@container(max-aspect-ratio:6/5){
+ .lifeTalk{top:10%;--half:45cqw}
+ #stage .lifeTalk h1{font-size:min(4.5cqw,3.65cqh)}
+ #show #stage .lifeTalk p.speech{font-size:min(3.62cqw,3.05cqh);line-height:1.14;padding:.82em .63em .51em}
+ .lodgeSign{font-size:min(4.1cqw,3.1cqh);max-width:41%;top:37%;padding:.2em .5em}
+ .bedEdge{font-size:min(3.1cqw,2.34cqh)}
+ .bedCount{font-size:min(3.1cqw,2.36cqh)}
+ .lifeView #change{font-size:3.1cqh}
+}

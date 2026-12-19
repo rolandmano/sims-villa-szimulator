@@ -1,0 +1,124 @@
+// Cloud runs live in memory. Keep only unacknowledged writes on disk, scoped by account.
+const islandCloud=(()=>{
+ const db=window.islandDb,rows=new Map(),pending=new Map(),status=document.querySelector('#studio .status')
+ let owner,ready=false,failed=false
+ const key=id=>'sv.tdi.outbox.1.'+owner+'.'+id
+ const label=()=>{
+   if(!owner)return
+   status.textContent=failed?'Felhőmentés sikertelen':[...pending.values()].some(j=>j.conflict)?'Eltérő mentés · frissítsd az oldalt':pending.size?'Szinkronizálás…':'Felhőmentés aktív'
+ }
+ async function call(op,id,body,rev=0,target=owner){
+   const {data,error}=await db.rpc('sv_tdi_cloud',{p_op:op,p_owner:target,p_id:id,p_body:body,p_rev:rev})
+     .abortSignal(AbortSignal.timeout(18000))
+   if(error)throw error
+   return data
+ }
+ async function send(id){
+   const job=pending.get(id)
+   if(!job||job.busy||job.conflict)return
+   clearTimeout(job.timer)
+   job.busy=true
+   try{
+     while(job.body){
+       const body=job.body
+       const rev=await call('save',id,body,job.rev)
+       if(!Number.isInteger(rev)||rev<1)throw Error('revision')
+       job.rev=rev
+       rows.set(id,{body:job.body,rev})
+       if(body===job.body){
+         pending.delete(id)
+         try{localStorage.removeItem(key(id))}catch{}
+         if(job.imported)job.imported()
+         if(job.manual&&!(body.reward?.step===26&&el('saveNotice').textContent.includes('jóváírva')&&!el('saveNotice').hidden))job.notice('Felhőbe mentve · '+body.config.title)
+         break
+       }
+       journal(job)
+     }
+   }catch(error){
+     job.conflict=error.message==='conflict'
+     if(!job.warned||job.manual)job.notice(job.conflict?
+       'Másik eszközön újabb mentés van. A felhőben lévő példányt nem írtuk felül.':
+       'A mentés még nem jutott el a felhőbe. Kapcsolódás után újrapróbáljuk.')
+     job.warned=true
+     if(!job.conflict)job.timer=setTimeout(()=>send(id),30000)
+   }finally{job.busy=false;label()}
+ }
+ function journal(job){
+   try{localStorage.setItem(key(job.body.id),JSON.stringify({body:job.body,rev:job.rev}))}
+   catch{job.notice('Nincs hely az ideiglenes másolatnak. Ellenőrizd a felhőmentést.')}
+ }
+ function save(run,notice,urgent=false,manual=false,imported){
+   if(!owner||run.viewer)return
+   const id=run.id,rev=rows.get(id)?.rev||0
+   const job=pending.get(id)||{rev,notice}
+   if(job.conflict){
+     if(manual)notice('A mentés ütközik egy másik eszközével. Frissítsd az oldalt a felhőben lévő változathoz.')
+     return
+   }
+   job.body=structuredClone(run)
+   // Only the selected contestants' introductions belong in the shared replay.
+   const c=job.body.config
+   c.lines=Object.fromEntries(Object.entries(c.lines||{}).filter(([id])=>c.ids.includes(id)))
+   job.manual||=manual
+   if(imported)job.imported=imported
+   rows.set(id,{body:job.body,rev})
+   pending.set(id,job)
+   journal(job)
+   label()
+   if(urgent||!rev)void send(id)
+   else if(!job.timer)job.timer=setTimeout(()=>send(id),12000)
+ }
+ function flush(){
+   for(const id of pending.keys())void send(id)
+ }
+ async function init(notice){
+   if(!db){ready=true;return}
+   status.textContent='Fiók ellenőrzése…'
+   try{
+     const {data,error}=await db.auth.getSession()
+     if(error)throw error
+     owner=data.session?.user.id
+     db.auth.onAuthStateChange((_,s)=>{
+       if(s?.user.id!==owner)location.reload()
+     })
+     if(!owner){status.textContent='Vendég · helyi mentés';return}
+     status.textContent='Mentések betöltése…'
+     for(let offset=0;;offset+=50){
+       const page=await call('list',null,null,offset)
+       if(!Array.isArray(page))throw Error('list')
+       for(const entry of page)rows.set(entry.body.id,entry)
+       if(page.length<50)break
+     }
+     for(const k of Object.keys(localStorage).filter(k=>k.startsWith(key('')))){
+       try{
+         const {body,rev}=JSON.parse(localStorage.getItem(k))
+         if(k!==key(body.id))continue
+         const remote=rows.get(body.id)
+         if((remote?.rev||0)!==rev){
+           if(remote?.body.updated===body.updated) localStorage.removeItem(k)
+           else notice('Egy másik eszköz mentése van érvényben. A helyi változatot külön megőriztük.')
+           continue
+         }
+         save(body,notice,true)
+       }catch{}
+     }
+     label()
+   }catch{
+     failed=true
+     status.textContent='Felhő nem elérhető'
+     notice('Nem sikerült betölteni a fiók mentéseit. Kapcsolódás után frissítsd az oldalt.')
+   }finally{ready=true}
+ }
+ async function remove(id){
+   if(pending.has(id))throw Error('pending')
+   const row=rows.get(id)
+   if(!row)return
+   await call('remove',id,null,row.rev)
+   rows.delete(id)
+ }
+ addEventListener('online',flush)
+ addEventListener('pagehide',flush)
+ document.addEventListener('visibilitychange',()=>{if(document.hidden)flush()})
+ return {init,save,remove,flush,rows,get owner(){return owner},get ready(){return ready},get failed(){return failed},
+   report:(id,target)=>call('report',id,null,0,target)}
+})()

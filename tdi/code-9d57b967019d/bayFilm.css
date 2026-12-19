@@ -1,0 +1,16 @@
+.bayScene .balanceCast{z-index:1}
+.bayScene .windFx{z-index:2}
+.bayScene .suspensionShade{z-index:3}
+.bayScene :is(.lifeTalk,.soloScore,.pendant){z-index:4}
+.bayScene .lifeTalk{top:8%;--half:min(26cqw,56cqh)}
+.bayScene [hidden],.bayScene .is-actor:before,.bayRecall:after{display:none!important}
+.bay-hush :is(.lifeTalk,.pendant){opacity:0}
+.bayRecall .bayVoice{position:absolute;display:flex;align-items:center;gap:2.5cqh;left:10%;right:10%;bottom:4%;justify-content:center}
+.bayVoice .portrait{width:14cqh;height:14cqh;border:solid .46cqh #ffbe64;flex:none}
+#stage.inReel .bayVoice h1{position:relative;margin:0;padding:2cqh 3cqh;background:#fff3cb;color:#211a2d;box-shadow:0 .66cqh #211a2d;text-shadow:none;border-radius:3cqh;font:800 clamp(14px,min(2.2cqw,3.8cqh),44px)/1.22 system-ui,sans-serif;letter-spacing:normal;text-align:left;text-wrap:pretty}
+.bayVoice h1:before{content:'';position:absolute;top:50%;right:99%;border:1.55cqh solid transparent;border-right:2.2cqh solid #fff3cb;transform:translateY(-50%)}
+@container(max-aspect-ratio:5/4){
+ .bayScene .lifeTalk{top:11%;--half:44cqw}
+ .bayRecall .bayVoice{left:4%;right:4%}
+ .bayVoice .portrait{width:13cqw;height:13cqw}
+}

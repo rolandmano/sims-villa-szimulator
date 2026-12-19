@@ -1,0 +1,25 @@
+#stage.drillScene{container-type:size;width:100%;isolation:isolate;background:#153646}
+.drillLens,.drillFx,.drillShade{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.drillLens{isolation:isolate}
+.drillDrop{position:absolute;inset:0;z-index:850}
+.drillLens .is-actor:before{display:none}
+.drillLens .speaks{filter:drop-shadow(0 0 11px #fff3ad)}
+.drillShade{background:radial-gradient(ellipse at 50% 53%,transparent 55%,#140d2a88),linear-gradient(#12132796,transparent 23%,transparent 81%,#220c29a6)}
+.drillTitle,.drillCount,.drillResult{position:absolute;display:flex;align-items:center;gap:.62em;font:min(1.48cqw,2.95cqh)/1.14 Sim;color:#fff4db;box-shadow:0 .16em #180f24;overflow:hidden;border-radius:.42em;background:#142534f2;padding:.52em .87em;overflow-wrap:anywhere}
+.drillTitle{top:2.5%;left:2%;max-width:71%;padding:.28em .8em .28em .45em}
+.drillTitle svg{width:1.75em;height:1.75em}
+.drillCount{right:2%;top:2.5%;color:#ffd681;font-variant-numeric:tabular-nums}
+.drillResult{left:46%;bottom:4%;translate:-50%;max-width:44%;border-bottom:.2em solid var(--stripe);padding:.6em 1.15em}
+.drillResult img{width:2.6em;height:2.6em;object-fit:cover;object-position:top}
+.drillResult small{display:block;color:#9beaca;font:700 .83em/1.5 'Segoe UI',sans-serif}
+.drillScene.inReel :is(.drillTitle,.drillCount,.drillResult,.lifeTalk),.drillScene [hidden]{display:none}
+.drillScene .lifeTalk{--half:min(21cqw,45cqh);top:9%}
+.drillReport table{width:100%;overflow-wrap:anywhere}
+.drillReport small{display:block;color:#a6d9ce;font-size:.81em}
+@container(max-aspect-ratio:6/5){
+ .drillScene .lifeTalk{--half:44cqw;top:13%}
+ .drillTitle,.drillCount,.drillResult{font-size:3.3cqw}
+ .drillResult{max-width:70%;width:max-content;left:40%;bottom:3%}
+ #stage.drillScene .lifeTalk h1{font-size:4.15cqw}
+ #show #stage.drillScene .lifeTalk p.speech{font-size:4cqw}
+}
