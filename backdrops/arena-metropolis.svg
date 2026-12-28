@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 480" preserveAspectRatio="xMidYMid slice">
+ <defs>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#164b83"/><stop offset=".33" stop-color="#7acbd7"/><stop offset=".58" stop-color="#ffd59b"/><stop offset=".8" stop-color="#fb7346"/><stop offset="1" stop-color="#182635"/></linearGradient>
+  <linearGradient id="glass" x2="0" y2="1"><stop stop-color="#16325b"/><stop offset=".54" stop-color="#276185"/><stop offset=".78" stop-color="#feaa67"/><stop offset="1" stop-color="#451c27"/></linearGradient>
+  <linearGradient id="steel" x2=".22" y2="1"><stop stop-color="#fff5c4"/><stop offset=".23" stop-color="#7999b0"/><stop offset=".43" stop-color="#102c49"/><stop offset=".58" stop-color="#0e1828"/><stop offset=".92" stop-color="#3c728b"/><stop offset="1" stop-color="#10223b"/></linearGradient>
+  <radialGradient id="sun"><stop stop-color="#fff5b3"/><stop offset=".3" stop-color="#ffce76"/><stop offset="1" stop-color="#fd9568" stop-opacity="0"/></radialGradient>
+  <radialGradient id="steam"><stop stop-color="#132437"/><stop offset="1" stop-color="#425776" stop-opacity="0"/></radialGradient>
+  <pattern id="win" patternUnits="userSpaceOnUse" width="39" height="32">
+   <path d="M1 4H36M1 14H36M1 24H36" stroke="#183451" stroke-dasharray="11 2" stroke-width="8"/>
+   <path d="M14 4H25M27 24H38" stroke="#ffb569" stroke-width="6"/>
+   <path d="M1 14H12" stroke="#5ddced" stroke-width="6"/>
+  </pattern>
+  <pattern id="mesh" patternUnits="userSpaceOnUse" width="73" height="38">
+   <path d="M0 39L36 0 73 39M0 2H73M0 35H73" stroke="#11283f" fill="none" stroke-width="9"/>
+   <path d="M0 36L36 -3 73 36M0 0H73M0 33H73" stroke="#ffad5c" fill="none" stroke-width="4"/>
+  </pattern>
+  <g id="tower">
+   <path d="M0 0V-259L25 -273V-298H71V-274L95 -266V0" fill="#13243e"/>
+   <path d="M0 -258H66V0H0Z" fill="url(#win)" opacity=".74"/>
+   <path d="M66 -258L95 -266V0H66Z" fill="url(#glass)"/>
+   <path d="M66 -258V0M48 -298V-327" stroke="#aff7ff" stroke-width="3" opacity=".5"/>
+   <circle cx="48" cy="-327" r="4" fill="#ff763a" class="blink"/>
+  </g>
+  <g id="city">
+   <use xlink:href="#tower" transform="translate(-18) scale(1.13 .6)"/>
+   <use xlink:href="#tower" transform="translate(95) scale(.7 .84)"/>
+   <use xlink:href="#tower" transform="translate(154) scale(.96 .47)"/>
+   <use xlink:href="#tower" transform="translate(227) scale(.67 .56)"/>
+   <use xlink:href="#tower" transform="translate(296) scale(1.1 .88)"/>
+  </g>
+  <g id="glasshouse">
+   <path d="M0 0H126V378H0Z" fill="url(#glass)"/>
+   <path d="M0 0H126V378H0Z" fill="url(#win)" opacity=".58"/>
+   <path d="M126 0L191 42V377H123Z" fill="#102037"/>
+   <path d="M-5 0H123V378M54 0V378" stroke="#2b4963" stroke-width="13" fill="none"/>
+   <path d="M-5 0H123V378M54 0V378" stroke="#89ffff" stroke-width="3" fill="none"/>
+   <path d="M6 22L112 108V337L6 167Z" fill="#c6f6f7" opacity=".19"/>
+  </g>
+  <g id="shards" fill="#134361"><path d="M0 0L14 -19 20 -2ZM60 58L45 22 37 47ZM28 81L37 60 41 83ZM104 94L105 71 97 82Z"/><path d="M21 37L52 7 28 46ZM-9 24L-1 67 5 54ZM82 52L91 41 103 77Z" fill="#ffe2a0"/></g>
+ </defs>
+ <style>
+  @keyframes gust{to{transform:translate(62px,124px);opacity:0}}
+  @keyframes blink{50%{opacity:.15}}
+  @keyframes smoke{to{transform:translate(32px,-18px);opacity:.69}}
+  @keyframes race{to{stroke-dashoffset:-330}}
+  @media(prefers-reduced-motion:no-preference){.fall{animation:gust 3s ease-in infinite}.blink{animation:blink 1.8s ease-in-out infinite}.dust{animation:smoke 4s ease-in-out alternate infinite}.race{animation:race 3s linear infinite}}
+ </style>
+ <path d="M0 0H1200V480H0Z" fill="url(#sky)"/>
+ <circle cx="739" cy="170" r="311" fill="url(#sun)"/><circle cx="739" cy="170" r="99" fill="#fff3c7"/>
+ <path d="M70 114L525 105 373 95 491 91 432 85 630 102 739 108ZM862 135L743 140 889 146 795 155 988 155 1078 129Z" fill="#ffe6cb" opacity=".63"/>
+ <g opacity=".32" transform="translate(0 371) scale(.73 .86)">
+  <use xlink:href="#city"/><use xlink:href="#city" x="380"/><use xlink:href="#city" x="770"/><use xlink:href="#city" x="1151"/><use xlink:href="#city" x="1539"/>
+ </g>
+ <g transform="translate(0 390)" opacity=".74">
+  <use xlink:href="#city"/><use xlink:href="#city" x="373"/><use xlink:href="#city" x="753"/><use xlink:href="#city" x="1133"/>
+ </g>
+ <path d="M785 270L1200 229V408H785Z" fill="#10273c"/>
+ <g transform="translate(0 -29) rotate(-5 850 260)">
+  <path d="M780 271H1290V310H780Z" fill="url(#mesh)"/>
+  <path d="M774 272H1260" stroke="#aceff7" stroke-width="7" stroke-dasharray="35 130" class="race"/>
+ </g>
+ <path d="M935 333V83H971V334M867 131L952 21 1174 131M952 21V132" stroke="#322c35" stroke-width="6" fill="none"/>
+ <path d="M927 334V108H976V336Z" fill="url(#mesh)"/>
+ <path d="M789 78H1190V114H789Z" fill="url(#mesh)"/>
+ <path d="M823 113V201M833 113V201" stroke="#10223c" stroke-width="4"/>
+ <path d="M812 190H843V212L827 225 812 214Z" fill="#fdaa43" stroke="#183548" stroke-width="4"/>
+ <path d="M829 223Q825 245 841 240T854 228" stroke="#1b2b3c" stroke-width="7" fill="none"/>
+ <use xlink:href="#glasshouse" transform="translate(186 123) rotate(-12)"/>
+ <use xlink:href="#glasshouse" transform="translate(304 -85) rotate(24) scale(1 .59)"/>
+ <path d="M199 145L277 101 290 129 344 71 374 76 400 148 352 176 329 141 279 230 246 172 215 174Z" fill="#14253a"/>
+ <path d="M195 121L267 153 300 106 323 128 375 68M291 200L337 137 352 176 382 130" stroke="#f5763d" fill="none" stroke-width="5"/>
+ <g class="fall"><use xlink:href="#shards" x="335" y="130"/><use xlink:href="#shards" x="220" y="225"/></g>
+ <use xlink:href="#tower" transform="translate(-22 425) scale(1.88 1.56)"/>
+ <use xlink:href="#glasshouse" transform="translate(1043 -78) scale(1.2 1.36)"/>
+ <path d="M0 345L1200 335V480H0Z" fill="#112239"/>
+ <path d="M0 372L597 325 1200 372 870 387 1141 478H138L439 379Z" fill="url(#steel)"/>
+ <ellipse cx="588" cy="366" rx="395" ry="70" fill="#081426" stroke="#ea9a45" stroke-width="11" stroke-dasharray="11 9"/>
+ <ellipse cx="588" cy="367" rx="338" ry="55" fill="#273949" stroke="#28e9ff" stroke-width="6" stroke-dasharray="106 224" class="race"/>
+ <g transform="translate(619 344) scale(.64)">
+  <path d="M-398 8L-177 -80H177L354 1V49L0 77 -398 46Z" fill="url(#steel)" stroke="#0a1730" stroke-width="9"/>
+  <path d="M-265 -28C-445 -69 -495 -276 -329 -383C-387 -264 -316 -165 -158 -234L14 -301 171 -295 273 -248 313 -73 100 2Z" fill="url(#steel)" stroke="#152336" stroke-width="9"/>
+  <path d="M-329 -383Q-502 -157 -239 -119L27 -293 -91 -164 -264 -90Q-516 -153 -329 -383Z" fill="#ffc16e"/>
+  <path d="M-273 -63Q-338 -164 -182 -220L104 -333 237 -277 343 -78 253 -22Z" fill="url(#glass)" stroke="#eaf7ed" stroke-width="9"/>
+  <path d="M-213 -46L-189 -189 48 -324 110 -263 -82 -176 -113 -41Z" fill="url(#steel)"/>
+  <path d="M-142 -13L-91 -228 67 -352 245 -262 341 -89 285 -8 73 35Z" fill="url(#steel)" stroke="#102438" stroke-width="8"/>
+  <path d="M-111 -23L-59 -210 75 -311 220 -236 308 -85 256 -25 73 15Z" fill="#070e1e" stroke="#68faff" stroke-width="10"/>
+  <path d="M-70 -25L-22 -182 67 -253 206 -193 267 -62M-19 -22L16 -137 82 -189 177 -147 208 -54" stroke="#88abba" fill="none" stroke-width="9"/>
+ </g>
+ <g class="dust"><ellipse cx="234" cy="329" rx="283" ry="189" fill="url(#steam)"/><ellipse cx="1073" cy="350" rx="258" ry="152" fill="url(#steam)"/></g>
+ <path d="M0 251L126 331 199 300 355 445 287 451 408 480H0ZM1200 259L1086 346 1024 344 972 410 856 437 819 480H1200Z" fill="#091525"/>
+ <path d="M0 252L134 334 188 311 266 383 175 354 84 411ZM1003 385L1096 341 1140 299 1101 358Z" fill="#32516b"/>
+ <path d="M71 405L184 347 252 369M956 409L1056 366 1099 363" fill="none" stroke="#f89336" stroke-width="7" stroke-dasharray="11 9"/>
+</svg>
