@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 480" preserveAspectRatio="xMidYMid slice">
+ <title>Csatorna Aréna</title>
+ <defs>
+  <linearGradient id="stone" x2="0" y2="1"><stop stop-color="#0d131e"/><stop offset=".39" stop-color="#7f4030"/><stop offset=".83" stop-color="#332536"/><stop offset="1" stop-color="#0e1c24"/></linearGradient>
+  <linearGradient id="rust"><stop stop-color="#211827"/><stop offset=".19" stop-color="#74392a"/><stop offset=".39" stop-color="#f6ad54"/><stop offset=".58" stop-color="#ad552d"/><stop offset="1" stop-color="#241623"/></linearGradient>
+  <linearGradient id="metal"><stop stop-color="#10121f"/><stop offset=".39" stop-color="#b39a69"/><stop offset="1" stop-color="#251b2e"/></linearGradient>
+  <linearGradient id="toxic"><stop stop-color="#1b5b28"/><stop offset=".38" stop-color="#ceff62"/><stop offset=".52" stop-color="#7ac530"/><stop offset=".94" stop-color="#359e35"/><stop offset="1" stop-color="#123d2a"/></linearGradient>
+  <linearGradient id="water" x2="0" y2="1"><stop stop-color="#072326"/><stop offset=".26" stop-color="#70b026"/><stop offset=".71" stop-color="#16733d"/><stop offset="1" stop-color="#062337"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#fff3ac"/><stop offset=".25" stop-color="#ffb940" stop-opacity=".85"/><stop offset="1" stop-color="#ff7421" stop-opacity="0"/></radialGradient>
+  <radialGradient id="mist"><stop stop-color="#bafa3f"/><stop offset="1" stop-color="#6afc39" stop-opacity="0"/></radialGradient>
+  <pattern id="brick" width="93" height="48" patternUnits="userSpaceOnUse"><path d="M0 0H93M0 24H93M46 0V24M1 24V48" fill="none" stroke="#1b1721" stroke-width="6"/><path d="M6 4H43M49 4H87M7 28H88" stroke="#d1935d" stroke-width="2" opacity=".51"/></pattern>
+  <pattern id="bar" width="33" height="164" patternUnits="userSpaceOnUse"><rect width="15" height="165" fill="url(#metal)"/></pattern>
+  <g id="light">
+   <ellipse rx="127" ry="116" fill="url(#glow)"><animate attributeName="opacity" values=".76;.91;.76;1;.85;.76" dur="3.8s" repeatCount="indefinite"/></ellipse>
+   <rect x="-18" y="-25" width="36" height="51" rx="8" fill="#ffffcd" stroke="#ff973b" stroke-width="4"/>
+   <path d="M-25 -26H25M-25 26H25" stroke="#261524" stroke-width="10"/>
+   <path d="M0 -29V27M-21 -10H21M-21 11H21" stroke="#ad5124" stroke-width="3"/>
+  </g>
+  <g id="arch">
+   <path d="M-135 0V-153A135 135 0 0 1 135 -153V0" fill="#080d16" stroke="#311922" stroke-width="53"/>
+   <path d="M-135 0V-153A135 135 0 0 1 135 -153V0" fill="#0c121c" stroke="url(#metal)" stroke-dasharray="31 5" stroke-width="40"/>
+   <path d="M-118 0V-153A118 119 0 0 1 118 -153V0" fill="url(#bar)" stroke="#0c0e18" stroke-width="9"/>
+   <path d="M-116 -152H116" stroke="#6b4434" stroke-width="10"/>
+  </g>
+  <g id="column">
+   <rect x="-25" y="-10" width="50" height="490" fill="url(#rust)"/>
+   <path d="M-34 51H34V72H-34ZM-34 225H34V246H-34ZM-34 376H34V397H-34Z" fill="url(#metal)" stroke="#211421" stroke-width="4"/>
+  </g>
+  <g id="valve" fill="none">
+   <circle r="50" stroke="#251520" stroke-width="24"/><circle r="50" stroke="#db492a" stroke-width="14"/>
+   <circle cy="-4" r="50" stroke="#ff9d43" stroke-dasharray="32 8" stroke-width="5"/>
+   <path d="M-42 -24L42 24M-42 24L42 -24M0 -50V50" stroke="#b65527" stroke-width="11"/>
+   <circle r="15" stroke="#6b2f28" stroke-width="5" fill="#efb548"/>
+  </g>
+  <g id="side">
+   <use xlink:href="#arch" transform="translate(212 332) scale(.71)"/>
+   <use xlink:href="#column" transform="translate(36 0) rotate(-90) scale(.91)"/>
+   <use xlink:href="#column" transform="translate(84 -18) rotate(-90) scale(.7) translate(-120 0)"/>
+   <use xlink:href="#column" x="328"/>
+   <use xlink:href="#column" transform="translate(171) scale(.42 .73)"/>
+   <use xlink:href="#light" x="410" y="144"/>
+   <use xlink:href="#light" x="153" y="173"/>
+   <use xlink:href="#valve" x="328" y="177"/>
+   <path d="M0 324L363 328 529 481H0Z" fill="#171723" stroke="#985236" stroke-width="12"/>
+   <path d="M0 331L343 333 514 480H0Z" fill="url(#brick)"/>
+   <path d="M327 324V265L496 393V462M424 371V340L496 393" fill="none" stroke="#1b1924" stroke-width="13"/>
+   <path d="M324 258L499 388" stroke="#f59e44" stroke-width="6"/>
+   <use xlink:href="#column" x="78"/>
+  </g>
+ </defs>
+ <rect width="1200" height="480" fill="url(#stone)"/>
+ <rect width="1200" height="480" fill="url(#brick)"/>
+ <use xlink:href="#arch" transform="translate(600 328)"/>
+ <rect y="308" width="1200" height="174" fill="url(#water)"/>
+ <ellipse cx="600" cy="251" rx="174" ry="191" fill="url(#mist)"/>
+ <path d="M520 212Q595 181 673 206L686 337H511Z" fill="url(#toxic)"/>
+ <path d="M538 217L523 331M564 205V339M623 197L636 335M661 212L670 337" fill="none" stroke="#ebff97" stroke-width="6" stroke-dasharray="27 16" opacity=".68"><animate attributeName="stroke-dashoffset" from="0" to="-172" dur="1.1s" repeatCount="indefinite"/></path>
+ <path d="M445 300L569 297 676 312H746M433 356H694M566 373H862M341 401H636M564 446H789" fill="none" stroke="#d1ff8a" stroke-width="5" opacity=".6"><animateTransform attributeName="transform" type="translate" values="-13;22;-13" dur="4s" repeatCount="indefinite"/></path>
+ <ellipse cx="600" cy="336" rx="134" ry="16" stroke="#daff81" stroke-width="7" fill="none"><animate attributeName="rx" values="91;156;91" dur="2.2s" repeatCount="indefinite"/></ellipse>
+ <use xlink:href="#side"/><use xlink:href="#side" transform="translate(1200) scale(-1 1)"/>
+ <path d="M290 0Q584 139 921 -6M310 -4Q418 104 661 -6" stroke="#161420" stroke-width="7" fill="none"/>
+ <use xlink:href="#valve" transform="translate(600 73) scale(.78)"/>
+ <use xlink:href="#light" transform="translate(510 124) scale(.41)"/>
+ <use xlink:href="#light" transform="translate(690 124) scale(.41)"/>
+</svg>

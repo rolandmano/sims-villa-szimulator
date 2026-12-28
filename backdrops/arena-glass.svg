@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 480" preserveAspectRatio="xMidYMid slice">
+ <title>Üvegsivatag</title>
+ <defs>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#10465d"/><stop offset=".29" stop-color="#35b3bb"/><stop offset=".72" stop-color="#ffd48a"/><stop offset="1" stop-color="#ffc16b"/></linearGradient>
+  <linearGradient id="sand" x2=".21" y2="1"><stop stop-color="#fff5a9"/><stop offset=".4" stop-color="#ffb446"/><stop offset="1" stop-color="#bc4436"/></linearGradient>
+  <linearGradient id="shadow" x2="0" y2="1"><stop stop-color="#c84929"/><stop offset="1" stop-color="#59203b"/></linearGradient>
+  <linearGradient id="glass" x2=".36" y2="1"><stop stop-color="#fff7a4"/><stop offset=".19" stop-color="#53fbd6"/><stop offset=".56" stop-color="#14586b"/><stop offset=".7" stop-color="#072132"/><stop offset="1" stop-color="#161228"/></linearGradient>
+  <linearGradient id="pool" x2="0" y2="1"><stop stop-color="#c0ffe0"/><stop offset=".45" stop-color="#01cfce"/><stop offset="1" stop-color="#004e74"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#ffff9c"/><stop offset=".51" stop-color="#ffe369" stop-opacity=".85"/><stop offset="1" stop-color="#ff9e44" stop-opacity="0"/></radialGradient>
+  <g id="flare">
+   <path d="M0 -54L4 -6 76 0 4 5 0 56 -4 5 -72 0 -4 -6Z" fill="#ffffda"/>
+   <circle r="23" fill="url(#glow)"/>
+  </g>
+  <g id="needle" stroke-linejoin="round">
+   <path d="M-89 3L-22 -182 103 -273 74 -37 21 3Z" fill="url(#glass)" stroke="#ffda75" stroke-width="2"/>
+   <path d="M-89 3L-22 -182 103 -273 -18 -157Z" fill="#122636"/>
+   <path d="M-89 3L-11 -64 103 -273 74 -37 21 3Z" fill="#0b1325"/>
+   <path d="M-19 -15L103 -273 18 -38 74 -37 7 3Z" fill="url(#glass)"/>
+   <path d="M-89 3L-12 -64 103 -273M-22 -182L-12 -64 74 -37" fill="none" stroke="#81ece2" stroke-width="1.5"/>
+   <path d="M-81 -9L-26 -177 58 -240 3 -188 -17 -142 -16 -173Z" fill="#ffe185"/>
+  </g>
+  <g id="fan">
+   <use xlink:href="#needle" transform="translate(-116) rotate(-33) scale(.8)"/>
+   <use xlink:href="#needle" transform="translate(-44) rotate(-17) scale(1.13)"/>
+   <use xlink:href="#needle" transform="translate(21) rotate(6) scale(.91)"/>
+   <use xlink:href="#needle" transform="translate(83) rotate(23) scale(.68)"/>
+   <use xlink:href="#needle" transform="translate(161) rotate(9) scale(.41)"/>
+   <use xlink:href="#needle" transform="translate(-38) rotate(17) scale(.29)"/>
+  </g>
+  <g id="mirror">
+   <path d="M-8 0L0 -64 9 0Z" fill="#351d32"/>
+   <g transform="translate(0 -61) rotate(-21)">
+    <path d="M-19 -39H19V36H-19Z" fill="url(#glass)" stroke="#21152a" stroke-width="3"/>
+    <path d="M-18 -1H18M0 -38V35" stroke="#ffd16d" stroke-width="2"/>
+    <path d="M-15 -1L13 -34 4 -13 -14 5Z" fill="#fff9d1"/>
+   </g>
+  </g>
+  <g id="bank"><use xlink:href="#mirror" transform="translate(-145 243) scale(.68)"/><use xlink:href="#mirror" transform="translate(-112 253) scale(.85)"/><use xlink:href="#mirror" transform="translate(-69 272) scale(1.04)"/></g>
+ </defs>
+ <rect width="1200" height="302" fill="url(#sky)"/>
+ <circle cx="602" cy="127" r="248" fill="url(#glow)"/>
+ <circle cx="602" cy="127" r="86" fill="#fffdc6"/>
+ <path d="M-75 104L140 85 364 98 602 91 432 107ZM640 133L949 115 1210 123Z" fill="#fff7c0" opacity=".58"><animateTransform attributeName="transform" type="translate" values="-30;45;-30" dur="23s" repeatCount="indefinite"/></path>
+ <path d="M0 193L241 163 406 214 472 144 519 187 628 176 674 144 761 208 900 133 1200 125V311H0Z" fill="#c36b4c"/>
+ <rect y="235" width="1200" height="245" fill="url(#sand)"/>
+ <path d="M0 189Q216 13 387 161T836 174Q1010 42 1200 132V268H0Z" fill="url(#sand)"/>
+ <path d="M180 110Q323 71 394 166T566 229Q471 217 356 155Q266 105 180 110M936 116Q932 198 677 241L1057 238Z" fill="url(#shadow)"/>
+ <use xlink:href="#fan" transform="translate(971 238) scale(-.91 .76)"/>
+ <use xlink:href="#fan" transform="translate(233 264) scale(1.08 .83)"/>
+ <use xlink:href="#fan" transform="translate(1004 287) scale(.4)"/>
+ <g transform="translate(600)">
+  <path d="M-25 256L-5 75H5L25 256Z" fill="#192636" stroke="#82422b" stroke-width="5"/>
+  <path d="M-23 245L10 178 -6 129M21 238L-9 169 4 115" stroke="#ffbd56" stroke-width="5" fill="none"/>
+  <path d="M0 43L19 80 0 108 -19 80Z" fill="url(#glass)" stroke="#42203b" stroke-width="4"/>
+  <use xlink:href="#bank"/><use xlink:href="#bank" transform="scale(-1 1)"/>
+  <path d="M-106 186L0 83 105 186 0 97Z" fill="#fffdc9" opacity=".88"/>
+  <use xlink:href="#flare" y="52"><animate attributeName="opacity" values=".4;1;.4" dur="2.7s" repeatCount="indefinite"/></use>
+ </g>
+ <path d="M-15 304Q167 193 448 283T980 264L1200 259V480H0Z" fill="url(#sand)"/>
+ <path d="M0 321Q74 264 274 251Q186 277 77 351Z" fill="url(#shadow)"/>
+ <ellipse cx="693" cy="381" rx="342" ry="62" fill="url(#pool)" stroke="#ffe888" stroke-width="9"/>
+ <path d="M547 349H651M677 354H803M714 366H921M549 377H817M633 389H739" stroke="#bffffc" stroke-width="4"><animateTransform attributeName="transform" type="translate" values="-8;24;-8" dur="5s" repeatCount="indefinite"/></path>
+ <use xlink:href="#fan" transform="translate(20 426) scale(.86)"/>
+ <use xlink:href="#fan" transform="translate(1197 409) scale(-1.32 1.33)"/>
+ <use xlink:href="#fan" transform="translate(374 418) scale(.71)"/>
+ <use xlink:href="#fan" transform="translate(873 459) scale(-.63 .59)"/>
+ <path d="M0 376Q421 341 651 414Q863 438 1200 354V480H0Z" fill="#0b1927"/>
+ <g><animate attributeName="opacity" values=".3;.95;.3" dur="4s" repeatCount="indefinite"/>
+  <use xlink:href="#flare" transform="translate(304 132) scale(.71)"/>
+  <use xlink:href="#flare" transform="translate(834 194) scale(.56)"/>
+  <use xlink:href="#flare" transform="translate(947 109) scale(.77)"/>
+ </g>
+</svg>

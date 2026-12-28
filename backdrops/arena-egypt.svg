@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" preserveAspectRatio="xMidYMid slice">
+ <title>Ókori egyiptomi labirintus</title>
+ <defs>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#161737"/><stop offset=".26" stop-color="#584976"/><stop offset=".6" stop-color="#f28649"/><stop offset="1" stop-color="#ffce76"/></linearGradient>
+  <linearGradient id="gold" x2="1" y2=".24"><stop stop-color="#863420"/><stop offset=".17" stop-color="#e58929"/><stop offset=".41" stop-color="#ffe799"/><stop offset=".6" stop-color="#ffca59"/><stop offset=".87" stop-color="#9a451c"/><stop offset="1" stop-color="#ffbf52"/></linearGradient>
+  <linearGradient id="stone"><stop stop-color="#100e29"/><stop offset=".68" stop-color="#6e3742"/><stop offset="1" stop-color="#ffac59"/></linearGradient>
+  <linearGradient id="azure"><stop stop-color="#101536"/><stop offset=".3" stop-color="#154572"/><stop offset=".53" stop-color="#1f94aa"/><stop offset=".79" stop-color="#106081"/><stop offset="1" stop-color="#101532"/></linearGradient>
+  <radialGradient id="light"><stop stop-color="#fff5a2"/><stop offset=".33" stop-color="#ffc438" stop-opacity=".85"/><stop offset="1" stop-color="#ff6c09" stop-opacity="0"/></radialGradient>
+  <g id="eye" fill="none" stroke="#fdc550" stroke-width="7" stroke-linecap="round">
+   <path d="M-65 -26Q-11 -64 72 -14M-58 -6Q-25 -37 27 -12L77 2 28 -3Q-3 32 -58 -6ZM-15 17V43M2 9Q57 69 60 41Q61 28 44 31"/>
+   <circle cx="-11" cy="-6" r="13" fill="#fdc550"/>
+  </g>
+  <g id="ankh" fill="none" stroke="#fed885" stroke-width="10" stroke-linecap="round">
+   <path d="M0 55V-5M-31 -5H31M0 -5C-79 -68 70 -76 0 -5Z"/>
+  </g>
+  <g id="column">
+   <path d="M-64 0L-54 -378H54L64 0Z" fill="url(#stone)" stroke="#21142b" stroke-width="7"/>
+   <path d="M-91 -462L-56 -372H56L91 -462Z" fill="url(#azure)" stroke="#ef9b41" stroke-width="7"/>
+   <path d="M-82 -446L-31 -373 -41 -451 -1 -389 48 -451 30 -377 85 -448" fill="none" stroke="#ffc660" stroke-width="8"/>
+   <path d="M-108 -456V-491H108V-456ZM-65 -382H65V-364H-65ZM-66 -342H66V-329H-66ZM-72 -78H72V-54H-72Z" fill="url(#gold)"/>
+   <path d="M-37 -83V-328M37 -83V-328" stroke="#3a2332" stroke-width="5"/>
+   <use href="#ankh" transform="translate(0 -260) scale(.71)"/><use href="#eye" transform="translate(0 -163) scale(.55)"/>
+  </g>
+  <g id="side">
+   <path d="M203 357L414 139 645 357Z" fill="#db8140"/>
+   <path d="M414 139L645 357H447Z" fill="#682d3b"/>
+   <path d="M395 159L414 139 436 159Z" fill="#ffdd70"/>
+   <path d="M-120 269Q141 239 598 361V501H-120Z" fill="#713a40"/>
+   <path d="M228 446L427 238 388 441Z" fill="#2a2037" stroke="#ffb258" stroke-width="4"/>
+   <use href="#column" transform="translate(314 395) scale(.66)"/>
+   <use href="#column" transform="translate(161 457) scale(.97)"/>
+   <use href="#column" transform="translate(17 538) scale(1.37)"/>
+   <circle cx="228" cy="254" r="155" fill="url(#light)" opacity=".73"><animate attributeName="opacity" values=".76;.47;.84;.58;.76" dur="1.7s" repeatCount="indefinite"/></circle>
+   <path d="M209 296Q190 280 209 233L217 256Q239 221 221 180Q271 250 245 296Z" fill="#ff8317"/>
+   <path d="M221 296Q208 274 236 245L237 296" fill="#fff5c3"/>
+   <path d="M188 291H270L248 326H211ZM211 329H248V463H211Z" fill="url(#gold)"/>
+   <path d="M-27 442L264 369 541 420 608 491H-30" fill="#17132b"/>
+   <path d="M-27 456L264 393 541 438 608 491H-30" fill="#0f1026"/>
+  </g>
+  <g id="mask">
+   <path d="M0 -184Q-119 -181 -164 -94L-135 37 -197 169 -85 228 -76 99 -1 76" fill="url(#azure)" stroke="#fdd876" stroke-width="7"/>
+   <path d="M-30 -170L-115 -136 -163 -91 -95 -96M-151 -64L-81 -79M-145 -29L-64 -51M-139 7L-73 -14M-136 43L-67 16M-149 74L-85 46M-164 106L-79 77M-174 137L-85 111M-183 171L-89 149M-149 196L-87 181" fill="none" stroke="url(#gold)" stroke-width="13"/>
+   <path d="M-100 -15C-154 -71 -119 52 -86 58Z" fill="url(#gold)"/>
+  </g>
+  <g id="brow">
+   <path d="M-14 -7Q-44 -35 -109 -25L-75 -14Q-39 13 -14 -7M-8 -31Q-27 -68 -99 -43Q-31 -48 -8 -31" fill="#101631"/>
+   <path d="M-27 -9Q-44 -22 -74 -14Q-49 -1 -27 -9" fill="#eaffef"/><circle cx="-49" cy="-12" r="8" fill="#152548"/>
+  </g>
+ </defs>
+ <rect width="1200" height="480" fill="url(#sky)"/>
+ <circle cx="600" cy="203" r="415" fill="url(#light)"/><circle cx="600" cy="203" r="186" fill="#ffdc70"/>
+ <circle cx="600" cy="203" r="202" fill="none" stroke="#ffe289" stroke-width="14" stroke-dasharray="3 9"><animate attributeName="stroke-dashoffset" values="0;-96" dur="20s" repeatCount="indefinite"/></circle>
+ <use href="#side"/><use href="#side" transform="translate(1200 0) scale(-1 1)"/>
+ <g transform="translate(600 240)">
+  <use href="#mask"/><use href="#mask" transform="scale(-1 1)"/>
+  <path d="M-102 -93Q0 -131 102 -93L89 52Q63 115 0 124Q-63 116 -89 52Z" fill="url(#gold)" stroke="#75321f" stroke-width="4"/>
+  <path d="M0 -25L-22 44 14 42M-36 69Q0 54 37 69Q1 97 -36 69" fill="#95492a"/>
+  <path d="M0 -23L17 39H0Z" fill="#fff397"/>
+  <use href="#brow"/><use href="#brow" transform="scale(-1 1)"/>
+  <path d="M-21 99L-12 193H13L21 99Z" fill="url(#azure)" stroke="#b87741" stroke-width="6"/>
+  <path d="M-20 114L15 124 -18 137 13 147 -13 158 12 168 -11 181" stroke="#fbc560" stroke-width="4" fill="none"/>
+  <path d="M-24 -111L0 -156 24 -111 0 -62Z" fill="#b03129" stroke="#ffed96" stroke-width="6"/>
+  <ellipse cy="-109" rx="94" ry="78" fill="url(#light)" opacity=".73"><animate attributeName="opacity" values=".3;.76;.3" dur="5s" repeatCount="indefinite"/></ellipse>
+ </g>
+</svg>

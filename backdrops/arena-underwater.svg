@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" preserveAspectRatio="xMidYMid slice">
+ <defs>
+  <linearGradient id="sea" x2="0" y2="1"><stop stop-color="#57dce3"/><stop offset=".48" stop-color="#086b9e"/><stop offset="1" stop-color="#06172d"/></linearGradient>
+  <linearGradient id="ray" x2="0" y2="1"><stop stop-color="#eaffeb" stop-opacity=".85"/><stop offset="1" stop-color="#78fffc" stop-opacity="0"/></linearGradient>
+  <linearGradient id="brass"><stop stop-color="#a55f2c"/><stop offset=".26" stop-color="#ffeabb"/><stop offset=".63" stop-color="#ba813a"/><stop offset=".88" stop-color="#733821"/><stop offset="1" stop-color="#ffbf64"/></linearGradient>
+  <linearGradient id="tube" x2="0" y2="1"><stop stop-color="#0b4352"/><stop offset=".24" stop-color="#96fbff"/><stop offset=".36" stop-color="#58afcd"/><stop offset=".88" stop-color="#124877"/><stop offset="1" stop-color="#ffd479"/></linearGradient>
+  <radialGradient id="glass" cx=".35" cy=".18" r=".92"><stop stop-color="#efffff"/><stop offset=".26" stop-color="#6df2ff"/><stop offset=".48" stop-color="#15a2c6"/><stop offset=".85" stop-color="#0e445f"/><stop offset="1" stop-color="#7ffffa"/></radialGradient>
+  <linearGradient id="rose" x2="0" y2="1"><stop stop-color="#ffe59b"/><stop offset=".36" stop-color="#ff68a6"/><stop offset="1" stop-color="#821c64"/></linearGradient>
+  <g id="hall">
+   <path d="M-199 3H199V52C199 141 -199 141 -199 52Z" fill="#163448" stroke="#112137" stroke-width="8"/>
+   <ellipse rx="198" ry="78" fill="url(#brass)"/>
+   <ellipse rx="179" ry="62" fill="#0c253a"/>
+   <path d="M-179 0A179 183 0 0 1 179 0C178 82 -179 82 -179 0Z" fill="url(#glass)" stroke="#d7fafd" stroke-width="5"/>
+   <path d="M-161 15L-110 -37H108L164 16Q0 90 -161 15" fill="#3b7192"/>
+   <path d="M-78 29V-24L-35 -61H39L79 -26V26Z" fill="#18354b" stroke="url(#brass)" stroke-width="13"/>
+   <path d="M-31 34V-11A31 29 0 0 1 31 -11V34Z" fill="#ffd367"/>
+   <path d="M-101 45Q-154 -93 0 -182Q154 -93 101 45M-177 6Q-12 118 177 6M-152 -99Q0 -29 152 -99" fill="none" stroke="url(#brass)" stroke-width="9"/>
+   <path d="M-114 -104Q-82 -155 -33 -152M-115 -81L-134 -49" fill="none" stroke="white" stroke-width="12" stroke-linecap="round" opacity=".8"/>
+   <ellipse cy="-181" rx="33" ry="9" fill="url(#brass)"/>
+   <path d="M-181 59Q0 158 181 59" stroke="#ffd574" stroke-width="12" stroke-dasharray="17 36" fill="none"/>
+  </g>
+  <g id="reef" fill="none" stroke-linecap="round">
+   <path d="M0 0L-8 -103 -34 -159 -28 -217M-12 -115L53 -147 64 -193 51 -217M-36 -149L-84 -169 -103 -232M-69 -167L-68 -206M55 -136L109 -165 113 -211M65 -186L89 -220M-32 -185L9 -212 17 -263M-27 -219L-53 -263M-5 -54L-69 -75 -111 -127M-69 -78L-60 -117M-4 -32L70 -69 91 -110" stroke="url(#rose)" stroke-width="20"/>
+  </g>
+  <g id="route">
+   <path d="M0 -47H282Q315 -47 335 -92L346 -128 379 -106Q348 46 281 46H0Z" fill="url(#tube)" stroke="#071a33" stroke-width="7"/>
+   <path d="M13 -29H274" stroke="#ddfffc" stroke-width="6"/>
+   <path d="M50 -47Q27 0 50 46M172 -47Q149 0 172 46M272 -47Q250 0 272 46" stroke="url(#brass)" stroke-width="17" fill="none"/>
+  </g>
+  <path id="fish" d="M-51 -19L-29 -2Q-8 -31 36 0Q-1 27 -29 3L-51 19Z" fill="#ffce55"/>
+  <g id="bank">
+   <path d="M-49 290L130 331 173 321 308 374 487 408V480H-49Z" fill="#04263a"/>
+   <path d="M-41 450Q18 281 -30 172Q83 257 48 413Q77 326 130 315Q44 428 94 498Z" fill="#2c8a83"/>
+   <use href="#reef" transform="translate(193 454) scale(.66)"/>
+   <use href="#reef" transform="translate(41 441) scale(.87)"/>
+  </g>
+ </defs>
+ <path d="M0 0H1200V480H0Z" fill="url(#sea)"/>
+ <path fill="url(#ray)" d="M391 0H486L83 450H-46ZM494 0H534L225 438H153ZM644 0H839L974 430H569ZM895 0H936L1154 481H1088Z"/>
+ <path d="M0 244L89 209 269 271 408 231 629 261 744 194 848 232 1053 151 1200 163V499H0Z" fill="#074366" opacity=".6"/>
+ <path d="M0 43Q267 -38 533 22T1200 14M0 20Q118 54 321 6T680 24T1200 26" stroke="#deffff" stroke-width="6" fill="none" opacity=".55"/>
+ <g opacity=".81" fill="none" stroke="#bafafa" stroke-width="3">
+  <circle cx="418" cy="111" r="13"/><circle cx="437" cy="62" r="21"/><circle cx="439" cy="146" r="7"/>
+  <circle cx="837" cy="112" r="8"/><circle cx="808" cy="64" r="11"/><circle cx="871" cy="43" r="19"/>
+ </g>
+ <use href="#route" transform="translate(775 304) scale(.82)"/>
+ <use href="#route" transform="translate(425 304) scale(-.82 .82)"/>
+ <use href="#hall" transform="translate(127 225) scale(.54)"/>
+ <use href="#hall" transform="translate(1066 225) scale(.55)"/>
+ <use href="#hall" transform="translate(600 282) scale(1.09)"/>
+ <use href="#bank"/><use href="#bank" transform="translate(1200 0) scale(-1 1)"/>
+ <use href="#fish" transform="translate(296 114) scale(.75)"/>
+ <use href="#fish" transform="translate(342 154) scale(.46)"/>
+ <use href="#fish" transform="translate(272 178) scale(.63)"/>
+ <use href="#fish" transform="translate(917 135) scale(-.59 .59)"/>
+ <use href="#fish" transform="translate(967 101) scale(-.39 .39)"/>
+ <use href="#fish" transform="translate(871 168) scale(-.72 .72)"/>
+</svg>

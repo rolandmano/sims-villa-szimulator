@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" preserveAspectRatio="xMidYMid slice">
+ <title>Őskori rezervátum</title>
+ <defs>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#104561"/><stop offset=".31" stop-color="#61b7b1"/><stop offset=".61" stop-color="#ffdc84"/><stop offset="1" stop-color="#e37930"/></linearGradient>
+  <radialGradient id="haze"><stop stop-color="#ffffbe"/><stop offset=".48" stop-color="#ffdc6b" stop-opacity=".75"/><stop offset="1" stop-color="#fff28a" stop-opacity="0"/></radialGradient>
+  <linearGradient id="bone" x2=".8" y2=".6"><stop stop-color="#ffea86"/><stop offset=".24" stop-color="#a44c2d"/><stop offset=".62" stop-color="#4a2834"/><stop offset="1" stop-color="#21192a"/></linearGradient>
+  <linearGradient id="fern" x2=".4" y2=".7"><stop stop-color="#8fba42"/><stop offset="1" stop-color="#093c35"/></linearGradient>
+  <g id="tree"><path d="M-23 0Q-3 -94 -26 -202L-5 -204Q23 -103 6 -17L29 0" fill="currentColor"/><g transform="translate(-18 -171)" fill="currentColor">
+   <path id="leaf" d="M0 0Q47 -123 175 -68L129 -63 141 -58 95 -52 115 -46 67 -34 88 -26 43 -28 66 -21 19 -12Z"/>
+   <use href="#leaf" transform="rotate(27)"/><use href="#leaf" transform="rotate(54)"/><use href="#leaf" transform="rotate(82)"/><use href="#leaf" transform="scale(-1 1)"/><use href="#leaf" transform="scale(-1 1) rotate(33)"/><use href="#leaf" transform="scale(-1 1) rotate(59)"/><use href="#leaf" transform="scale(-1 1) rotate(80)"/><use href="#leaf" transform="rotate(-27)"/><use href="#leaf" transform="scale(-1 1) rotate(-45)"/>
+  </g></g>
+  <g id="grove" color="#1e6d5f">
+   <use href="#tree" transform="scale(.25)"/><use href="#tree" transform="translate(69) scale(.38)"/><use href="#tree" transform="translate(133) scale(.22)"/><use href="#tree" transform="translate(205) scale(.41)"/><use href="#tree" transform="translate(301) scale(.57)"/><use href="#tree" transform="translate(369) scale(.4)"/>
+  </g>
+  <path id="wing" d="M-5 -2L-17 -12 23 -6 52 2 22 5 10 5 83 -38 50 -11 1 11 -24 12 -31 17 -20 9 -67 -28 -29 -14Z" fill="#204351"/>
+  <g id="fence">
+   <path d="M0 0V-174L12 -198H24L19 -171V0Z" fill="#143037"/>
+   <path d="M0 -139H25M0 -92H25M0 -52H25" stroke="#92bb87" stroke-width="8"/>
+   <circle cx="19" cy="-198" r="6" fill="#ff7535"/><circle cx="19" cy="-198" r="19" fill="url(#haze)" opacity=".55"/>
+  </g>
+ </defs>
+ <rect width="1200" height="480" fill="url(#sky)"/>
+ <circle cx="637" cy="214" r="287" fill="url(#haze)"/><circle cx="637" cy="214" r="125" fill="#fff9ba"/>
+ <path d="M-58 123L125 108 146 99 314 102 334 109 582 110 384 117 399 123ZM648 195L759 187 781 176 882 179 920 192 1139 194Z" fill="#fffbce" opacity=".66"/>
+ <path d="M0 247L185 153 212 120 258 142 267 189 319 235 393 215 421 175 456 169 488 226 581 297 667 290 733 231 789 130 819 121 866 178 903 190 961 53 990 79 1020 61 1139 213 1200 261V480H0Z" fill="#618f76"/>
+ <path d="M457 170L481 221 544 278 460 238 432 263 437 213 424 219M789 130L819 121 800 164 805 207 785 196 768 234 734 234M961 53L941 173 947 147 939 198 901 217Z" fill="#b9bb78"/>
+ <path d="M0 246Q244 194 497 316T1200 198V480H0" fill="#357e69"/>
+ <use href="#grove" transform="translate(0 313)"/><use href="#grove" transform="translate(339 353)"/><use href="#grove" transform="translate(775 308)"/>
+ <ellipse cx="624" cy="344" rx="480" ry="76" fill="url(#haze)" opacity=".74"/>
+ <g>
+  <use href="#wing" transform="translate(751 118) scale(-.87 .87)"/><use href="#wing" transform="translate(824 90) scale(-.51 .51)"/><use href="#wing" transform="translate(849 129) scale(-.4 .4)"/>
+  <animateTransform attributeName="transform" type="translate" values="0 0;-90 -27;0 0" dur="9s" repeatCount="indefinite"/>
+ </g>
+ <path d="M0 306Q256 335 473 359T1210 300V480H0Z" fill="#153d39"/>
+ <g transform="translate(216 1)">
+  <path d="M-46 462Q129 318 169 207L238 139 264 114 299 117 336 87 393 103 421 108 505 125 518 118 565 131 588 158 584 194 558 206 467 195 440 202 363 191 331 206 406 264 536 264 565 270 562 288 531 312 393 313 336 293 298 244 264 320 258 451Z" fill="url(#bone)" stroke="#ffb951" stroke-width="3"/>
+  <g transform="translate(333 197)">
+   <path d="M0 -3Q61 12 118 80L55 88 6 46Z" fill="#8f2f28"/>
+   <path d="M13 44Q101 54 175 78L88 91 45 67Z" fill="#e47750"/>
+   <path d="M51 25L60 8 67 34 85 17 81 45 113 27 101 54 131 42 122 67 149 53 145 77 176 60 167 78 196 63 190 83 214 73 207 91 127 101 68 70Z" fill="#fff8b6" stroke="#75262e" stroke-width="2"/>
+  </g>
+  <path d="M363 190L383 218 388 190 406 215 407 193 431 238 435 194 454 222 458 188 479 221 482 194 501 227 504 193 520 230 524 193 540 225 543 196 560 220 564 196 576 216 583 191" fill="#fff1ba" stroke="#713126" stroke-width="2"/>
+  <path d="M225 172L285 127 322 145 366 123 403 119 354 107 342 99 313 120 270 123ZM384 148L433 128 469 150 491 181 410 173Z" fill="#281524"/>
+  <path d="M354 130Q379 121 393 138L355 153 342 132Z" fill="#1e1721"/>
+  <path d="M353 133L382 135 373 145 359 144Z" fill="#ffbb38"/><path d="M366 133L370 133 367 145Z"/>
+  <path d="M547 151L562 158 549 166 533 161Z" fill="#261524"/>
+  <path d="M274 138L248 204 290 161 284 231 335 162 300 181 326 138Z" fill="#542435"/>
+  <path d="M181 205L89 314 207 240 147 313 241 232 178 336 285 232 252 361 302 304 287 391 346 400 332 295 298 242 267 264 264 209 211 238Z" fill="#271c2b"/>
+  <path d="M182 193L174 169 206 169 208 145 240 143 242 121 267 126 197 213Z" fill="#843827"/>
+ </g>
+ <g transform="translate(564 472) skewY(-6)">
+  <path d="M-575 -139H733M-575 -92H733M-575 -52H733" stroke="#31888d" stroke-width="6"/><path d="M-575 -139H733M-575 -92H733M-575 -52H733" stroke="#bffff6" stroke-width="2"/>
+  <use href="#fence" x="-480"/><use href="#fence" x="-239"/><use href="#fence" x="226"/><use href="#fence" x="446"/>
+ </g>
+ <g color="#0b3232"><use href="#tree" transform="translate(988 407) rotate(17) scale(1.02)"/><use href="#tree" transform="translate(1150 371) scale(1.6)"/><use href="#tree" transform="translate(156 397) scale(1.42)"/><use href="#tree" transform="translate(325 409) scale(.72)"/></g>
+ <g fill="url(#fern)" color="#1a543a"><use href="#leaf" transform="translate(403 473) rotate(-68) scale(1.41)"/><use href="#leaf" transform="translate(360 494) rotate(-39) scale(1.7)"/><use href="#leaf" transform="translate(176 474) rotate(-23) scale(1.53)"/><use href="#leaf" transform="translate(951 538) scale(-1.65 1.65) rotate(-27)"/><use href="#leaf" transform="translate(1096 477) scale(-1.87 1.87) rotate(-7)"/></g>
+ <path d="M0 0Q227 32 338 -19M1001 -59Q1087 53 1200 59M58 0V492H0V0M1174 0V520" stroke="#092327" stroke-width="62" fill="none"/>
+</svg>
