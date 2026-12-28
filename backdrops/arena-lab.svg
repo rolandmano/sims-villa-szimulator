@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" preserveAspectRatio="xMidYMid slice">
+ <defs>
+  <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#161029"/><stop offset=".46" stop-color="#3d686d"/><stop offset="1" stop-color="#190e27"/></linearGradient>
+  <linearGradient id="steel"><stop stop-color="#141327"/><stop offset=".26" stop-color="#677e95"/><stop offset=".38" stop-color="#c5e0dc"/><stop offset=".65" stop-color="#52777d"/><stop offset="1" stop-color="#1b1933"/></linearGradient>
+  <linearGradient id="fluid"><stop stop-color="#114541"/><stop offset=".25" stop-color="#6ce933"/><stop offset=".53" stop-color="#ebffa3"/><stop offset=".88" stop-color="#93ff14"/><stop offset="1" stop-color="#056765"/></linearGradient>
+  <linearGradient id="floor" x2="0" y2="1"><stop stop-color="#127661"/><stop offset="1" stop-color="#160f25"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#beff26"/><stop offset="1" stop-color="#63fb27" stop-opacity="0"/></radialGradient>
+  <radialGradient id="alarm"><stop stop-color="#ff5041"/><stop offset="1" stop-color="#ff2854" stop-opacity="0"/></radialGradient>
+  <pattern id="tape" patternUnits="userSpaceOnUse" width="38" height="38" patternTransform="rotate(42)">
+   <path d="M0 0H38V38H0Z" fill="#191329"/><path d="M0 0H18V38H0Z" fill="#ffb747"/>
+  </pattern>
+  <g id="pod">
+   <path d="M-28 37V-101M17 33V-69" stroke="url(#steel)" stroke-width="26"/>
+   <ellipse cy="179" rx="183" ry="237" fill="url(#glow)"/>
+   <rect x="-89" y="12" width="178" height="301" rx="46" fill="url(#fluid)" stroke="#163533" stroke-width="12"/>
+   <g transform="translate(0 167) rotate(-8)" fill="#112c35" stroke="#173746" stroke-width="11" stroke-linecap="round">
+    <path d="M36 5Q62 0 53 -51T57 -81M-36 5Q-69 -20 -49 -53T-77 -63M28 14Q76 35 46 72T72 89M-28 14Q-76 25 -48 60T-64 77M18 29Q0 77 17 95M-15 29Q11 56 -19 81" fill="none"/>
+    <path d="M-28 0L-34 -58 0 -29 34 -58 29 0Z"/><ellipse rx="39" ry="53"/>
+    <path d="M-24 -9L-6 -5M24 -9L6 -5" stroke="#efffa2" stroke-width="7"/>
+   </g>
+   <path d="M-62 55V270M66 51V164" stroke="#f8ffe2" stroke-width="15" opacity=".37"/>
+   <g fill="#e1ffcd"><circle cx="-24" cy="78" r="7"/><circle cx="-36" cy="49" r="5"/><circle cx="23" cy="83" r="4"/><circle cx="51" cy="245" r="6"/></g>
+   <g fill="url(#steel)" stroke="#0f182a" stroke-width="7"><rect x="-104" width="208" height="48" rx="14"/><rect x="-104" y="275" width="208" height="48" rx="14"/></g>
+   <path d="M-75 21H75M-75 299H75" stroke="#c3ff8c" stroke-width="7" stroke-dasharray="27 10"/>
+  </g>
+  <g id="beam">
+   <path d="M33 0H140V369L189 444H0Z" fill="url(#steel)" stroke="#18162e" stroke-width="13"/>
+   <path d="M65 16V343" stroke="#1b273d" stroke-width="23"/>
+   <path d="M65 16V343" stroke="#8ff8d8" stroke-width="8" stroke-dasharray="43 14"/>
+   <path d="M100 121V334" stroke="#13152b" stroke-width="15" stroke-dasharray="7 7"/>
+   <ellipse cx="92" cy="67" rx="152" ry="135" fill="url(#alarm)"/>
+   <rect x="39" y="52" width="117" height="27" fill="#ff3735" rx="10"/><path d="M55 64H137" stroke="#fff7bd" stroke-width="9"/>
+  </g>
+ </defs>
+ <path d="M0 0H1200V480H0Z" fill="url(#wall)"/>
+ <path d="M0 128H1200M0 270H1200M0 334H1200" stroke="#1c1e35" stroke-width="31"/>
+ <path d="M0 0Q133 277 272 0M36 0Q242 206 388 0M901 0Q1039 301 1185 0M933 0Q1009 260 1071 0" fill="none" stroke="#120f27" stroke-width="11"/>
+ <path d="M0 354H1200V480H0Z" fill="url(#floor)"/>
+ <path d="M294 355L0 480M906 355L1200 480M484 355L333 480M716 355L867 480M600 355V480M0 404H1200M0 461H1200" stroke="#111a2b" stroke-width="6"/>
+ <use href="#beam" transform="translate(23)"/>
+ <use href="#beam" transform="translate(1177) scale(-1 1)"/>
+ <use href="#pod" transform="translate(313 99) scale(.8)"/>
+ <use href="#pod" transform="translate(887 99) scale(.8)"/>
+ <use href="#pod" transform="translate(600 26) scale(1.11)"/>
+ <g fill="none" stroke="#e9964e" stroke-width="9"><path d="M136 363V259H441V368M132 314H440M954 371V259H746V379M953 311H749"/></g>
+ <path d="M0 391H1200" stroke="#170e22" stroke-width="49"/>
+ <path d="M0 391H1200" stroke="url(#tape)" stroke-width="28"/>
+ <g transform="translate(747 183) rotate(5)">
+  <rect x="-78" y="-62" width="156" height="124" rx="15" fill="#171c2f" stroke="#a2c8bc" stroke-width="8"/>
+  <path d="M-57 -21L-38 -36H-31V36M0 -36H45V-6L36 0 45 7V36H0M6 0H36" fill="none" stroke="#dbff85" stroke-width="18"/>
+ </g>
+</svg>
