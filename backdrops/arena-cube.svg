@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 480" width="1200" height="480">
+<defs>
+ <linearGradient id="depth" x2="0" y2="1"><stop stop-color="#131220"/><stop offset=".29" stop-color="#29586c"/><stop offset=".65" stop-color="#df7141"/><stop offset=".95" stop-color="#301928"/></linearGradient>
+ <radialGradient id="flame"><stop stop-color="#fff5ce"/><stop offset=".27" stop-color="#ff9927" stop-opacity=".85"/><stop offset="1" stop-color="#ff5c05" stop-opacity="0"/></radialGradient>
+ <linearGradient id="metal" x2=".28" y2=".86"><stop stop-color="#566576"/><stop offset=".6" stop-color="#1b2233"/><stop offset="1" stop-color="#141420"/></linearGradient>
+ <linearGradient id="light" x2=".31" y2="1"><stop stop-color="#fff7d6"/><stop offset=".53" stop-color="#c5af9c"/><stop offset="1" stop-color="#905340"/></linearGradient>
+ <g id="wall">
+  <path d="M0 -39L110 -78V52L0 99Z" fill="url(#metal)" stroke="#12151e" stroke-width="5"/>
+  <path d="M5 -34L23 -40V33L5 41ZM102 45L61 62V43L83 34V-34L102 -42Z" fill="url(#light)"/>
+  <path d="M5 46L25 38V-35L60 -48M29 55V76M102 32L95 35V-50" fill="none" stroke="#1b1824" stroke-width="5"/>
+  <path d="M4 -32L99 -66V-54L62 -41M12 52L24 48V70L15 74ZM38 72L55 64M109 -26V39" stroke="currentColor" fill="none" stroke-width="4"/>
+  <path d="M45 3L69 -5V32L45 42Z" fill="#121522" stroke="#1a2433" stroke-width="13"/>
+  <path d="M45 30V2L69 -6V23M20 6V-14" fill="none" stroke="currentColor" stroke-width="4"/>
+ </g>
+ <g id="cell">
+  <path d="M-110 -78L0 -114 110 -78 0 -39Z" fill="url(#light)" stroke="#181c2a" stroke-width="4"/>
+  <path d="M-57 -78L0 -98 57 -78 0 -58Z" fill="#181c2a" stroke="currentColor" stroke-width="5"/>
+  <use xlink:href="#wall" transform="scale(-1 1)"/>
+  <use xlink:href="#wall"/>
+  <path d="M-100 -65L-7 -32V88L-100 49Z" opacity=".54" fill="#151523"/>
+  <path d="M-109 52L0 99 108 52" stroke="currentColor" fill="none" stroke-width="5"/>
+ </g>
+ <g id="bridge"><path d="M0 0L525 0" stroke="#151321" stroke-width="24"/><path d="M0 -9H525" stroke="#a07050" stroke-width="10"/><path d="M0 -7H525" stroke="#ffcc58" stroke-width="6" stroke-dasharray="14 5"/></g>
+ <g id="far"><use xlink:href="#cell"/><use xlink:href="#bridge" transform="translate(52 10) rotate(23)"/><use xlink:href="#cell" transform="translate(472 186)"/><use xlink:href="#bridge" transform="translate(540 181) rotate(-23)"/><use xlink:href="#cell" transform="translate(989 -20)"/></g>
+</defs>
+<path fill="url(#depth)" d="M0 0H1200V480H0Z"/>
+<ellipse cx="624" cy="352" rx="428" ry="278" fill="url(#flame)"/>
+<g opacity=".51" color="#fdb248">
+ <use xlink:href="#far" transform="translate(66 48) scale(.37)"/>
+ <use xlink:href="#far" transform="translate(466 48) scale(.37)"/>
+ <use xlink:href="#far" transform="translate(866 48) scale(.37)"/>
+ <use xlink:href="#far" transform="translate(66 349) scale(.37)"/>
+ <use xlink:href="#far" transform="translate(466 349) scale(.37)"/>
+ <use xlink:href="#far" transform="translate(866 349) scale(.37)"/>
+</g>
+<g color="#5ff4ff">
+ <use xlink:href="#far" transform="translate(97 113) scale(.51)"/>
+ <use xlink:href="#far" transform="translate(599 92) scale(.51)"/>
+ <use xlink:href="#far" transform="translate(924 332) scale(.5)"/>
+ <use xlink:href="#far" transform="translate(6 347) scale(.6)"/>
+</g>
+<g color="#ff9d38">
+ <use xlink:href="#cell" transform="translate(258 247) scale(1.37)"/>
+ <use xlink:href="#cell" transform="translate(922 190) scale(.94)"/>
+</g>
+<use xlink:href="#bridge" transform="translate(305 245) rotate(-13) scale(.53)"/>
+<use xlink:href="#bridge" transform="translate(719 267) rotate(-16) scale(.44)"/>
+<g transform="translate(611 235) scale(1.39)">
+ <use xlink:href="#cell" color="#8fffff"/>
+ <text fill="#fff3c7" font-size="61" font-weight="900" font-family="Arial,sans-serif" transform="translate(-87 11) skewY(21)">36</text>
+ <use xlink:href="#bridge" transform="translate(60 26) rotate(22)"/>
+ <use xlink:href="#bridge" transform="translate(-57 43) scale(-1 1) rotate(22)"/>
+</g>
+<g color="#fb6260"><use xlink:href="#cell" transform="translate(1107 339) scale(1.75)"/><use xlink:href="#cell" transform="translate(115 395) scale(1.6)"/></g>
+<path d="M0 0H235L48 108V449L0 480ZM1200 0H1015L1182 166V480H1200Z" fill="#10111e"/>
+<path d="M0 37Q120 129 446 -32M1200 132Q1020 87 964 -44" stroke="#11101c" stroke-width="8" fill="none"/>
+</svg>

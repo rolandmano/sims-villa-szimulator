@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" width="1200" height="480">
+ <defs>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#200e32"/><stop offset=".31" stop-color="#78213f"/><stop offset=".61" stop-color="#f76956"/><stop offset=".86" stop-color="#ffb772"/><stop offset="1" stop-color="#79324a"/></linearGradient>
+  <linearGradient id="path" x2="0" y2="1"><stop stop-color="#fd9568"/><stop offset=".58" stop-color="#76334b"/><stop offset="1" stop-color="#221633"/></linearGradient>
+  <linearGradient id="window" x2="0" y2="1"><stop stop-color="#fff5a4"/><stop offset="1" stop-color="#ff672c"/></linearGradient>
+  <radialGradient id="light"><stop stop-color="#ff8f5a"/><stop offset="1" stop-color="#ff6341" stop-opacity="0"/></radialGradient>
+  <path id="pine" d="M-21 0V-66L-131 -39 -57 -140 -116 -111 -40 -224 -88 -176 -26 -264 -60 -250 0 -463 67 -249 24 -264 103 -146 54 -176 111 -87 64 -121 129 -41 21 -70 27 0Z" fill="currentColor"/>
+  <g id="house">
+   <path d="M-112 0V-127L-35 -220 109 -129V0Z" fill="#572841" stroke="#1b1025" stroke-width="8"/>
+   <path d="M-129 -101L-36 -257 147 -116 101 -122 -36 -195 -96 -100Z" fill="#1c122c"/>
+   <path d="M-129 -101L-36 -257 147 -116" fill="none" stroke="#ca5356" stroke-width="5"/>
+   <circle cx="39" cy="-54" r="118" fill="url(#light)"/>
+   <path d="M-68 0V-81Q-37 -115 -9 -81V0Z" fill="#190e21"/>
+   <path d="M33 -102H72V-26H33ZM-50 -149H-25V-122H-50Z" fill="url(#window)"/>
+   <path d="M52 -104V-25M30 -67H74" stroke="#6b2d3b" stroke-width="7"/>
+   <path d="M-115 0H112M-91 -105H89" stroke="#2f1631" stroke-width="13"/>
+  </g>
+  <path id="eyes" d="M-24 -7Q-12 9 -5 3L-24 -7M25 -7Q14 8 4 3L25 -7" fill="#ffd17a" stroke="#ff4326" stroke-width="4"/>
+  <path id="bird" d="M-51 -14Q-16 -23 0 3Q15 -15 53 -16Q17 -4 0 23Q-18 -9 -51 -14" fill="#24132e"/>
+  <path id="twig" fill="#0c0b21" d="M0 400L74 314 111 135 0 90V33L106 101 66 0H112L157 96 256 49 296 0H319L283 56 411 30 339 76 471 95 264 86 180 140 244 264 378 218 336 257 409 284 319 280 235 326 171 218 134 439 0 480Z"/>
+ </defs>
+ <rect width="1200" height="480" fill="url(#sky)"/>
+ <circle cx="719" cy="142" r="236" fill="url(#light)"/><circle cx="719" cy="142" r="113" fill="#ffcf88"/>
+ <path d="M0 147L471 128 715 139 431 151 354 171 91 166M546 84L852 49 1196 65 911 78Z" fill="#7e2542" opacity=".69"/>
+ <path d="M0 217L279 107 540 270 763 227 901 130 1200 243V480H0" fill="#792744"/>
+ <g color="#391939"><use href="#pine" transform="translate(264 365) scale(.71)"/><use href="#pine" transform="translate(318 365) scale(.53)"/><use href="#pine" transform="translate(966 324) scale(.6)"/><use href="#pine" transform="translate(782 378) scale(.44)"/><use href="#pine" transform="translate(426 370) scale(.68)"/><use href="#pine" transform="translate(890 345) scale(.46)"/></g>
+ <path d="M0 263Q520 366 1200 240V480H0Z" fill="#17112b"/>
+ <path d="M532 286Q674 311 589 372L393 480H848Q840 405 666 373Q614 355 667 286Z" fill="url(#path)"/>
+ <path d="M431 328V226L584 161 731 226V328Z" fill="#2b1838"/>
+ <path d="M398 236L584 132 762 227 701 228 562 178 452 236Z" fill="#190d24"/>
+ <path d="M478 207V302M700 204V304" stroke="#ff803d" stroke-width="21" stroke-dasharray="14 5"/>
+ <path d="M523 331V114L581 43 638 114V331Z" fill="#50223c" stroke="#1d1029" stroke-width="10"/>
+ <path d="M515 127L581 20 653 127 627 116 583 69 541 118Z" fill="#150e24"/>
+ <path d="M581 3V56M565 16H597" stroke="#191027" stroke-width="7"/>
+ <path d="M550 336V274Q586 213 615 274V336" fill="#170f26"/>
+ <circle cx="581" cy="168" r="96" fill="url(#light)"/><circle cx="581" cy="168" r="43" fill="url(#window)" stroke="#25132c" stroke-width="9"/>
+ <path d="M581 128V209M540 169H622M551 139L610 199M550 199L610 139" stroke="#461a33" stroke-width="7"/>
+ <use href="#house" transform="translate(408 370) scale(.74)"/><use href="#house" transform="translate(799 355) scale(-.78 .78)"/>
+ <use href="#house" transform="translate(228 391) scale(1.11)"/><use href="#house" transform="translate(980 373) scale(-1.09 1.09)"/>
+ <use href="#bird" transform="translate(721 133) scale(.57)"/><use href="#bird" transform="translate(775 117) scale(.35)"/><use href="#bird" transform="translate(819 142) scale(.41)"/>
+ <use href="#twig"/><use href="#twig" transform="translate(1200) scale(-1 1)"/>
+ <path d="M0 330Q301 498 497 386L363 480H0M1200 297L1012 378 904 359 943 406 785 371 868 480H1200" fill="#0b0a1c"/>
+ <use href="#eyes" x="277" y="406"/><use href="#eyes" x="1027" y="393"/><use href="#eyes" x="1101" y="356"/>
+</svg>
