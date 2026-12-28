@@ -1,0 +1,1 @@
+var e=[{id:`1x3`,rounds:1,finalists:3},{id:`1x2`,rounds:1,finalists:2},{id:`2x3`,rounds:2,finalists:3},{id:`2x4`,rounds:2,finalists:4},{id:`3x4`,rounds:3,finalists:4}];function t(t){return e.find(e=>e.id===t)??e[0]}export{t as n,e as t};
