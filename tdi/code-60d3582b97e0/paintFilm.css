@@ -1,0 +1,28 @@
+#stage.paintScene{container-type:size;width:100%;isolation:isolate;background:#183c46}
+.fieldLens,.paintFx,.fieldFade{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.fieldLens{isolation:isolate}
+.paintKit{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.paintScene .speaks{filter:drop-shadow(0 0 15px #fff398)}
+.fieldFade{background:radial-gradient(ellipse at center,transparent 58%,#160c325e),linear-gradient(#0b183988,transparent 28%,transparent 80%,#150e27a8)}
+.fieldTag,.paintScore,.hitCall{position:absolute;top:3%;z-index:3;display:flex;align-items:center;font:min(1.59cqw,3.2cqh)/1.16 Sim;color:#fff4db;box-shadow:0 .16em #17142a;overflow:hidden;border-radius:.42em}
+#stage.paintScene h1.fieldTag{font: min(1.59cqw,3.2cqh) Sim;margin:0;text-shadow:none}
+.fieldTag{left:2%;background:#102736ed;padding-right:.8em;gap:.72em}
+.fieldTag b{font:800 .77em 'Segoe UI',sans-serif;letter-spacing:.05em;text-transform:uppercase;background:#cb4829;padding:.61em .85em}
+.paintScore{right:2%;max-width:49%;background:#10182be8}
+.paintScore>div{display:flex;align-items:center;min-width:0;gap:.41em;padding-left:.7em}
+.paintScore .crest{width:1.28em;height:1.28em;flex:none}
+.paintScore span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:14cqw}
+.paintScore b{background:var(--ink);padding:.25em .55em;color:#180f26;font:1.12em Sim}
+.hitCall{top:auto;bottom:3.1%;left:50%;translate:-50%;background:#14192ff5;white-space:nowrap;padding:.46em 1.17em;border-bottom:.18em solid var(--ink);color:var(--ink);font-size:min(2.16cqw,4cqh);rotate:-1.6deg}
+.paintScene.inReel :is(.fieldTag,.paintScore,.hitCall),.paintScene [hidden]{display:none}
+.paintScene .lifeTalk{--half:min(21cqw,41cqh)}
+.woodpecker :is(.paintScore,.hitCall){display:none}
+.paintReport table{width:100%}
+@container(max-aspect-ratio:6/5){
+ .paintScene .lifeTalk{--half:44cqw}
+ .paintScore,#stage.paintScene h1.fieldTag{font-size:3.46cqw;top:2%}
+ .paintScore span{display:none}
+ .hitCall{font-size:4.2cqw;bottom:2.4%}
+ #stage.paintScene .lifeTalk h1{font-size:4.1cqw}
+ #show #stage.paintScene .lifeTalk p.speech{font-size:4cqw}
+}

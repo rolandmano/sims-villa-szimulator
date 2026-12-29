@@ -1,0 +1,46 @@
+/* The inserts retain the scene rig, while Chris takes over the dialogue. */
+#stage.inReel,#stage.goodnight{container-type:size;background:#101b27}
+#stage.inReel>:not(#set,.lifeView,.cliffView,.reelOverlay,.jettyCast,.performer,.tubs,.equipment,.balanceCast,.windFx),
+#stage.inReel .lifeView>:not(.lifeLens),
+#stage.inReel .cliffView>:is(.shout,.scores,.ledgeName,#verdict){visibility:hidden}
+#stage.inReel .lifeView,#stage.inReel .cliffView{bottom:10%}
+#stage.inReel .lifeView .lifeLens:after{background:radial-gradient(ellipse,transparent 58%,#170e264f)}
+#stage.inReel.confession>.performer{left:50%;height:134%;top:0}
+#stage.inReel.onDock .jettyCast{z-index:0}
+.reelOverlay,.nightLens{position:absolute;inset:0;pointer-events:none;z-index:40;color:#fff4d6;isolation:isolate}
+.reelOverlay{background:linear-gradient(180deg,#0d13285c,transparent 19%,transparent 68%,#0a161c94 85%,#090f19f0);box-shadow:inset 0 0 5cqh #1b101b57}
+.reelOverlay:after{content:'';position:absolute;inset:0;transform:skewX(-19deg) translateX(calc(-132% + 264% * var(--wipe)));background:linear-gradient(90deg,transparent 40%,#ffb83d 40% 42%,#fff5bf 42% 49%,#ef582a 49% 53%,transparent 53%)}
+.reelSlug,.reelWords b,.nightSign small{font:clamp(13px,min(2cqw,3.8cqh),39px)/1.1 Sim}
+.reelSlug{display:inline-flex;position:absolute;left:2.5%;top:5%;gap:.45em;align-items:center;rotate:-2deg;background:#142e2a;padding:.15em 1em .2em .5em;border-radius:.38em;box-shadow:0 .2em #ffae46;text-transform:uppercase;letter-spacing:.03em}
+.reelSlug .campIcon{width:1.75em;height:1.75em}
+.reelVoice{position:absolute;left:50%;transform:translateX(-50%);bottom:6%;width:85%;max-width:168cqh;display:flex;align-items:flex-end;text-align:left;gap:1.2%}
+.reelChris{align-self:stretch;width:min(13cqw,23cqh);position:relative;flex:none}
+.reelChris:before{content:'';position:absolute;width:100%;aspect-ratio:1;bottom:-.2em;left:0;background:#faba55 url(chris.png) 49% 8% / 148% auto no-repeat;border:.4cqh solid #ffebac;box-sizing:border-box;border-radius:50%;box-shadow:0 .48cqh #142029,0 1.1cqh 2.4cqh #080e1a88}
+.reelWords{flex:1;min-width:0;background:#102924f5;border:1px solid #87b29b;border-radius:1.7cqh;padding:0 2.4cqh 2cqh;box-shadow:0 .66cqh #091919}
+.reelWords>div{display:flex;gap:1.4em;font-size:clamp(12px,min(1.6cqw,2.95cqh),33px);align-items:center;font-weight:800;line-height:1.05;color:#88f5d6;padding:.52em 0;overflow-wrap:anywhere}
+.reelWords b{background:#ffbf59;padding:.2em .65em;transform:skew(-6deg) translateY(-18%);box-shadow:0 .16em #ba5024;color:#351e1c;flex:none;margin-top:-.6em}
+#stage.inReel .reelWords h1{font:750 clamp(14px,min(2.1cqw,3.8cqh),46px)/1.23 system-ui,sans-serif;color:#fff8e4;margin:0;text-shadow:0 2px #0e1e1f;letter-spacing:normal;text-align:left;text-wrap:pretty}
+.reelTicks{position:absolute;inset:auto 4% 2.4%;display:flex;gap:.45%;height:clamp(2px,.46cqh,6px)}
+.reelTicks i{flex:1;border-radius:10px;background:#fff3}
+.reelTicks i.past{background:#ffc56c}
+.reelTicks i.playing{background:linear-gradient(90deg,#ffbd54 calc(100% * var(--fraction)),#fff4 0)}
+.nightLens{background:radial-gradient(ellipse at 50% 50%,transparent 30%,#060d2a88 100%)}
+.nightLens:after{content:'';position:absolute;inset:0;background:#050914;opacity:var(--fade)}
+.nightWhisper{position:absolute;inset:0}
+.nightWhisper>div{position:absolute;bottom:63%;left:50%;translate:-50% 0;display:flex;align-items:center;text-align:left;width:max-content;max-width:78%;gap:.72em;background:#fff2ce;border-radius:1em;padding:.6em 1em .6em .62em;color:#221c2a;border:.12em solid #261b30;box-shadow:0 .2em #211827;font:750 clamp(14px,min(2.1cqw,3.7cqh),42px)/1.26 system-ui}
+.nightWhisper>div:after{content:'';position:absolute;top:98%;left:47%;background:#fff2ce;clip-path:polygon(0 0,100% 0,80% 100%);height:1.15em;width:1.6em}
+.nightWhisper b{font:1.08em Sim;display:block;color:#a23a22}
+#stage.goodnight .portrait{width:2.8em;--ink:#873f2a}
+.nightSign{position:absolute;bottom:10%;width:100%;text-align:center;text-shadow:0 .2em .5em #000}
+#stage.goodnight .nightSign small{display:inline-block;padding:.28em 1em;background:#ad4025;transform:rotate(-2deg);letter-spacing:.07em;color:#fff4d0}
+#stage.goodnight .nightSign h1{font-size:clamp(28px,min(5.2cqw,9.3cqh),96px);margin-top:.21em}
+@container(max-aspect-ratio: 1.35){
+ .reelVoice{width:94%;gap:2%;bottom:5%}
+ .reelChris{width:15%}
+ .reelWords{padding:0 10px 10px}
+ .reelWords>div{gap:.65em;flex-wrap:wrap}
+ .reelWords b{margin-top:-.7em}
+ .reelSlug{left:4%}
+ #stage.inReel .lifeView,#stage.inReel .cliffView{bottom:23%}
+ .nightWhisper>div{max-width:92%}
+}

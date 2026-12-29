@@ -1,0 +1,157 @@
+#nightStart{background:#272345;color:#ffdc91}
+#nightStart:hover{background:#463c67}
+#studio .tools{gap:9px}
+#studio .tools button{padding-inline:13px}
+/* Speech is visually distinct from scoreboards, production captions and titles. */
+#show #stage p.speech,#frame .bill p.speech{
+ --paper:#fff6da;--ink:#221e30;
+ position:relative;isolation:isolate;border:0;border-radius:1.04em;
+ padding:.69em 1em;color:var(--ink);background:var(--paper);
+ line-height:1.28;text-align:left;font-weight:650;text-wrap:pretty;overflow-wrap:anywhere;
+ box-shadow:0 0 0 3px var(--ink),0 .25em 0 var(--ink),0 .55em 1.6em #1107116b;
+ text-shadow:none;filter:none
+}
+.speech:before,.speech:after{content:"";position:absolute;pointer-events:none;left:var(--tip,20%);bottom:calc(100% - 1px);width:1.65em;height:1.18em;background:var(--ink);clip-path:polygon(0 0,100% 100%,25% 100%);translate:-50% 0}
+.speech:after{bottom:calc(100% - 4px);width:1.42em;height:1em;background:var(--paper)}
+#stage.opposite .speech:before,#stage:is(.opposite) .speech:after{scale:-1 1}
+#stage:is(.dialogue,.confession,.presenter) .performer{scale:var(--breath);rotate:var(--tilt);transform-origin:center 53%}
+#stage.dialogue .listener{scale:calc(2 - var(--breath));rotate:calc(-1 * var(--tilt))}
+#stage .dialogCard{left:10%;right:10%}
+#stage .dialogCard .sideName,#stage .dialogCard .slug{vertical-align:middle}
+#stage .dialogCard h1{display:inline-block;vertical-align:middle;margin:0 .36em .53em;font-size:clamp(23px,3.8cqw,63px)}
+#stage:is(.presenter,.confession) .dialogCard{left:48%;right:7%}
+#stage:is(.presenter,.confession) .dialogCard h1{display:block;margin:.15em 0 .4em;font-size:clamp(30px,5.25cqw,110px)}
+#stage.council .credits:has(.speech) h1{font-size:clamp(26px,4cqw,80px);margin-bottom:.55em}
+#stage.council:is(.award,.last) .credits{padding:5% 13% 3%;text-align:center;background:linear-gradient(transparent,#0b0c1de3)}
+#stage.council:is(.award,.last) .credits small{justify-content:center}
+#stage.council:is(.award,.last) .speech{--tip:var(--speaker-x,50%);margin:0 auto}
+#stage.council:is(.rules,.tray) .speech{--tip:40%}
+#stage.council.tray .speech{--tip:61%}
+#stage.council.sail .credits p{width:fit-content;margin:auto}
+#stage.council.sail .speech:before,#stage.council.sail .speech:after{top:calc(100% - 2px);bottom:auto;scale:1 -1}
+#stage.council.sail .speech:after{top:calc(100% - 5px)}
+#frame .bill{z-index:6}
+#frame .bill .speech{margin-top:1.2em}
+#stage.watchSet{container-type:size;width:100%;background:#0b1528}
+.watchSet .shade{background:linear-gradient(transparent 62%,#090a21bf),radial-gradient(ellipse at center,transparent 58%,#0b112e66)}
+.nightScore{position:absolute;left:3%;right:3%;top:5%;display:flex;justify-content:space-between}
+.nightScore>div{border:2px solid var(--team);color:var(--team);background:#09162bee;display:flex;align-items:center;gap:.55em;padding:.35em .72em;border-radius:2em;font:clamp(14px,2.1cqw,38px) Sim;max-width:39%;overflow-wrap:anywhere}
+.nightScore b{white-space:nowrap;color:#fff4d5}
+.nightScore .crest{width:1.55em;flex:none}
+.dial{position:absolute;top:3%;left:50%;translate:-50%;display:grid;justify-items:center;filter:drop-shadow(0 3px 4px #0e0e22aa)}
+.dial i{width:7.6cqw;aspect-ratio:1;border:3px solid #ffc373;border-radius:50%;position:relative;background:radial-gradient(#fff4d4 58%,transparent 60%),repeating-conic-gradient(#2b2339 0deg 3deg,#fff1ce 3deg 30deg)}
+.dial i:before,.dial i:after{content:"";position:absolute;width:4%;height:43%;background:#bf302e;bottom:50%;left:48%;transform-origin:50% 100%;rotate:var(--hand)}
+.dial i:after{rotate:var(--hour);height:32%;background:#17142a;width:7%}
+.dial time{background:#0b172cef;color:#ffe29e;padding:.06em .5em;border-radius:.32em;font:clamp(17px,2.35cqw,46px) Sim}
+.nightCaption{position:absolute;inset:auto 10% 4%;text-align:center;text-shadow:0 2px 6px #030414}
+.nightCaption small{display:block;color:#ffdc83;font-size:clamp(11px,1.35cqw,22px);letter-spacing:.2em}
+#stage.watchSet h1{font-size:clamp(27px,4.1cqw,86px)}
+.nightCaption p{font-size:clamp(16px,2.05cqw,42px);font-weight:550;line-height:1.3}
+.nightCaption .speech{margin-top:1.3em}
+#stage.watchSet:has(.speech) .nightCaption small{display:none}
+#stage.watchSet:has(.speech) h1{position:absolute;left:0;bottom:100%;font-size:clamp(22px,3cqw,50px);transform:translateY(-.1em)}
+#stage.breakfast:has(.speech) h1{left:auto;right:2%}
+#stage.breakfast .speech{--tip:8%}
+#stage.wakeRecap .nightCaption{top:5%;bottom:auto}
+#stage.daybreak .nightCaption{bottom:12%}
+#stage.daybreak h1{font-size:clamp(38px,8cqw,160px);margin:.18em 0}
+@container(max-width:620px){
+ #stage:is(.presenter,.confession) .dialogCard,#stage .dialogCard{left:6%;right:6%}
+ #stage.confession .headshot + .dialogCard{display:flex;flex-wrap:wrap;align-items:center;column-gap:8px}
+ #stage.confession .headshot + .dialogCard h1{font-size:clamp(20px,6cqw,28px);margin:0 0 10px}
+ #stage.confession .headshot + .dialogCard :is(.sideName,.slug){margin-bottom:10px;font-size:10px}
+ #stage.confession .headshot + .dialogCard p{width:100%}
+ #stage.dialogue .dialogCard .sideName{font-size:10px;margin-bottom:1.8em}
+ #stage.council:is(.friend,.ballot,.award,.last) .credits{padding:11% 6% 6%}
+ #stage.council:is(.award,.last) .credits small{margin-bottom:.15em}
+ #stage.council.sail .credits:has(.speech) h1{font-size:21px;margin:.2em}
+ #stage.council.sail .speech{font-size:14px}
+ .nightScore>div{display:grid;grid-template-columns:auto 1fr;gap:.04em .4em;max-width:36%;font-size:13px;border-radius:12px}
+ .nightScore b{grid-column:2}
+ .nightScore .crest{grid-row:span 2}
+ .dial i{width:12cqw}
+ .nightCaption{left:6%;right:6%}
+ .nightCaption .speech{font-size:15px}
+}
+#stage.dialogue .dialogCard{left:8%;right:24%;text-align:left}
+#stage.dialogue.opposite .dialogCard{left:24%;right:8%;text-align:right}
+#stage.dialogue .dialogCard h1{vertical-align:middle;margin:0 .4em .72em;font:clamp(20px,3.2cqw,52px) Sim}
+#stage.dialogue .dialogCard .sideName{margin-bottom:1.55em}
+#stage.dialogue .dialogCard{display:flex;align-items:center;flex-wrap:wrap}
+#stage.dialogue.opposite .dialogCard{flex-direction:row-reverse}
+#stage.dialogue .speech{--tip:25%;width:100%}
+#stage.dialogue.opposite .speech{--tip:75%}
+#stage.dialogue .speech:before,#stage.dialogue .speech:after{height:1.65em;width:2em}
+#stage.dialogue .speech:after{height:1.55em;width:1.73em}
+#stage.watchSet:has(.speech) h1{left:50%;right:auto;translate:-50%;background:#15172cde;border:1px solid var(--tone);font-size:clamp(16px,2.4cqw,40px);padding:.16em .5em;border-radius:.4em;max-width:72%;width:max-content;margin:0 0 .11em}
+#stage.watchSet .nightCaption{bottom:5%}
+#stage.breakfast:has(.speech) h1{left:40%}
+#stage.breakfast .speech{--tip:10%}
+#stage.council.ballot .credits:has(.speech) h1,#stage.council.friend .credits:has(.speech) h1{margin-left:0}
+#stage.council:is(.friend,.ballot) .speech{width:fit-content;max-width:92%;--tip:22%}
+#stage.council.sail .credits{opacity:var(--wave,1)}
+@container(max-width:620px){
+ #stage.dialogue .dialogCard,#stage.dialogue.opposite .dialogCard{left:6%;right:6%}
+ #stage.dialogue .dialogCard h1{font-size:21px}
+ #stage.dialogue .speech{--tip:20%}
+ #stage.dialogue.opposite .speech{--tip:80%}
+ #stage.council:is(.friend,.ballot) .speech{max-width:100%}
+ #stage.council.sail .credits{padding-top:2%}
+}
+@container(min-width:621px){
+ #stage:is(.presenter,.confession,.goodbye) .speech:before,#stage:is(.presenter,.confession,.goodbye) .speech:after{
+   rotate:none;translate:0;left:auto;right:100%;top:12%;clip-path:polygon(0 0,100% 23%,100% 100%);height:1.55em;width:2em
+ }
+ #stage:is(.presenter,.confession,.goodbye) .speech:after{right:calc(100% - 3px);top:calc(12% + 3px);width:1.79em;height:1.33em}
+}
+@media(min-aspect-ratio:6/5){
+ #frame:not(.pair) .speech:before,#frame:not(.pair) .speech:after{
+   rotate:none;translate:0;left:auto;right:100%;top:15%;clip-path:polygon(0 0,100% 23%,100% 100%);height:1.5em;width:2em
+ }
+ #frame:not(.pair) .speech:after{right:calc(100% - 4px);top:calc(15% + 3px);width:1.79em;height:1.26em}
+ #frame.reverse .bill .speech:before,#frame.reverse .bill .speech:after{right:auto;left:100%;scale:-1 1}
+ #frame.reverse .bill .speech:after{left:calc(100% - 4px)}
+}
+@media(prefers-reduced-motion:reduce){.speech{animation:none}}
+
+/* Éjjeli őrség */
+#stage.nightFilm{container-type:size;width:100%;background:#101328}
+.nightFilm .shade{background:radial-gradient(ellipse at center,transparent 58%,#120c2d66),linear-gradient(#0b112966,transparent 18%,transparent 86%,#090a215e)}
+.nightFilm .nightScore{top:3%;left:2%;right:2%}
+.nightFilm .nightScore>div{font-size:clamp(12px,min(2cqw,3.55cqh),39px);box-shadow:0 .13em #090b22a8}
+.nightFilm .dial{display:flex;align-items:center;background:#111429ed;border:2px solid #ffc373;border-radius:4em;padding:.35cqh}
+.nightFilm .dial i{width:min(5cqw,6.6cqh);border:0}
+.nightFilm .dial time{font:clamp(14px,min(2.42cqw,4.2cqh),46px) Sim;font-variant-numeric:tabular-nums;background:none;min-width:3.96em}
+#stage.nightFilm .nightCaption{inset:15% 6% auto;text-wrap:balance;color:#fff4d6;pointer-events:none}
+#stage.nightFilm .nightCaption h1{font-size:clamp(22px,min(4.3cqw,7.2cqh),95px)}
+#stage.nightFilm .nightCaption p{margin:0 auto;font-size:clamp(12px,min(2cqw,3.26cqh),42px);line-height:1.24;text-shadow:0 2px 6px #060e22,0 1px 2px #060e22}
+#stage.nightFilm .talking,#stage.nightFilm .dozed{inset:11.5% auto auto var(--anchor);translate:-50% 0;width:49%}
+#stage.nightFilm .talking small{display:none}
+#stage.nightFilm .talking h1,#stage.nightFilm .dozed h1{
+ position:relative;z-index:1;rotate:-3deg;width:max-content;max-width:100%;
+ background:#102833;border:2px solid var(--tone);font-size:clamp(14px,min(2.2cqw,3.84cqh),52px);
+ margin:0 auto -.21em;border-radius:.28em;padding:.12em .65em;box-shadow:0 .12em #17112d;text-shadow:none}
+#show #stage.nightFilm .talking p.speech{--tip:50%;text-shadow:none;text-align:center;padding:.67em .84em .49em;width:fit-content;max-width:100%;text-wrap:balance}
+.nightFilm .speech:before,.nightFilm .speech:after{top:calc(100% - 1px);bottom:auto;scale:1 -1;clip-path:polygon(50% 0,100% 100%,0 100%)}
+.nightFilm .speech:after{top:calc(100% - 4px)}
+#stage.nightFilm .dozed{top:17%}
+#stage.nightFilm .dozed h1{margin:.16em auto;rotate:0deg}
+#stage.nightFilm .dozed small{font:clamp(13px,min(2cqw,3.2cqh),40px) Sim;letter-spacing:.04em}
+#stage.nightFilm .dozed p{font-size:clamp(12px,min(1.7cqw,2.7cqh),36px)}
+.nightFilm .pactBond{position:absolute;bottom:9%;left:50%;translate:-50% 0;border-radius:2em;padding:.4em .8em;color:#9cf4c6;background:#0b1528ef;font:clamp(15px,3.2cqh,39px) Sim;border:2px solid}
+@container (aspect-ratio < 1.12){
+ #stage.nightFilm .nightScore>div{display:grid;grid-template-columns:auto 1fr;gap:.04em .4em;max-width:35%;border-radius:12px;padding:.3em .54em}
+ .nightFilm .nightScore b{grid-column:2}
+ .nightFilm .nightScore .crest{grid-row:span 2}
+ .nightFilm .dial{display:grid;border-radius:1em;padding:.25em 0}
+ .nightFilm .dial i{width:min(9cqw,5.2cqh)}
+ #stage.nightFilm .talking,#stage.nightFilm .dozed{width:90%;left:50%;top:auto;bottom:40.5%}
+ #show #stage.nightFilm .talking p.speech{width:100%;--tip:calc((var(--anchor) - 5%) / .9);font-size:clamp(12px,min(3.9cqw,2.16cqh),30px)}
+ #stage.nightFilm .dozed{bottom:42%}
+ #stage.nightFilm .watchWide h1{font-size:clamp(20px,6.5cqw,50px)}
+ #stage.nightFilm .watchWide p{font-size:clamp(12px,3.25cqw,28px)}
+}
+@media (prefers-reduced-motion:no-preference){
+ .nightFilm :is(.dozed,.watchWide,.pactBond){animation:nightRise .35s ease-out both}
+}
+@keyframes nightRise{from{opacity:0;transform:translateY(.65em)}}

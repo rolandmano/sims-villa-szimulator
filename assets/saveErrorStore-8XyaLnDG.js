@@ -1,0 +1,1 @@
+import{r as e}from"./middleware-B4gTRwOP.js";var t=e(e=>({message:null,setMessage:t=>e({message:t}),clear:()=>e({message:null})}));export{t};

@@ -1,0 +1,38 @@
+#stage.enduranceScene{container-type:size;width:100%;isolation:isolate;background:#14374a}
+.balanceCast,.windFx,.suspensionShade{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.balanceCast{isolation:isolate}
+.balanceCast .speaks{filter:drop-shadow(0 0 11px #ffe295)}
+.solo-balance .is-actor:before{display:none}
+.suspensionShade{background:radial-gradient(ellipse at 50% 50%,transparent 55%,#16163377),linear-gradient(#22163366,transparent 28%,transparent 76%,#10182b80)}
+.pendant,.soloScore{position:absolute;display:flex;align-items:center;justify-content:center;gap:.58em;color:#ffefc3;font:min(1.47cqw,3cqh)/1.13 Sim;background:#162637ee;padding:.42em .86em;border-radius:.42em;box-shadow:0 .16em #281829;overflow-wrap:anywhere}
+.pendant{top:2%;left:2%;padding:.17em .68em .17em .4em;max-width:49%}
+.pendant svg{width:1.75em;height:1.75em;flex-shrink:0}
+.soloScore{left:50%;bottom:3%;translate:-50%;width:max-content;max-width:96%;border-bottom:.16em solid #ffc15a;text-align:center;flex-wrap:wrap}
+.soloScore:empty{display:none}
+.soloScore b{font:800 1.05em monospace;color:#82e7d0}
+.soloScore strong{color:#ffb855}
+.enduranceScene .lifeTalk{--half:min(22cqw,49cqh);top:9%}
+.solo-boat .lifeTalk{top:auto;bottom:14%}
+.solo-boat .lifeTalk .speech:before,.solo-boat .lifeTalk .speech:after{display:none}
+.solo-boat .lifeTalk{--half:min(30cqw,55cqh)}
+.mergeName{position:absolute;inset:14% 0 auto;display:grid;justify-items:center;color:#fff4cd;text-transform:uppercase;text-shadow:0 .09em #261224,0 .16em .18em #180d2a;font:min(6cqw,10cqh) Sim}
+.mergeName small{letter-spacing:.14em;font-size:.29em;color:#ffe690}
+#stage .mergeName h1{font:inherit;margin:0}
+.enduranceScene.inReel :is(.lifeTalk,.soloScore,.pendant){display:none}
+.bellReport table{width:100%;overflow-wrap:anywhere;text-align:left}
+.keyReport table{width:100%;text-align:left;border-spacing:0;overflow-wrap:anywhere}
+.keyReport td,.keyReport th{padding:.52em .3em;border-bottom:1px solid #d5fced22}
+.keyReport .protected{color:#ffdc81;background:#ffc36315}
+.keyScene .balanceCast{z-index:1}
+.keyScene .windFx{z-index:2}
+.keyScene .suspensionShade{z-index:3}
+.keyScene :is(.pendant,.soloScore,.lifeTalk){z-index:4}
+@media(max-width:600px){.keyReport table{font-size:.77rem;table-layout:fixed}.keyReport :is(td,th):is(:nth-child(3),:nth-child(4)){width:14%}}
+.bellReport tbody tr:first-child{color:#ffd574}
+@container(max-aspect-ratio:5/4){
+ .enduranceScene .lifeTalk{--half:44cqw;top:10%}
+ .solo-boat .lifeTalk{top:auto}
+ .pendant,.soloScore{max-width:94%;font-size:3.55cqw}
+ #stage.enduranceScene .lifeTalk h1{font-size:4.15cqw}
+ #show #stage.enduranceScene .lifeTalk p.speech{font-size:4cqw}
+}

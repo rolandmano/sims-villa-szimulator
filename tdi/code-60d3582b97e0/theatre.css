@@ -1,0 +1,83 @@
+#talentStart{background:linear-gradient(125deg,#75224a,#482558);color:#ffe295}
+.talentReport{--team:#ffdf97}
+.talentReport th small{font-size:.84em;color:#d0bbca}
+#talentStart:hover{background:#a73460}
+#stage.theatre{container-type:size;width:100%;background:#120c27}
+.theatre .shade{background:linear-gradient(transparent 62%,#120c2bed),radial-gradient(ellipse at center,transparent 58%,#12092382)}
+.playbill{position:absolute;inset:auto 5% 4%;text-align:center;line-height:1.13;text-shadow:0 3px 8px #1f0b20}
+.playbill small{color:#ffdd91;font-weight:800;text-transform:uppercase;letter-spacing:.16em;font-size:clamp(12px,1.56cqw,35px)}
+#stage.theatre .playbill h1{font-size:clamp(27px,4cqw,80px);margin:.08em 0;color:#fff4db}
+#stage.theatre .playbill p{font-size:clamp(15px,1.95cqw,40px);margin:0 auto}
+#stage.theatre:is(.t-dawn,.t-open) .playbill{bottom:38%;transform:rotate(-4deg);filter:drop-shadow(0 6px 6px #160d2b)}
+#stage.theatre:is(.t-dawn,.t-open) h1{color:#ffde89;font-size:clamp(49px,11cqw,200px);-webkit-text-stroke:.025em #ffefbf;text-shadow:0 .06em #b52e47,0 .11em #541537,0 .14em #170f22;margin:.07em auto .23em}
+#stage.theatre:is(.t-dawn,.t-open) p{color:#ffe5cb;font-weight:700;font-size:clamp(15px,2.4cqw,60px)}
+#stage.theatre.t-tryout .playbill{bottom:1.9%}
+#stage.theatre.t-tryout .playbill h1{font-size:clamp(23px,3cqw,65px)}
+#stage.theatre.t-tryout .playbill{position:static}
+#stage.theatre.t-tryout .playbill h1{position:absolute;inset:auto 0 6%}
+#stage.theatre.t-tryout .playbill p{position:absolute;inset:auto 0 2%}
+#stage.theatre.t-tryout .playbill small{position:absolute;top:3%;left:3%;color:var(--tone);background:#201431e8;padding:.5em .9em;border-radius:20px;letter-spacing:.04em}
+#stage.theatre.t-dawn .playbill{bottom:6%;transform:none}
+#stage.theatre.t-dawn .playbill h1,#stage.t-quiet .playbill{clip-path:inset(100%);position:absolute}
+#stage.theatre.t-dawn .playbill p{margin-top:.35em}
+#stage.theatre:is(.t-cast,.t-win,.t-jury) .playbill{bottom:2%}
+#stage.theatre:is(.t-cast,.t-win,.t-jury) .playbill h1{font-size:clamp(24px,3.55cqw,74px)}
+#stage.theatre .playbill .speech{--tip:50%;max-width:38em}
+#stage.theatre:is(.t-fan,.talking) .playbill h1{font-size:clamp(21px,3cqw,70px);margin-bottom:.72em}
+#stage.theatre:is(.t-fan,.talking) .playbill small{display:none}
+.theatre .tally{position:absolute;inset:3% 3% auto;display:flex;justify-content:space-between}
+.theatre .tally>div{display:flex;align-items:center;background:#17122eee;color:var(--team);padding:.26em .68em;gap:.45em;font:clamp(15px,2.2cqw,48px)/1.1 Sim;border-radius:12px;border-bottom:3px solid var(--team);max-width:44%;overflow-wrap:anywhere}
+.theatre .tally strong{color:#fff3ca;font-size:1.48em}
+.theatre .crest{width:1.6em;height:1.6em;flex:none}
+@container(max-aspect-ratio:6/5){
+ #stage.theatre .playbill{bottom:7%}
+ #stage.theatre:is(.t-cast,.t-win,.t-jury) .playbill{bottom:8%}
+ #stage.theatre .playbill p{font-size:clamp(14px,4.1cqw,32px)}
+ #stage.theatre .playbill small{letter-spacing:.08em}
+ #stage.theatre.t-tryout .playbill h1{bottom:14%}
+ #stage.theatre.t-tryout .playbill p{bottom:9%}
+ .theatre .tally>div{font-size:clamp(13px,3.6cqw,26px)}
+}
+@container(max-height:400px) and (min-aspect-ratio:6/5){
+ #stage.theatre .playbill p{font-size:13px}
+ #stage.theatre .playbill small{font-size:10px}
+ #stage.theatre .playbill h1{font-size:20px}
+}
+/* Rivaldafény • live stage */
+#stage.t-act .shade{background:radial-gradient(ellipse at center,transparent 58%,#12092355),linear-gradient(transparent 90%,#0d071e88)}
+#stage.t-act .tally{inset:2.4% 2% auto}
+#stage.t-act .tally>div{font-size:clamp(12px,min(2cqw,3.55cqh),42px);box-shadow:0 .14em #110e24}
+#stage.theatre.t-act .playbill{inset:auto 50% 2.8% auto;translate:50% 0;width:26%;background:linear-gradient(120deg,#17112df7,#291636fb);border:2px solid #ffc669;padding:.58em .7em;border-radius:1em;box-shadow:0 .22em #090722,0 0 2em #ffae3730}
+#stage.theatre.t-act .playbill small{font-size:clamp(10px,min(1.28cqw,2.4cqh),24px);letter-spacing:.09em;color:var(--tone)}
+#stage.theatre.t-act .playbill h1{font-size:clamp(18px,min(2.56cqw,4.6cqh),56px);text-wrap:balance}
+#stage.theatre.t-act .playbill p{font-size:clamp(12px,min(1.42cqw,2.5cqh),34px);color:#ffdc89}
+#stage.theatre.t-act.walkout .playbill{rotate:-2deg}
+.galaSpeech{position:absolute;width:var(--size);left:var(--seat);bottom:var(--above);translate:-50% 0;pointer-events:none}
+.galaSpeech b{position:relative;display:block;width:fit-content;max-width:100%;margin:0 auto -.19em;rotate:-3deg;background:#14253a;color:#fff4d3;border:2px solid var(--inkTeam);font:clamp(14px,min(2cqw,3.75cqh),46px)/1.07 Sim;box-shadow:0 .12em #17102e;border-radius:.28em;padding:.13em .68em;overflow-wrap:anywhere;z-index:1}
+#show #stage.t-act .galaSpeech p.speech{margin:0 auto;width:100%;padding:.68em .81em .49em;font-size:clamp(13px,min(1.69cqw,3.24cqh),38px);text-align:center;text-wrap:balance}
+.galaSpeech .speech:before,.galaSpeech .speech:after{top:calc(100% - 1px);bottom:auto;scale:1 -1;clip-path:polygon(50% 0,100% 100%,0 100%)}
+.galaSpeech .speech:after{top:calc(100% - 4px)}
+.galaSpeech.comic{left:66%;width:40%;bottom:52%;--tip:9%}
+@container(max-aspect-ratio:1.17){
+ #stage.theatre.t-act .playbill{inset:12% 50% auto auto;width:64%;padding:.46em}
+ #stage.theatre.t-act .playbill h1{font-size:clamp(18px,5.4cqw,38px)}
+ #stage.theatre.t-act .playbill p{font-size:clamp(12px,3.65cqw,28px)}
+ #show #stage.t-act .galaSpeech p.speech{font-size:clamp(13px,min(3.88cqw,2.62cqh),28px)}
+ .galaSpeech.comic{left:50%;width:87%;bottom:24%;--tip:36%}
+ .galaSpeech.comic .speech:before,.galaSpeech.comic .speech:after{bottom:calc(100% - 1px);top:auto;scale:1}
+ .galaSpeech.comic .speech:after{bottom:calc(100% - 4px)}
+}
+@media (prefers-reduced-motion:no-preference){
+ .t-act .galaSpeech:not([hidden]),.t-act.walkout .playbill{animation:galaEntry .26s ease-out both}
+}
+@keyframes galaEntry{from{opacity:0;transform:translateY(.7em) scale(.93)}}
+@container (min-aspect-ratio:3/5) and (max-aspect-ratio:1.17){
+ #stage.theatre.t-act .playbill{inset:2% 50% auto auto;width:38%;padding:.28em .2em;border-radius:.64em;rotate:0deg}
+ #stage.theatre.t-act .playbill h1{font-size:clamp(14px,3.3cqw,30px)}
+ #stage.theatre.t-act .playbill p{display:none}
+ #stage.theatre.t-act .playbill small{font-size:clamp(9px,1.97cqw,18px)}
+ #stage.t-act .tally>div{max-width:28.5%;font-size:clamp(10px,2.38cqw,22px);padding:.3em .44em;gap:.22em}
+}
+@container(max-aspect-ratio:3/5){
+ #stage.theatre.t-act .playbill{top:10%;width:73%;padding:.33em}
+}

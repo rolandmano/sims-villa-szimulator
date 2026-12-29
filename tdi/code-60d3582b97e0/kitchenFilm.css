@@ -1,0 +1,26 @@
+#stage.kitchenScene{container-type:size;width:100%;isolation:isolate;background:#402535}
+.cookLens,.cookFx,.cookShade{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.cookLens{isolation:isolate}
+.cookLens .speaks{filter:drop-shadow(0 0 16px #ffef9a)}
+.cookLens .toque{position:absolute;width:43%;top:-21%;left:29%;rotate:-5deg}
+.cookShade{background:radial-gradient(ellipse at 50% 54%,transparent 55%,#250f3077),linear-gradient(#1b112f9e,transparent 23%,transparent 81%,#26122066)}
+.cookTitle,.cookTag,.cookScore{position:absolute;top:2.5%;display:flex;align-items:center;font:min(1.48cqw,2.95cqh)/1.14 Sim;color:#fff4db;box-shadow:0 .16em #180f24;overflow:hidden;border-radius:.42em;background:#142534f2}
+.cookTitle{left:2%;max-width:76%;gap:.74em;padding-right:.88em;overflow-wrap:anywhere}
+.cookTitle b{font:800 .77em 'Segoe UI',sans-serif;letter-spacing:.045em;text-transform:uppercase;background:var(--board);color:#182027;align-self:stretch;display:flex;align-items:center;padding:.61em .85em}
+.cookScore{right:2%;gap:.3em;padding:.35em}
+.cookScore span{display:flex;align-items:center;gap:.22em;padding:0 .4em;color:var(--team)}
+.cookScore .crest{width:1.26em;height:1.26em}
+.cookTag{top:auto;bottom:2.7%;left:50%;translate:-50%;background:#17182df5;white-space:nowrap;padding:.45em 1.17em;border-bottom:.18em solid var(--board);color:#ffe7a4;font-size:min(1.92cqw,3.54cqh);rotate:-1.3deg}
+.kitchenScene.inReel :is(.cookTitle,.cookScore,.cookTag),.kitchenScene [hidden]{display:none}
+.kitchenScene .lifeTalk{--half:min(21cqw,45cqh);top:10%}
+.kitchenReport table{width:100%;overflow-wrap:anywhere}
+.kitchenReport small{display:block;color:#a6d9ce;font-size:.81em}
+@container(max-aspect-ratio:6/5){
+ .kitchenScene .lifeTalk{--half:44cqw;top:13%}
+ .cookScore,.cookTitle{font-size:3.34cqw;top:2%}
+ .cookTitle{flex-direction:column;align-items:stretch;max-width:65%;gap:0;padding:0}
+ .cookTitle span{padding:.37em .65em}
+ .cookTag{font-size:3.78cqw;bottom:4%;max-width:97%;text-align:center;white-space:normal}
+ #stage.kitchenScene .lifeTalk h1{font-size:4.15cqw}
+ #show #stage.kitchenScene .lifeTalk p.speech{font-size:4cqw}
+}

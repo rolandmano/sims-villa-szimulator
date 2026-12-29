@@ -1,0 +1,157 @@
+#broadcast{min-width:0}
+#screen{container-type:inline-size}
+#stage.cinematic{position:relative;min-height:0;height:clamp(410px,58cqw,790px);padding:0;gap:0;isolation:isolate;overflow:hidden}
+#set,.shade{position:absolute;inset:0;width:100%;height:100%;z-index:-3}
+.shade{z-index:-2;background:radial-gradient(ellipse at 50% 35%,transparent 42%,#0412217d 110%),linear-gradient(0deg,#07151be0,transparent 37%,transparent 81%,#07152355)}
+.cinematic #set{background:#102e36}
+.cinematic .performer{display:block;position:absolute;left:25%;top:-11%;height:161%;translate:calc(-50% + var(--dx)) var(--dy);filter:drop-shadow(5px 4px 14px #150f2099);pointer-events:none;animation:take .5s both}
+.cinematic .listener,.cinematic.opposite .speaker{left:75%}
+.cinematic.opposite .listener{left:25%}
+.cinematic .listener{filter:brightness(.7) saturate(.83) drop-shadow(4px 0 12px #070d18a1);top:-5%;height:151%}
+#stage.dialogue .speaker{filter:drop-shadow(0 0 3px #ffd0938c) drop-shadow(4px 0 10px #170f22ac)}
+.dialogCard{position:absolute;left:6%;right:6%;bottom:6%;text-align:left;animation:take .37s .08s both}
+.dialogCard p,.triumph p{padding:1.55cqw 2.4cqw;border-left:5px solid var(--tone);border-radius:3px 14px 14px 3px;background:linear-gradient(105deg,#071925fa,#10272df2);color:white;font-size:clamp(17px,2.13cqw,42px);line-height:1.35;font-weight:500;overflow-wrap:anywhere;margin:0;text-wrap:pretty;box-shadow:0 12px 42px #0004}
+#stage.cinematic h1{margin:0 0 .45cqw;font-size:clamp(28px,5.1cqw,108px);line-height:1.06;text-shadow:0 3px 1px #211622,0 5px 21px #101529c9;overflow-wrap:anywhere}
+#stage.opposite .dialogCard{text-align:right}
+#stage.opposite p{text-align:left;border-left:0;border-right:5px solid var(--tone)}
+.sideName,.slug{display:inline-flex;align-items:center;gap:.45em;line-height:1.1;letter-spacing:1px;font:700 clamp(11px,1.42cqw,24px)/1.2 "Segoe UI";color:white;background:#091c24ed;padding:.4em .72em;border-radius:6px;max-width:100%;overflow-wrap:anywhere}
+.sideName .crest{width:1.6em}
+.slug{padding:.51em 1em;color:#202625;background:var(--sun);transform:skewX(-6deg)}
+#stage .slug,#stage .sideName{margin-bottom:5px}
+#change{position:absolute;top:5%;right:4%;padding:7px 14px;border-radius:8px;color:#07352c;background:var(--sea);font:clamp(16px,2.2cqw,40px) Sim;animation:take .32s both}
+#change.negative{color:#410b1a;background:#ff976e}
+#stage.confession .performer{left:28%;height:187%;top:-14%}
+#stage.confession img.performer.headshot{top:12%;height:92%;translate:-50% 0}
+#stage.confession .dialogCard,#stage.presenter .dialogCard{left:49%;bottom:auto;top:52%;transform:translateY(-50%);right:6%}
+#stage.presenter .performer{height:178%}
+#stage.confession .dialogCard p{background:#1e1724ea;border-left-color:#ff9968}
+.finder{position:absolute;inset:4%;background:linear-gradient(white,white) left top/30px 3px,linear-gradient(white,white) left top/3px 30px,linear-gradient(white,white) right top/30px 3px,linear-gradient(white,white) right top/3px 30px,linear-gradient(white,white) left bottom/30px 3px,linear-gradient(white,white) left bottom/3px 30px,linear-gradient(white,white) right bottom/30px 3px,linear-gradient(white,white) right bottom/3px 30px;background-repeat:no-repeat;text-shadow:0 1px 5px #090719;color:white;z-index:2;pointer-events:none}
+.finder>*{position:absolute;font:bold clamp(12px,1.75cqw,28px) monospace}
+.finder b{right:1.5%;top:3%;background:#c1322c;padding:.24em .65em;letter-spacing:.1em}
+.finder time{bottom:3%;right:2%}
+.finder small{bottom:3%;left:2%;color:white}
+#stage.confession+#mark{left:7%;top:7%;font-family:monospace}
+#show .badge{font-size:clamp(10px,1.34cqw,23px);max-width:86%;top:4.7%}
+#stage.dialogue+#mark{max-width:68%}
+.scores{position:absolute;top:4%;left:3%;right:3%;display:flex;justify-content:space-between;gap:6%}
+.scores>div{display:flex;align-items:center;background:linear-gradient(120deg,#0b2132ee,#081622e8);padding:.55cqw 1.4cqw .55cqw .3cqw;border-radius:12px;gap:.65cqw;max-width:47%;color:white}
+.scores .current{outline:3px solid var(--tone)}
+.scores>div:last-child{flex-direction:row-reverse;padding:.55cqw .3cqw .55cqw 1.4cqw}
+.scores b{font:clamp(18px,3cqw,64px) Sim;white-space:nowrap;color:#ffe4a0}
+#stage .scores .sideName{margin:0;background:none}
+.timesCard{width:83%;padding:3cqw;background:#081d28ec;border:1px solid #fff3;border-radius:20px;animation:take .5s both}
+.timesCard>p{font-size:clamp(15px,1.95cqw,32px)}
+.tables{display:grid;grid-template-columns:1fr 1fr;gap:3%;margin:1cqw auto 0}
+.tables>div{background:#ffffff0b;padding:1.6cqw;border-radius:12px;min-width:0}
+.tables p{display:flex;justify-content:space-between;font-size:clamp(15px,2cqw,36px);color:var(--dim);margin:.4em 0}
+.tables strong{display:block;padding-top:.12em;border-top:1px solid #ffffff27;color:var(--sun);font:clamp(27px,4.4cqw,72px) Sim}
+.trio .performer:nth-child(1){left:50%;z-index:1}
+.trio .performer:nth-child(2){left:18%;height:141%;top:0}
+.trio .performer:nth-child(3){left:82%;height:141%;top:0}
+.triumph{position:absolute;bottom:6%;left:8%;right:8%;z-index:2}
+.triumph p{border-left:0;border-bottom:5px solid var(--tone)}
+#stage.legacyCamp{padding:8% 3% 3%}
+.legacyCamp .shade{background:#031321a8}
+#stage.legacyCamp .caption{max-width:92%}
+#stage.legacyCamp p{font-size:clamp(16px,2cqw,35px)}
+.scrub{position:relative}
+#position{position:absolute;inset:-9px 0 auto;margin:0;height:23px;width:100%;opacity:0}
+.scrub:focus-within{outline:2px solid white;outline-offset:3px}
+#meter{transition:none}
+#wide{font-size:23px;line-height:1}
+#broadcast.wide{position:fixed;inset:0;display:flex;flex-direction:column;background:#020f14;z-index:40;justify-content:center;align-items:stretch}
+#broadcast.wide #screen{flex:1;max-height:calc(100dvh - 65px);border-radius:0}
+#broadcast.wide #stage{height:100%;min-height:0}
+#broadcast.wide .controls{border-radius:0}
+#broadcast.wide #journal,#broadcast.wide article,#broadcast.wide #chapters{display:none}
+#broadcast.wide #screen{max-width:min(100vw,183dvh);width:100%;align-self:center}
+#chapters{display:flex;gap:8px;margin-top:12px;align-items:center}
+#chapters:empty,#journal:empty{display:none}
+#chapters button,#chapters select{font-size:15px;margin:0;padding:9px 12px;border:1px solid #ffffff2a}
+#chapters select{flex:1;min-width:0}
+#chapters button:last-child{color:var(--sun)}
+#journal{padding:0 7px;max-height:355px;overflow:auto;scrollbar-color:#345956 transparent}
+#journal h3{font:24px Sim}
+#journal button{display:flex;width:100%;align-items:center;gap:10px;font-size:14px;text-align:left;font-weight:400;border-bottom:1px solid #ffffff17;color:#abc1bf}
+#journal button b{color:#fff3d4;font-size:16px}
+#journal button strong{margin-left:auto;color:var(--sea);font-size:19px}
+#journal button strong.negative{color:#ff997d}
+#journal .portrait{width:42px}
+#journal .portrait+.portrait{margin-left:-20px}
+.jumpHistory,.scoreJournal{display:grid;grid-template-columns:1fr 1fr;gap:4px 12px}
+.scoreJournal>div{border:1px solid #ffffff18;background:#10292a;padding:12px;border-radius:12px}
+.scoreJournal .sideName{font-size:14px}
+.scoreJournal p{color:var(--dim)}
+.scoreJournal b{color:var(--sun)}
+@keyframes take{from{opacity:0;filter:brightness(1.65)}}
+@container(max-width:620px){
+ #stage.cinematic{height:clamp(460px,125cqw,590px)}
+ #stage .performer,#stage.presenter .performer,#stage.confession .performer{height:114%;top:-6%}
+ #stage .listener{height:105%}
+ #stage .dialogCard,#stage.presenter .dialogCard,#stage.confession .dialogCard{left:5%;right:5%;bottom:5%;top:auto;transform:none}
+ #stage.confession .dialogCard{bottom:12%}
+ #stage.presenter .performer,#stage.confession .performer{left:50%;top:-11%}
+ #stage.confession img.performer.headshot{top:9%;height:55%;mask-image:linear-gradient(black 73%,transparent)}
+ .dialogCard p,.triumph p{padding:12px;font-size:clamp(15px,4cqw,19px)}
+ .scores .sideName{font-size:10px;display:flex;justify-content:center}
+ .scores>div,.scores>div:last-child{display:block;min-width:39%;padding:3px 6px}
+ .scores b{font-size:18px;display:block}
+ .tables p{display:block;font-size:13px}.tables p b{display:block}
+ .timesCard{width:94%;padding:20px 8px}
+ .tables strong{font-size:22px}
+ #stage.dialogue+#mark{max-width:60%;letter-spacing:0}
+ #stage.legacyCamp{gap:12px}
+ #stage .trio .performer{height:91%;top:5%}
+ #stage .trio .performer:first-child{height:100%;top:1%}
+}
+
+@media(max-height:520px) and (orientation:landscape){
+ #broadcast.wide .scores>div{display:flex;padding:2px;min-width:28%}
+ #broadcast.wide .scores b{font-size:15px}
+ #broadcast.wide #stage .dialogCard{bottom:4%;left:5%;right:5%;top:auto;transform:none}
+ #broadcast.wide #stage.confession .dialogCard,#broadcast.wide #stage.presenter .dialogCard{left:49%;bottom:auto;top:50%;transform:translateY(-50%)}
+ #broadcast.wide #stage .dialogCard h1{font-size:22px}
+ #broadcast.wide #stage .dialogCard p{font-size:13px;line-height:1.26}
+ #broadcast.wide #stage .dialogCard small{font-size:10px}
+ #broadcast.wide #stage.confession .performer{left:24%}
+ #broadcast.wide .timesCard{padding:10px}
+ #broadcast.wide .timesCard h1{font-size:22px}
+ #broadcast.wide .tables p{display:flex;margin:0}
+ #broadcast.wide .timesCard>p{margin-top:5px;font-size:12px}
+ #broadcast.wide #stage .face{font-size:12px;width:47px}
+ #broadcast.wide #stage.legacyCamp{padding-top:10%}
+ #broadcast.wide #stage.legacyCamp .caption p{margin:0;font-size:13px}
+ #broadcast.wide #stage.legacyCamp .caption h1{font-size:24px}
+}
+
+.finder .subject{bottom:3%;left:50%;transform:translateX(-50%);max-width:48%;font:600 clamp(12px,1.66cqw,26px) "Segoe UI";color:#fff4cb;line-height:1.04}
+@container(max-width:620px){
+ .finder .subject{max-width:43%;left:46%;font-size:11px}
+}
+#show .controls{min-width:0}
+#show .scrub{min-width:22px}
+#show #prev:disabled{opacity:.4}
+#show .controls button{white-space:nowrap}
+@media(max-width:720px){
+ #chapters button,#chapters select{font-size:12px;padding:8px 6px}
+ #wide{padding:6px}
+ .jumpHistory{grid-template-columns:1fr}
+ .scoreJournal>div{padding:6px;font-size:13px}
+ .tools{flex-wrap:wrap}.tools div{width:100%}
+ .controls{gap:2px}
+ #journal{max-height:300px}
+}
+@media(max-width:540px){
+ #show .controls button{padding:9px 6px;font-size:12px}
+ #show #wide{font-size:18px}
+ #show #counter{font-size:11px}
+ #show #screen #mark{font-size:10px}
+ #studio .tools button{font-size:12px}
+}
+@media(max-height:520px) and (orientation:landscape){
+ #broadcast.wide #screen{max-width:calc((100dvh - 65px)*1.78)}
+ #broadcast.wide #stage .dialogCard p{font-size:14px;padding:6px}
+ #broadcast.wide #stage .performer{height:160%}
+ #broadcast.wide #stage .speaker{left:25%}
+ #broadcast.wide #stage.opposite .speaker{left:75%}
+}

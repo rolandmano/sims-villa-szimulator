@@ -1,0 +1,19 @@
+.finalScene .remote .speech:before,.finalScene .remote .speech:after{display:none}
+.finalScene .remote .portrait{position:absolute;top:50%;left:0;translate:-65% -42%;width:min(7cqw,14cqh);height:min(7cqw,14cqh);border:solid .38cqh #ffd377;z-index:5}
+.finalScene .lifeTalk{--half:min(28cqw,60cqh)}
+.finalScene .soloScore{background:#21162df5;border:solid .3cqh #ffc468;color:#fff4cb;letter-spacing:.025em;white-space:pre-wrap;text-align:center;font-variant-numeric:tabular-nums}
+.final-end :is(.lifeTalk,.pendant){opacity:0;pointer-events:none}
+.final-night .lifeTalk.remote{left:50%}
+@container(max-aspect-ratio:5/4){
+ #stage.finalScene .lifeTalk{--half:44cqw}
+ #stage.finalScene .lifeTalk.remote{--half:40cqw;left:54%}
+ .finalScene .remote .portrait{width:13cqw;height:13cqw}
+}
+.finalReport section{padding:1em;border-top:solid 1px #ffffff30;overflow-wrap:anywhere}
+.finalReport h4,.finalReport p,.finalReport section>div,.finalReport span{display:flex;align-items:center;gap:.55em;margin:.48em 0}
+.finalReport p{justify-content:space-between;font-variant-numeric:tabular-nums}
+.finalReport p:last-of-type,.finalReport h4{color:#ffd071}
+.finalReport .portrait{width:2.7em;height:2.7em}
+.finalReport section>div{flex-wrap:wrap;font-size:.81em}
+.finalReport span{margin:0;background:#ffffff0b;padding:.22em .55em .22em .22em;border-radius:2em}
+.finalReport span .portrait{width:2em;height:2em}

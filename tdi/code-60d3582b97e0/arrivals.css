@@ -1,0 +1,80 @@
+/* Same two articulated legs as the Villa walk cycle. The soles anchor to the pier. */
+.jettyCast{position:absolute;inset:0;overflow:hidden}
+.jettyCast .is-actor{position:absolute;left:-150px;top:-480px;width:300px;height:300px;transform-origin:50% 160%}
+.jettyCast .is-actor:before{content:'';position:absolute;left:17%;width:66%;height:13%;top:152%;border-radius:50%;background:radial-gradient(#230d1cd9,#2d102453 49%,transparent 71%)}
+.jettyCast .is-rig,.jettyCast .is-torso,.jettyCast .is-feet{position:absolute;inset:0;transform-origin:50% 96%}
+.jettyCast .is-torso img{position:absolute;top:0;left:50%;width:var(--cut-w,120%);height:var(--cut-h,120%);transform:translate(var(--cut-x,-50%),var(--cut-y,-17%));max-width:none;mask-image:linear-gradient(black 98%,transparent 100%)}
+.jettyCast .is-thigh{--cloth:linear-gradient(90deg,color-mix(in srgb,var(--fabric,#24243a),black 35%),var(--fabric,#24243a) 36%,color-mix(in srgb,var(--fabric,#24243a),white 10%) 57%,var(--fabric,#24243a))}
+.jettyCast .is-thigh,.jettyCast .is-shin{position:absolute;transform-origin:50% 12%;background:var(--cloth);border-radius:38% 38% 24% 24% / 15% 15% 62% 62%;box-shadow:inset -5px -5px 13px #0d08202b}
+.jettyCast .is-thigh{width:calc(2 * var(--hip,8%));height:38%;right:50%;top:92%}
+.jettyCast .is-thigh+.is-thigh{left:50%;right:auto;--fabric:var(--fabric-right,#24243a)}
+.jettyCast .is-shin{width:85%;height:106%;left:7.5%;top:70%;mask-image:linear-gradient(transparent,black 21%)}
+.jettyCast .is-shin i{position:absolute;bottom:-4%;width:128%;height:21%;left:8%;border-radius:30% 80% 22% 30%;background:linear-gradient(#534059,#191634 70%);border-bottom:5px solid #dac4b2}
+.jettyCast .is-thigh:first-child .is-shin i{scale:-1 1;left:-22%}
+.jettyCast .is-shin i:after{content:'';position:absolute;inset:24% 46% 28% 42%;border-inline:3px solid #fff9;transform:skewX(-18deg)}
+.jettyCast .is-actor[data-person="tdi-chef"] .is-thigh{--fabric:#303441}
+.jettyCast .is-actor[data-person="tdi-chris"] .is-thigh{--fabric:#544e30}
+.jettyCast .traveller .is-torso{filter:drop-shadow(3px 4px 3px #37172345)}
+.pierIntro{position:absolute;z-index:4;right:6%;width:42%;top:48%;transform:translateY(-50%);--dir:1;--ink:#261e2b;--paper:#fff6d8}
+[data-flank=right] .pierIntro{right:auto;left:6%;--dir:-1}
+.arrivalId{opacity:var(--fare);translate:calc(var(--dir)*(1 - var(--fare))*7vw) 0;rotate:-3deg;text-shadow:0 2px 6px #160e1e}
+.arrivalId small,.ashore{color:#291925;background:#ffbc53;display:inline-block;font:800 min(1.13vw,2.1vh)/1.2 'Segoe UI';text-transform:uppercase;letter-spacing:.11em;padding:.35em 1em;text-shadow:none;transform:skew(-8deg);box-shadow:0 .2em #772738}
+#frame .arrivalId h2{color:#fff3ce;font: min(6.6vw,11vh,calc(60vw / var(--chars))) / 1.12 Sim;letter-spacing:-.03em;margin:0;text-shadow:0 .057em #291921,0 .075em .16em #28132790;-webkit-text-stroke:.088em #291921;paint-order:stroke fill}
+.arrivalId strong{background:#18332ff0;border-left:.3em solid #ffc96d;display:inline-block;padding:.27em .72em;font-size:min(1.45vw,2.55vh);border-radius:0 .42em .42em 0;color:#ffedc5}
+.pierWords{opacity:var(--words);translate:0 calc((1 - var(--words))*3vh);margin-top:min(2.4vw,4vh)}
+#frame .pierIntro .speech{position:relative;font:700 clamp(15px,min(2vw,3.55vh),45px)/1.26 'Segoe UI',sans-serif;color:var(--ink);background:var(--paper);border:.14em solid var(--ink);border-radius:1em;padding:.7em 1em;margin:0;box-shadow:0 .12em var(--ink),0 .38em 1em #1613214d;overflow-wrap:anywhere}
+#frame .pierIntro .speech:before,#frame .pierIntro .speech:after{left:auto;bottom:auto;top:23%;right:99%;width:2em;height:1.55em;clip-path:polygon(0 0,100% 20%,100% 100%);translate:none}
+#frame .pierIntro .speech:after{top:calc(23% + .19em);width:1.57em;height:1.08em}
+#frame[data-flank=right] .pierIntro .speech:before,#frame[data-flank=right] .pierIntro .speech:after{left:99%;right:auto;scale:-1 1}
+.motive{margin-top:1em;width:fit-content;display:flex;align-items:center;gap:.77em;border-radius:.72em;border:1px solid #89e8cd80;background:linear-gradient(110deg,#133f3d,#0a2328);padding:.66em 1.08em;font-size:clamp(14px,min(1.52vw,2.5vh),36px);line-height:1.25;color:white;box-shadow:0 .22em .58em #1411216b}
+.motive svg{flex:none;color:#ffbf59;width:1.8em;height:1.8em}
+.motive small{display:block;color:#78f3cd;font-size:.64em;letter-spacing:.16em;margin-bottom:.19em}
+.ashore{position:absolute;top:22%;left:50%;text-align:center;translate:-50% calc((1 - var(--group))*2vh);opacity:var(--group);width:max-content;max-width:92%;font-size:min(1.65vw,3vh);rotate:-3deg}
+.ashore b{font:1.32em Sim}
+@media (max-aspect-ratio:109/100){
+ .pierIntro,[data-flank=right] .pierIntro{left:6%;width:88%;top:9%;transform:none}
+ .arrivalId{rotate:-2deg;display:grid;grid-template-columns:26% 1fr;gap:.4vh 2vw;align-items:center}
+ .arrivalId small{font-size:min(2.35vw,1.35vh);text-align:center}
+ #frame .arrivalId h2{font-size:min(9vw,6vh,calc(87vw / var(--chars)))}
+ .arrivalId strong{grid-column:1/-1;justify-self:start;font-size:min(3.5vw,1.94vh);padding:.14em .55em}
+ .pierWords{margin-top:1.5vh;display:flex;flex-direction:column-reverse;gap:.9vh}
+ #frame .pierIntro .speech{font-size:min(4.2vw,2.3vh);padding:.56em .8em}
+ #frame[data-flank] .pierIntro .speech:before,#frame[data-flank] .pierIntro .speech:after{left:43%;top:98%;right:auto;clip-path:polygon(0 0,100% 0,90% 100%);scale:1}
+ #frame[data-flank] .pierIntro .speech:after{left:calc(43% + .21em)}
+ .motive{margin:0;padding:.4em .8em;font-size:min(3.55vw,2vh)}
+ .ashore{font-size:min(3.1vw,2.45vh);top:21%}
+}
+@media (max-aspect-ratio:109/100) and (max-height:720px){
+ .pierIntro{top:11%}
+ #frame .pierIntro .speech{font-size:2.05vh}
+ .motive{font-size:1.88vh}
+}
+@media (min-aspect-ratio:109/100) and (max-height:540px){
+ .pierIntro{top:46%}
+ #frame .pierIntro .speech{font-size:3.3vh}
+ .motive{font-size:2.8vh}
+ .arrivalId strong{font-size:2.8vh}
+}
+/* Encounters take place at the assembly point in front of the current group. */
+.pierExchange{position:absolute;inset:0;z-index:4;--accent:#77f8ca;--ink:#221a2b;--paper:#fff5da;--who:-1}
+.pierExchange.tense{--accent:#ff9062}
+.pierExchange.fromRight{--who:1}
+.pierExchange .talk{position:absolute;text-align:center;top:8%;left:50%;width:min(57vw,94vh);translate:-50% calc((var(--speak) - 1)*4vh);opacity:var(--speak)}
+.pierExchange .talk strong,.bondResult,.talkNames b{display:inline-block;background:var(--accent);padding:.26em .88em;border:.14em solid var(--ink);border-radius:.32em;box-shadow:0 .13em var(--ink);color:var(--ink);font: min(2.62vh,1.8vw)/1.14 Sim;rotate:-3deg}
+.pierExchange .talk strong{position:relative;z-index:1;text-transform:uppercase;letter-spacing:.06em}
+#frame .pierExchange .speech{position:relative;font-size:min(3.42vh,2.32vw);font-weight:750;line-height:1.2;color:var(--ink);background:var(--paper);border:.14em solid var(--ink);border-radius:.9em;padding:.84em .88em .55em;margin:-.38em 0 0;box-shadow:0 .12em var(--ink),0 .38em 1em #1613214d}
+#frame .pierExchange .speech:before,#frame .pierExchange .speech:after{top:99%;bottom:auto;left:calc(50% + var(--who)*15%);clip-path:polygon(0 0,100% 0,22% 100%);height:1.62em;width:1.8em;scale:calc(var(--who)*-1) 1}
+#frame .pierExchange .speech:after{top:97%;height:1.36em;width:1.46em}
+.talkNames{position:absolute;top:79.4%;left:50%;opacity:var(--meeting);translate:-50% 0;display:grid;grid-template-columns:repeat(2,18vw);justify-items:center}
+.talkNames b{background:#122b30;color:#fff4d8;border-color:#fff2cc9c;rotate:2deg;max-width:96%;overflow-wrap:anywhere}
+.fromRight .talkNames b:last-child,.pierExchange:not(.fromRight) .talkNames b:first-child{color:var(--ink);background:var(--accent);border-color:var(--ink);rotate:-3deg}
+.bondResult{position:absolute;left:50%;top:66%;translate:-50% calc((1 - var(--result))*2vh);opacity:var(--result);font-size:min(2.45vh,1.58vw)}
+.responseMark{position:absolute;top:36%;left:calc(50% - var(--who)*15%);font:6vh Sim;rotate:12deg;translate:-50% calc((1 - var(--moment))*4vh);opacity:var(--moment);color:var(--accent);-webkit-text-stroke:.13em var(--ink);paint-order:stroke fill}
+@media (max-aspect-ratio:109/100){
+ .pierExchange .talk{top:12%;width:92%}
+ .pierExchange .talk strong,.bondResult,.talkNames b{font-size:min(4.5vw,2.4vh)}
+ #frame .pierExchange .speech{font-size:min(4.6vw,2.65vh)}
+ .talkNames{grid-template-columns:repeat(2,38vw);top:77.5%}
+ .bondResult{top:29.5%}
+ .responseMark{top:36%;left:calc(50% - var(--who)*32%);font-size:4vh}
+}

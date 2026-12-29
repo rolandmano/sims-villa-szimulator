@@ -1,0 +1,1 @@
+function e(e){return{"--shift":(e?e.offsetX/e.zoom:0)+`%`,"--lift":(e?e.offsetY/e.zoom:14)+`%`}}export{e as t};

@@ -1,0 +1,14 @@
+.dare-video .is-actor:first-child{clip-path:inset(-12% -12% 9%)}
+.dareScene .remote .speech:before,.dareScene .remote .speech:after{display:none}
+.dareScene .remote .portrait{position:absolute;top:50%;left:0;translate:-65% -42%;width:min(7cqw,14cqh);height:min(7cqw,14cqh);border:solid .38cqh #ffd377;z-index:5}
+.dareScene .lifeTalk{--half:min(29cqw,59cqh)}
+.dareScene .soloScore{background:#21162df5;border:solid .3cqh #ffc468;color:#fff4cb;letter-spacing:.025em;white-space:pre-wrap;text-align:center}
+@container(max-aspect-ratio:5/4){
+ #stage.dareScene .lifeTalk{--half:44cqw}
+ #stage.dareScene .lifeTalk.remote{--half:40cqw;left:54%}
+ .dareScene .remote .portrait{width:13cqw;height:13cqw}
+}
+.dareReport>div{display:grid;grid-template-columns:auto 1fr minmax(30%,40%);gap:.8em;align-items:center;padding:.68em;border-top:1px solid #ffffff21;overflow-wrap:anywhere}
+.dareReport .portrait{width:3.1em;height:3.1em}
+.dareReport strong{text-align:right;color:#7ce6ce}
+.dareReport>div:last-child strong{color:#ffbd75}

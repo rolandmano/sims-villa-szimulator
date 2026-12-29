@@ -1,0 +1,102 @@
+@font-face{font-family:Sim;src:url("/fonts/TheSimsSans-Bold.otf")}
+*{box-sizing:border-box}
+:root{color-scheme:dark;--sun:#ffbf68;--sea:#79e3c2;--line:#ffffff1a;--dim:#b2c2bf}
+body{margin:0 auto;width:min(94%,1440px);background:#091716;color:#fff9ed;font:16px/1.5 "Segoe UI",sans-serif}
+button,summary{cursor:pointer;font:inherit;color:inherit}
+button{border:none;background:none;border-radius:9px;padding:10px 14px;font-weight:600}
+button:hover,summary:hover{background:#ffffff0e;color:var(--sun)}
+button:disabled{opacity:.35;cursor:default}
+header,footer,.brand,.controls,.heading{display:flex;align-items:center;gap:14px}
+header{height:82px}
+.brand{font:30px Sim;gap:9px}
+small,.badge,.status{font:700 12px/1.4 "Segoe UI",sans-serif;text-transform:uppercase;letter-spacing:1.55px;color:var(--sea)}
+.brand small{border-left:1px solid #ffffff3b;padding-left:15px;margin-left:6px;color:var(--dim)}
+.status{margin-left:auto;font-size:11px}
+.status:before{content:'';display:inline-block;background:var(--sea);width:7px;height:7px;border-radius:50%;margin-right:9px}
+#restart,#bonus{border:1px solid #ffffff29;font-size:14px}
+main{display:grid;grid-template-columns:minmax(0,1fr) clamp(315px,26%,375px);gap:26px;align-items:start}
+#screen{position:relative;isolation:isolate;border-radius:20px 20px 0 0;overflow:hidden;background:#081113}
+#stage{min-height:clamp(395px,37vw,575px);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:68px 5% 34px;gap:24px}
+.view,.view:after{position:absolute;inset:0;z-index:-1;content:""}
+.view{background:center/cover url(/backdrops/survivor_tabor.jpg);animation:fade .65s ease-out}
+.view:after{background:linear-gradient(180deg,#07151c80,#06101268 44%,#041016ed)}
+.intro .view,.dock .view,.gold .view{background-image:url(/backdrops/home-teaser-island.webp);background-position:62% center}
+.intro .view:after{background:linear-gradient(90deg,#031413e6, #051a19a1 34%,transparent 73%),linear-gradient(0deg,#05151377,transparent 50%)}
+.fire .view{background-image:url(/backdrops/survivor_tribal.jpg)}
+.trial .view{background-image:url(/backdrops/survivor_jungle.jpg)}
+.dock .view{background-position:left center}
+.gold .view:after{background:radial-gradient(ellipse at 50% 80%,#be72055c,#160e05dc)}
+.badge{position:absolute;left:4%;top:23px;background:#041615ae;padding:6px 12px;border-radius:6px;color:#f8f2df;font-size:11px}
+#stage.intro{align-items:flex-start;text-align:left;justify-content:flex-end}
+.caption{animation:appear .55s both;text-shadow:0 2px 14px #051010cc}
+.caption small,article small{color:var(--sun)}
+h1,h2,h3,p{margin:0}
+h1,h2{font-family:Sim,"Segoe UI",sans-serif;line-height:1.02}
+h1{font-size:clamp(38px,4.6vw,72px);margin:10px 0}
+.intro h1{font-size:clamp(52px,5.8vw,95px);line-height:.96;letter-spacing:-.02em}
+h1 i{font-style:normal;color:var(--sun);font-size:1.24em}
+.caption p{max-width:620px;font-size:clamp(16px,1.35vw,21px);line-height:1.35;font-weight:500;white-space:pre-wrap}
+.intro p{max-width:335px}
+.faces{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;animation:appear .65s .15s both}
+.face{text-align:center;width:clamp(88px,9vw,145px);font:20px Sim}
+.face div{aspect-ratio:1;border:3px solid var(--sea);border-radius:50%;overflow:hidden;background:linear-gradient(30deg,#083231,#589484);margin-bottom:6px}
+.face img{width:100%;display:block;transform:scale(2);transform-origin:50% 10%}
+.fire .face div,.gold .face div{border-color:var(--sun);background:linear-gradient(#ac5d33,#f8c46e)}
+.many{gap:10px}
+.many .face{width:clamp(59px,5vw,82px);font:13px "Segoe UI",sans-serif}
+.controls{padding:12px 18px;background:#112a28;border-radius:0 0 18px 18px;gap:9px}
+#next{background:var(--sun);color:#231c12;white-space:nowrap}
+#next:hover{background:#ffcf8e}
+.scrub{background:#ffffff20;height:5px;border-radius:6px;flex:1}
+#meter{background:var(--sea);height:100%;border-radius:6px;transition:width .3s ease}
+#counter,.heading span,footer{font-size:14px;color:var(--dim)}
+#counter{margin:0 10px 0 5px}
+article{padding:24px 8px 0}
+article small{white-space:pre-wrap}
+h2{font-size:32px;margin:6px 0 12px}
+p{margin-top:10px}
+article p,dialog p{line-height:1.55;color:#c7d7d2}
+article b{margin-right:8px;color:#fff7e2}
+details{margin-top:15px;border-top:1px solid var(--line);padding-top:10px}
+summary,a{color:var(--sea)}
+h3{margin:16px 0 8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:7px;color:var(--dim);font-size:15px}
+aside,dialog{background:#102320;border:1px solid var(--line);border-radius:18px;padding:18px 14px}
+.heading{justify-content:space-between;margin:0 10px 8px;border-bottom:1px solid var(--line)}
+.heading h2{font-size:26px}
+#bonus{width:100%;margin-top:16px}
+dialog{max-width:min(90vw,540px);padding:30px}
+dialog::backdrop{background:#000a}
+#close{float:right}
+footer{justify-content:space-between;flex-wrap:wrap;border-top:1px solid var(--line);margin:26px 0;padding-top:16px}
+@keyframes appear{from{opacity:0;translate:0 14px}}
+@keyframes fade{from{opacity:.55}}
+@media(max-width:860px){
+  main{grid-template-columns:1fr}
+  .brand small{display:none}
+  #stage{min-height:430px}
+  .intro .view{background-position:65% center}
+}
+@media(max-width:540px){
+  body{width:95%}
+  header{height:66px;gap:6px}
+  .brand{font-size:22px;gap:3px}
+  .brand svg{width:27px}
+  .status{font-size:9px;letter-spacing:.5px}
+  #restart{padding:8px;font-size:12px}
+  .badge{font-size:10px;letter-spacing:.7px;top:16px}
+  .controls{padding:9px 5px;gap:3px;font-size:13px}
+  .controls button{padding:10px 8px}
+  #counter{font-size:12px;margin:0 5px}
+  .intro .view:after{background:linear-gradient(0deg,#031512ee,#03151299 42%,transparent 90%)}
+  .faces{gap:7px}
+  .face{width:78px;font-size:16px}
+  .many .face{width:53px;font-size:12px}
+  .caption p{font-size:15px}
+  .intro h1{font-size:47px}
+  .intro .view{background-position:75% center}
+  h1{font-size:34px}
+  h2{font-size:27px}
+  small{font-size:11px;letter-spacing:1px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

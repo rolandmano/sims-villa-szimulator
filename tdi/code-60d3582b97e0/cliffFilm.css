@@ -1,0 +1,42 @@
+.cliffView{position:absolute;inset:0;container-type:size;isolation:isolate;text-align:left;overflow:hidden}
+.rockShade{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 49%,transparent 55%,#180f2c56),linear-gradient(#0b203667,transparent 23%,transparent 75%,#0719279e)}
+.cliffView .traveller:before{opacity:var(--feet)}
+.cliffView .traveller .is-torso{filter:none}
+.surfaceFoam{position:absolute;translate:-50% -38%;aspect-ratio:6.5;pointer-events:none;border-radius:50%;background:radial-gradient(ellipse at 50% 80%,#108d9c 12%,#6adddf 43%,#cfffff 53%,transparent 71%);box-shadow:0 .24cqh #d6ffffab,0 .64cqh #1a929799}
+.surfaceFoam:before,.surfaceFoam:after{content:'';position:absolute;inset:23% 60% 24% -8%;background:#c9ffff;border-radius:50%;rotate:6deg}
+.surfaceFoam:after{inset:17% -8% 29% 56%;rotate:-5deg}
+.cliffView .calling .is-rig{filter:drop-shadow(0 -8px 7px #fff3ad) drop-shadow(0 0 16px #f7a644)}
+.ledgeName{position:absolute;top:3.6%;left:2.4%;max-width:39%;rotate:-3deg;color:#ffefcd}
+.ledgeName small,.shout b{display:inline-block;background:var(--tone);color:#17192a;font-size:min(1.33cqw,2.7cqh);font-weight:850;letter-spacing:.065em;line-height:1.26;box-shadow:0 .2em #331b27;padding:.3em .82em;transform:skew(-6deg);text-transform:uppercase;overflow-wrap:anywhere}
+#stage.cliffShot .ledgeName h1{font: min(4cqw,7.3cqh)/1.12 Sim;letter-spacing:-.03em;paint-order:stroke fill;-webkit-text-stroke:.12em #28182a;text-shadow:0 .094em #25182a,0 .16em .4em #1d102c9c;margin:.08em 0}
+.cliffView .scores{top:3.6%;left:auto;right:2.4%;gap:1.1cqw;width:54%;justify-content:flex-end}
+.cliffView .scores>div,.cliffView .scores>div:last-child{padding:.35em .8em;max-width:49%;gap:.7em}
+#stage .cliffView .scores .sideName{font-size:min(1.32cqw,2.7cqh);padding:.14em;overflow-wrap:anywhere}
+.cliffView .scores b{font-size:min(2.45cqw,4.7cqh)}
+.shout{position:absolute;bottom:4%;left:2.5%;display:flex;align-items:center;width:44%;gap:min(2.4cqw,4.4cqh);font-size:min(1.72cqw,3.55cqh)}
+.shout b{position:relative;z-index:1;rotate:-3deg;line-height:1.14;letter-spacing:.01em;background:var(--speaker);font:1em Sim;text-transform:none;border:.11em solid #291929;border-radius:.28em;padding:.14em .75em;margin-left:.5em}
+.shout .portrait{width:min(9.4cqw,19cqh);display:block;border:.18em solid var(--speaker);background:linear-gradient(145deg,#13233b,#406374);box-shadow:0 0 0 .11em #261826,0 .34em .7em #0d102889}
+#show #stage .shout p.speech{font-size:inherit;margin:-.37em 0 0;padding:.91em 1em .68em}
+#stage .shout .speech:before,#stage .shout .speech:after{left:auto;right:99%;bottom:32%;translate:none;clip-path:polygon(0 12%,100% 0,100% 100%);height:1.12em;width:1.61em}
+#stage .shout .speech:after{bottom:calc(32% + .17em);height:.89em;width:1.25em}
+.cliffView #verdict{position:absolute;right:2.4%;bottom:4.7%;max-width:43%;background:#10262eef;color:#fff4d8;border-right:.27em solid var(--tone);box-shadow:0 .19em #191529;font-weight:700;font-size:min(1.55cqw,3cqh);padding:.66em 1em;border-radius:.52em 0 0 .52em;overflow-wrap:anywhere}
+.cliffView #verdict.landed{color:#fff3c5;background:#16332d;font: min(2.1cqw,4cqh) Sim;rotate:-2deg}
+@container(max-aspect-ratio:6/5){
+ .cliffView .scores{top:2%;left:3%;width:94%;justify-content:space-between}
+ .cliffView .scores>div,.cliffView .scores>div:last-child{padding:.25em .5em;display:flex;justify-content:center;min-width:0;gap:1cqw}
+ #stage .cliffView .scores .sideName{font-size:2.63cqw}
+ .cliffView .scores b{font-size:3.56cqw}
+ .ledgeName{top:10%;max-width:78%;left:4%}
+ .ledgeName small{font-size:2.6cqw}
+ #stage.cliffShot .ledgeName h1{font-size:7.3cqw}
+ .shout{width:93%;left:3%;bottom:3%;gap:6cqw;font-size:min(4cqw,3.32cqh)}
+ .shout .portrait{width:min(17cqw,15cqh)}
+ .cliffView #verdict,.cliffView #verdict.landed{font-size:min(3.55cqw,3.04cqh);max-width:80%;bottom:auto;top:73%;padding:.46em .75em}
+ .cliffView #verdict:not(.landed){display:none}
+}
+@container(max-aspect-ratio:4/5){
+ .cliffView .scores>div,.cliffView .scores>div:last-child{min-width:41%}
+ #stage .cliffView .scores .sideName{font-size:3.1cqw}
+ .cliffView .scores b{font-size:4.5cqw}
+ .shout{font-size:4.28cqw}
+}

@@ -1,0 +1,54 @@
+#stage.teamFinal{container-type:size;width:100%;background:#0d2430}
+#stage .voiceCard,#stage.teamFinal .squadCall p{
+ position:absolute;z-index:4;text-align:center;border-radius:1em;background:#fff6d8;
+ border:solid max(2px,.31cqmin) #27182a;box-shadow:0 .32em 0 #25142580,0 .6em 1.65em #14081a44;
+ font:750 clamp(14px,min(2cqw,3.55cqh),44px)/1.21 "Segoe UI",sans-serif;
+ color:#25182c;text-shadow:none;text-wrap:pretty;overflow-wrap:anywhere;padding:.66em 1em;
+}
+#stage .voiceCard{left:50%;translate:-50% 0;bottom:76%;width:max-content;max-width:45%;padding-top:.95em}
+#stage .voiceCard:after,#stage.teamFinal .squadCall p:after{
+ content:'';position:absolute;top:100%;left:var(--tail,50%);width:.86em;height:.86em;translate:-50% -47%;rotate:45deg;
+ background:#fff6d8;border:inherit;border-left:none;border-top:none
+}
+#stage .voiceCard h1{
+ position:absolute;top:0;left:50%;translate:-50% -66%;rotate:-3deg;
+ background:#112d2b;color:#fff4ce;font:1.04em/1.05 Sim,sans-serif;
+ width:max-content;max-width:98%;padding:.17em .69em;border:2px solid var(--tone,#ffbe64);
+ border-radius:.31em;box-shadow:0 .12em #281729;text-shadow:0 .08em #0007;margin:0
+}
+#stage .voiceCard p{margin:0;color:inherit;font:inherit;text-shadow:none}
+.teamFinal .squadCall{position:absolute;top:17%;left:22.6%;translate:-50% 0;width:35%;display:flex;flex-direction:column;align-items:center}
+.teamFinal .squadCall+.squadCall{left:77.4%}
+.teamFinal .squadCall b,.teamFinal .finalScore{
+ display:flex;align-items:center;gap:.45em;background:linear-gradient(115deg,#112c2b,#211927);
+ color:#fff1ce;border:max(2px,.26cqmin) solid var(--cloth);padding:.31em .7em;border-radius:.5em;
+ font:clamp(14px,min(2.4cqw,4.2cqh),48px)/1.08 Sim,sans-serif;box-shadow:0 .14em #1a1025,0 .4em 1.1em #160a207a
+}
+.teamFinal .squadCall b{max-width:100%;overflow-wrap:anywhere;rotate:-3deg}
+.teamFinal .squadCall+.squadCall b{rotate:3deg}
+.teamFinal .squadCall svg{width:1.38em;height:1.38em;flex:none}
+.teamFinal .champion b{box-shadow:0 .14em #311124,0 0 1.3em #ffdd6a;color:#ffdf88}
+.teamFinal .defeat b{filter:saturate(.38) brightness(.8)}
+#stage.teamFinal .squadCall p{position:relative;font-size:clamp(13px,min(1.7cqw,3cqh),38px);padding:.51em .81em;margin:.49em 0 0}
+.teamFinal .finalScore{position:absolute;left:50%;translate:-50% 0;bottom:2.5%;width:max-content;max-width:94%;font-size:clamp(14px,min(2cqw,3.7cqh),42px);padding:.32em 1em;gap:.72em}
+.teamFinal .finalScore svg{width:1.75em;height:1.75em;flex:none}
+.teamFinal .finalScore b{color:#ffcf79;font-weight:400}
+.teamFinal .finalScore span{display:block;font:650 .76em/1.25 "Segoe UI",sans-serif;color:white;margin-top:.14em}
+.teamFinal[data-cue=wait] .finalScore,.teamFinal:not([data-cue=response]) .squadCall p,.teamFinal[data-cue=response] .announcement{display:none}
+.teamFinal[data-cue=response] .squadCall{top:5%}
+#stage.council .voiceCard{max-width:70%;bottom:auto;top:7%;font-size:clamp(13px,min(1.75cqw,3cqh),40px)}
+#stage.council:is(.friend,.goodbye,.exit) .shade{background:radial-gradient(ellipse at 50% 56%,transparent 35%,#110f2657)}
+@container(max-aspect-ratio:1.12){
+ #stage .voiceCard{max-width:92%;bottom:84%;width:92%}
+ .teamFinal .squadCall{top:19%;width:46%;left:25%}
+ .teamFinal .squadCall+.squadCall{left:75%}
+ .teamFinal .finalScore{width:96%;padding:.4em .6em;bottom:1.4%}
+ .teamFinal .finalScore span{font-size:.87em}
+ #stage.council .voiceCard{max-width:94%;top:8%;font-size:clamp(14px,3.8cqw,24px)}
+}
+@container(max-height:420px) and (min-aspect-ratio:1.12){
+ #stage.council .voiceCard{font-size:clamp(11px,3.3cqh,13px);padding:.8em .75em .38em;max-width:82%}
+ #stage.teamFinal .voiceCard{font-size:clamp(11px,3.6cqh,14px)}
+ #stage.teamFinal .squadCall p{font-size:clamp(11px,3.1cqh,13px);padding:.25em .53em}
+ .teamFinal .squadCall b,.teamFinal .finalScore{font-size:clamp(11px,3.7cqh,15px)}
+}

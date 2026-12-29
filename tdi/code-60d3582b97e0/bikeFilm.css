@@ -1,0 +1,18 @@
+.bikeScene .balanceCast{z-index:1}
+.bikeScene .windFx{z-index:2}
+.bikeScene .suspensionShade{z-index:3}
+.bikeScene :is(.pendant,.soloScore,.lifeTalk){z-index:4}
+.bikeScene .balanceCast .speaks{filter:drop-shadow(0 0 11px #88ffe8aa)}
+.bikeScene .soloScore{border-color:#ffb443;font-variant-numeric:tabular-nums}
+.bikeScene .bikeRider{position:absolute;left:0;top:0;width:0;height:0;transform-origin:0 0}
+#stage.bikeScene .bikeRider canvas{position:absolute;inset:-360px auto auto -250px;width:500px;height:390px;max-width:none}
+.bikeRider .is-actor:before{display:none}
+.bikeReport{overflow:auto}
+.bikeReport table{min-width:610px}
+.bikeReport .bikeOut{color:#ffa783}
+@container(max-aspect-ratio:5/4){
+ .bikeScene .lifeTalk{top:11%;--half:44cqw}
+ #show #stage.bikeScene .lifeTalk p.speech{font-size:min(3.83cqw,3.55cqh)}
+ .bikeScene .pendant{max-width:89%}
+ .bikeScene .soloScore{font-size:min(3.65cqw,3cqh)}
+}

@@ -1,0 +1,17 @@
+.caseScene .remote .speech:before,.caseScene .remote .speech:after{display:none}
+.caseScene .remote .portrait{position:absolute;top:50%;left:0;translate:-65% -42%;width:min(7cqw,14cqh);height:min(7cqw,14cqh);border:solid .38cqh #ffd377;z-index:5}
+.caseScene .lifeTalk{--half:min(28cqw,60cqh)}
+.caseScene .soloScore{background:#21162df5;border:solid .3cqh #ffc468;color:#fff4cb;letter-spacing:.025em;white-space:pre-wrap;text-align:center;font-variant-numeric:tabular-nums}
+.case-end :is(.lifeTalk,.pendant){opacity:0;pointer-events:none}
+
+.caseScene .soloScore{max-width:90cqw}
+@container(max-aspect-ratio:5/4){
+ #stage.caseScene .lifeTalk{--half:44cqw}
+ #stage.caseScene .lifeTalk.remote{--half:40cqw;left:54%}
+ .caseScene .remote .portrait{width:13cqw;height:13cqw}
+}
+.caseList{padding:1.3rem}
+.caseList .moment{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.caseList>div:not(.moment){display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:.9rem}
+.caseList span{display:flex;align-items:center;gap:.45rem;overflow-wrap:anywhere}
+.caseList .portrait{width:44px;height:44px;border:2px solid #ffc044;flex-shrink:0}
