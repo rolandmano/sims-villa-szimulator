@@ -1,0 +1,14 @@
+{
+  "name": "Sims Villa Szimulátor",
+  "short_name": "Sims Villa",
+  "lang": "hu",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#090e28",
+  "theme_color": "#090e28",
+  "icons": [
+    { "src": "app-icons/sims-villa-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "app-icons/sims-villa-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
