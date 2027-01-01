@@ -1,0 +1,1 @@
+import{p as e,y as t}from"./VillaCoin-BSGxJFw4.js";import{D as n,E as r,T as i}from"./single-value-C9h9l4Qb.js";var a=t(e(),1);function o(){!r.current&&i();let[e]=(0,a.useState)(n.current);return e}export{o as t};
