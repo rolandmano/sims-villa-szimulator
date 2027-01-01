@@ -1,0 +1,3 @@
+body .sv-broadcast[data-holiday-film] .sv-desk,
+body .pair-replay[data-film-replay]{width:auto;height:auto}
+body .sv-broadcast[data-holiday-film] .sv-live .sv-screen{height:100%}
