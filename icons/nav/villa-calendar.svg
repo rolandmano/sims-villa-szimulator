@@ -1,0 +1,7 @@
+<svg id="still" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect x="4" y="9" width="56" height="51" rx="10" fill="#7588ef"/><rect x="4" y="6" width="56" height="49" rx="10" fill="#e1faff"/><path fill="#f95394" d="M4 23v-7Q4 6 14 6h36q10 0 10 10v7Z"/><path d="M18 4v10M46 4v10" stroke="#fff" stroke-width="6" stroke-linecap="round"/><g fill="#ffc030"><circle cx="32" cy="39" r="8"/><path d="M32 26v3m0 20v3M19 39h3m20 0h3M23 30l2 2m14 14 2 2m0-18-2 2M25 46l-2 2" stroke="#f59d17" stroke-width="3" stroke-linecap="round"/></g>
+<style>
+@keyframes spin{to{transform:rotate(360deg)}}
+g{transform-origin:32px 39px;animation:spin 9s linear infinite}
+#still:target g{animation:none}
+@media(prefers-reduced-motion:reduce){g{animation:none}}
+</style></svg>
